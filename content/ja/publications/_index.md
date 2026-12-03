@@ -77,6 +77,7 @@ sections:
     content:
       title: 原著論文
       text: |
+        1. Yukie Nagai, Yuri Terasawa, Takato Horii. "[Emotion as dynamics in embodied predictive processing](https://doi.org/10.1016/j.cobeha.2026.101703)". *Current Opinion in Behavioral Sciences*, Vol. 73, 101703, 2027.
         1. Tetsunari Inamura, Takato Horii, Shingo Shimoda, Makoto Kureha, Minoru Asada. "[Self-mirroring twins: reframing persuasive technology through adjustable self–other boundaries for metacognitive behavior change](https://doi.org/10.3389/frai.2026.1982916)". *Frontiers in Artificial Intelligence*, Vol. 9, 1982916, 2026.
         1. Gabriel Peixoto De Carvalho, Fernanda Miyuki Yamada, Hiroki Takahashi, Tetsuya Sawanobori, Takato Horii. "[Integrating Collision Feedback into Vision-Language-Action Models for Safe Shared Space Operations](https://doi.org/10.1109/ACCESS.2026.3756214)". *IEEE Access*, 2026 (Early Access).
         1. Xiaoxu Feng, Takato Horii. "[Offline World Model-Based Reinforcement Learning for Mobile Manipulation Behaviors](https://doi.org/10.1109/ACCESS.2026.3748031)". *IEEE Access*, Vol. 14, pp. 173163-173179, 2026.
