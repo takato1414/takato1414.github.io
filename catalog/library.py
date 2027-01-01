@@ -82,7 +82,7 @@ def validate(records, awards):
         year = row.get('year')
         require(type(year) is int and 1900 <= year < 2100, f'{key}: year')
         require(type(row.get('featured', False)) is bool, f'{key}: featured')
-        unknown = set(row) - set('id type year visibility authors title venue details doi arxiv url page featured topics en presentation_of links byline_ja'.split())
+        unknown = set(row) - set('id type year visibility authors title venue details doi arxiv url page featured topics en presentation_of links byline_ja style'.split())
         require(not unknown, f'{key}: unknown fields {unknown}')
         if 'presentation_of' in row:
             require(row['type'] in ('domestic-proceedings','international-proceedings','invited-talks')
@@ -97,6 +97,18 @@ def validate(records, awards):
         if 'arxiv' in row:
             require(re.fullmatch(r'\d{4}\.\d{4,5}(v\d+)?', str(row['arxiv'])), f'{key}: arXiv')
         require(not (row.get('visibility')=='research' and not row.get('topics')), f'{key}: missing topics')
+        style = row.get('style', {})
+        flags = {'year_only','italic_venue','list_link','ref_link','ref_no_pages',
+                 'ref_year_only','ref_title_case_en','ref_original_title'}
+        require(isinstance(style,dict) and set(style) <= flags | {
+            'ref_detail_ja','ref_capital_ja','page_capital','ref_names_ja'},f'{key}: style')
+        for field, value in style.items():
+            if field in flags:
+                require(type(value) is bool,f'{key}: style.{field}')
+            elif field=='ref_names_ja':
+                require(isinstance(value,dict) and all(text(k) and text(v) for k,v in value.items()),f'{key}: style.{field}')
+            else:
+                require(text(value),f'{key}: style.{field}')
         if 'byline_ja' in row:
             require(text(row['byline_ja']), f'{key}: byline_ja')
         for topic, order in row.get('topics', {}).items():
@@ -105,7 +117,11 @@ def validate(records, awards):
             require(text(label), f'{key}: link label')
             check_url(url)
         override = row.get('en',{})
-        require(set(override) <= {'title','authors','venue','details','translated','url'}, f'{key}: en')
+        require(set(override) <= {'title','authors','venue','details','translated','url','title_case'}, f'{key}: en')
+        require(type(override.get('title_case',False)) is bool, f'{key}: en.title_case')
+        require('title_case' not in override or 'title' not in override,f'{key}: choose title or title_case')
+        if 'presentation_of' in row:
+            require(not {'authors','title','title_case'} & override.keys(), f'{key}: translated title/authors belong to the paper')
         for variant in (row, {**row, **override}):
             require(text(variant.get('venue')), f'{key}: venue')
             if 'presentation_of' not in row:
@@ -162,6 +178,17 @@ def clean(s):
     return LINK.sub(r'\1',s).replace('**','')
 
 
+def title_case(title):
+    """Apply the site's English headline style without lowercasing acronyms."""
+    minor = set('a an as at and or of the for in to from between on by with through via that silico'.split())
+    def capitalize(match):
+        word=match[0]
+        if word.lower() in minor and match.start() and not title[:match.start()].endswith((': ','— ','? ')):
+            return word.lower()
+        return word[:1].upper()+word[1:]
+    return re.sub('[a-zA-Z]+',capitalize,title)
+
+
 def formatted(row, lang, database, awards):
     def tr(r):
         return {**r,**(r.get('en',{}) if lang=='en' else {})}
@@ -170,6 +197,8 @@ def formatted(row, lang, database, awards):
     item = {k:r[k] for k in ('id','type','year','venue','topics','presentation_of','featured','links') if k in r}
     for k in ('title','authors'):
         item[k]=paper[k]
+    if paper.get('title_case'):
+        item['title']=title_case(item['title'])
     url = r.get('url') or paper.get('url','')
     if paper.get('doi'):
         url='https://doi.org/'+paper['doi']
@@ -205,17 +234,9 @@ def entries(index,awards,lang):
     return output
 
 
-def citation(r):
-    title=r['title']
-    if r['url']:
-        title=f"[{title}]({r['url']})"
-    s=f"{', '.join(r['authors'])}. {title}. *{r['venue']}*, {r['details']}"
-    return s+(' **('+r['award']+')**' if r['award'] else '')
-
-
 def award_table(lang,index,awards):
     ja=lang=='ja'
-    lines=['| 年月 | 賞 | 授与団体 |' if ja else '| Date | Award | Awarding body |','|---|---|---|']
+    lines=['| 年月 | 賞 | 授与団体 |' if ja else '| Date | Award | Awarding Body |','|---|---|---|']
     for a in awards:
         title=a[lang]['name']
         url=formatted(index[a['work']],lang,index,awards)['url'] if 'work' in a else None

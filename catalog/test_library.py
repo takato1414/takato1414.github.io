@@ -93,8 +93,8 @@ class CatalogTest(unittest.TestCase):
             with (self.out/name).open(encoding='utf-8-sig',newline='') as f:
                 return list(csv.reader(f))
         for lang in lib.LANGS:
-            visible=lib.entries(self.index,self.awards,lang)
-            want=[r['id'] for r in visible]
+            listed=lib.entries(self.index,self.awards,lang)
+            want=[r['id'] for r in listed]
             csv_ids=[r[0] for r in csv_rows(f'works-{lang}.csv')[1:]]
             total=csv_rows(f'counts-{lang}.csv')
             self.assertEqual(int(total[-1][-1]),len(want))
