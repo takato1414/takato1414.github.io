@@ -1,0 +1,6 @@
+    {{ $image := resources.Get "horii/seated.jpg" }}
+    {{ if eq .item.image "lip-llm" }}{{ $image = resources.Get "horii/lip-llm.png" }}{{ end }}
+    {{ if eq .item.image "landscape" }}
+      {{ range hugo.Sites }}{{ if eq .Language.Lang "ja" }}{{ $image = (.GetPage "/blog/cobeha-emotion-embodied-predictive-processing").Resources.GetMatch "featured.*" }}{{ end }}{{ end }}
+    {{ end }}
+{{ partial "horii/img.html" (dict "img" $image "alt" .item.alt "width" .width "sizes" .sizes "eager" .eager) }}

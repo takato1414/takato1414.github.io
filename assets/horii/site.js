@@ -142,6 +142,30 @@
     apply(false);
   }
 
+  // Manual, progressively enhanced gallery. The source lists all studies in reading order.
+  const gallery = $('.stage');
+  if (gallery) {
+    const slides = [...gallery.querySelectorAll('.experiment')];
+    const controls = gallery.querySelector('.controls');
+    const buttons = controls.querySelectorAll('button');
+    const counter = controls.querySelector('.counter');
+    const status = controls.querySelector('[role="status"]');
+    let position = 0;
+    function showStudy(index, announce) {
+      position = (index + slides.length) % slides.length;
+      slides.forEach((slide, i) => { slide.toggleAttribute('inert', i !== position); });
+      counter.textContent = [position + 1, slides.length].map(n => String(n).padStart(2,'0')).join(' / ');
+      if (announce) status.textContent = counter.textContent + ' ' + slides[position].querySelector('h2').textContent;
+    }
+    if (slides.length > 1) {
+      gallery.classList.add('interactive');
+      controls.hidden = false;
+      showStudy(0, false);
+      buttons[0].addEventListener('click', () => showStudy(position - 1, true));
+      buttons[1].addEventListener('click', () => showStudy(position + 1, true));
+    }
+  }
+
   const copy = $('#copy');
   if (copy && navigator.clipboard) {
     copy.hidden = false;
