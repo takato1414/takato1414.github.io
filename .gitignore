@@ -67,3 +67,7 @@ Desktop.ini
 
 *.log
 npm-debug.log*
+
+# Generated publication pages and local Python environment
+/generated/
+/.venv/

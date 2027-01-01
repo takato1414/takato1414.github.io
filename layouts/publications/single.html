@@ -1,4 +1,4 @@
-{{ define "main" }}
+{{ define "main" }}{{ if .Params.work }}{{ errorf "Run python3 catalog/hugo.py before Hugo to render %s" .Params.work }}{{ end }}
 
 {{ $pub_type_csl := "" }}
 {{ $pub_type_display := "" }}

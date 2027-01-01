@@ -11,6 +11,28 @@ imports:
 
 # Install any Hugo Blox within the `hugo-blox/blox/` folder
 mounts:
+  # The catalog supplies only the Markdown pages that include bibliography data.
+  # Images and unmodified pages stay in their original language directories.
+  - source: generated/content/ja
+    target: content
+    sites:
+      matrix:
+        languages: [ja]
+  - source: content/ja
+    target: content
+    sites:
+      matrix:
+        languages: [ja]
+  - source: generated/content/en
+    target: content
+    sites:
+      matrix:
+        languages: [en]
+  - source: content/en
+    target: content
+    sites:
+      matrix:
+        languages: [en]
   - source: hugo-blox/blox/community
     target: layouts/_partials/blox/community/
     files:

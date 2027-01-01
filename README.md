@@ -28,6 +28,7 @@
 |---|---|---|
 | Git + **Git LFS** | 最新 | PDF（`static/uploads/*.pdf`）は LFS 管理。LFS なしだと PDF が130バイトのポインタファイルになる |
 | **Hugo extended** | **0.159.2**（`hugoblox.yaml` で固定） | サイト生成。extended 版必須 |
+| Python | 3.12 | 業績台帳と受賞歴の検査・日英のページ生成 |
 | Go | 1.19 以上 | Hugo Modules（HugoBlox テーマ）の取得 |
 | Node.js + pnpm | Node 20 / pnpm 10 | Tailwind CSS・Pagefind のビルド |
 
@@ -36,7 +37,7 @@
 **macOS（Homebrew）**
 
 ```bash
-brew install git git-lfs hugo go node
+brew install git git-lfs hugo go node python@3.12
 git lfs install
 corepack enable   # pnpm が使えるようになる
 ```
@@ -44,7 +45,7 @@ corepack enable   # pnpm が使えるようになる
 **Windows（winget）**
 
 ```powershell
-winget install Git.Git GitHub.GitLFS Hugo.Hugo.Extended GoLang.Go OpenJS.NodeJS.LTS
+winget install Git.Git GitHub.GitLFS Hugo.Hugo.Extended GoLang.Go OpenJS.NodeJS.LTS Python.Python.3.12
 git lfs install
 corepack enable
 ```
@@ -58,9 +59,14 @@ Homebrew / winget の Hugo は最新版が入ります。通常はそのまま�
 git clone https://github.com/takato1414/takato1414.github.io.git
 cd takato1414.github.io
 git lfs pull        # PDF の実体を取得
+python3 -m venv .venv
+. .venv/bin/activate
+python3 -m pip install -r catalog/requirements.txt
 pnpm install        # Tailwind / Pagefind
-hugo server -D      # http://localhost:1313/ で下書き込みプレビュー
+pnpm dev -D      # http://localhost:1313/ で下書き込みプレビュー
 ```
+
+Windows の PowerShell では環境作成に `py -3.12 -m venv .venv`、有効化に `.venv\Scripts\Activate.ps1` を使ってください。仮想環境で `python3` が見つからなければ、`python -m pip install -r catalog/requirements.txt`、`python catalog/hugo.py`、`hugo server -D` の順に実行できます。
 
 `hugo server` の初回は Hugo Modules（テーマ）のダウンロードが走るため数十秒かかります。
 
@@ -72,8 +78,9 @@ hugo server -D      # http://localhost:1313/ で下書き込みプレビュー
 ### プレビュー
 
 ```bash
-hugo server         # 公開コンテンツのみ
-hugo server -D      # 下書き（draft: true）も含めてプレビュー
+pnpm dev            # 業績を生成してプレビュー
+pnpm dev -D         # 下書きも含める
+pnpm build          # 業績生成・Hugo・Pagefind
 ```
 
 ローカル起動後、ブラウザで <http://localhost:1313/> を開いて確認します。
@@ -113,9 +120,9 @@ hugo server -D      # 下書き（draft: true）も含めてプレビュー
 
 ## コンテンツ更新の流れ
 
-1. `content/ja/...` 配下のMarkdownを編集
-2. `hugo server` でローカル確認
-3. `git commit` → `git push` → GitHub Actions が自動でビルド & 公開
+1. 業績は [catalog/records](catalog/records)、受賞は [catalog/awards.yaml](catalog/awards.yaml) を編集します。[台帳の更新手順](catalog/README.md) に記入例があります。お知らせや研究紹介の本文は従来どおり content 以下の Markdown を編集します。
+2. `pnpm dev` で日英のページを確認します。起動中に台帳や業績を含むページを編集したときは、別のターミナルで同じ仮想環境を有効にして `pnpm run catalog` を実行します。
+3. 変更を main に反映すると GitHub Actions が台帳を検査して日英のページを生成し、Hugo でビルドして公開します。generated 以下は自動生成されるためコミットしません。
 
 ## ライセンス
 

@@ -1,0 +1,725 @@
+# 国際会議
+
+- id: conf-2026-001
+  year: 2026
+  authors:
+  - Takato Horii
+  - Sizhe Li
+  - Tatsuya Aoki
+  title: Inference-Time Correction of Flow Matching Policies via Collision Risk Prediction
+  venue: Humanoids 2026 Workshop on Designing the Human-Robot Boundary
+  details: Santa Clara, CA, USA, December 7, {year}（ポスター発表）.
+  url: /blog/humanoids2026-hrb-workshop/
+  visibility: both
+  en:
+    details: Santa Clara, CA, USA, December 7, {year}. Poster presentation.
+
+- id: conf-2026-002
+  year: 2026
+  authors:
+  - Yusuke Yamada
+  - Kazuki Miyazawa
+  - Takato Horii
+  title: Toward Few-Shot Adaptation of Foundation Robot Policies through Physical Human Correction
+  venue: Humanoids 2026 Workshop on Designing the Human-Robot Boundary
+  details: Santa Clara, CA, USA, December 7, {year}（ポスター発表）.
+  url: /blog/humanoids2026-hrb-workshop/
+  visibility: both
+  en:
+    details: Santa Clara, CA, USA, December 7, {year}. Poster presentation.
+
+- id: stay-seated
+  byline_ja: 柳田栞吾・宮澤和貴・堀井隆斗
+  year: 2026
+  authors:
+  - Kango Yanagida
+  - Kazuki Miyazawa
+  - Takato Horii
+  title: 'Stay Seated: Learning Omnidirectional Humanoid Locomotion on a Passive Mobile Chair with Casters'
+  venue: 2026 IEEE-RAS 25th International Conference on Humanoid Robots (Humanoids)
+  details: Santa Clara, December {year}.
+  arxiv: '2608.28090'
+  visibility: both
+
+- id: conf-2026-004
+  year: 2026
+  authors:
+  - Tin Mišić
+  - Takato Horii
+  title: Sensory Precision Inference for Multimodal Arbitration under Uncertainty
+  venue: 7th International Workshop on Active Inference (IWAI 2026)
+  details: Madrid, October {year}.
+  arxiv: '2609.15065'
+  visibility: both
+
+- id: conf-2026-005
+  year: 2026
+  authors:
+  - Hiroshi Nitta
+  - Takato Horii
+  - Yusuke Moriguchi
+  title: 'Perceptions of Robot Self-Recognition: Preliminary Evidence from Preschool-Aged Children and Adults'
+  venue: 2026 IEEE International Conference on Development and Learning (ICDL)
+  details: Kyoto, September {year}.
+  visibility: both
+
+- id: conf-2026-006
+  year: 2026
+  authors:
+  - Tin Mišić
+  - Takato Horii
+  title: Sensory Precision Inference for Multimodal Arbitration under Uncertainty
+  venue: 2026 IEEE International Conference on Development and Learning (ICDL)
+  details: Late-Breaking Report, Kyoto, September {year}.
+  arxiv: '2609.15065'
+  visibility: both
+
+- id: conf-2026-007
+  year: 2026
+  authors:
+  - Kentaro Nomura
+  - Takato Horii
+  title: 'Social Reality Construction via Active Inference: Modeling the Dialectic of Conformity and Creativity'
+  venue: 2026 Conference on Artificial Life (ALIFE)
+  details: Waterloo, August {year}.
+  visibility: both
+  url: https://arxiv.org/abs/2604.09026
+  topics:
+    active-inference-norm-creativity: 1
+  style:
+    list_link: false
+    ref_detail_ja: Waterloo, {year}.8.
+
+- id: conf-2026-008
+  year: 2026
+  authors:
+  - Site Hu
+  - Takayuki Nagai
+  - Takato Horii
+  title: 'TARAD: Task-Aware Robot Affordance-Centric Diffusion Policy Learned From LLM-Generated Demonstrations'
+  venue: 2026 IEEE International Conference on Robotics & Automation (ICRA)
+  details: '{year}.'
+  visibility: both
+
+- id: conf-2025-009
+  year: 2025
+  authors:
+  - Xiaoxu Feng
+  - Takato Horii
+  - Takayuki Nagai
+  title: Predictive Reachability for Embodiment Selection in Mobile Manipulation Behaviors
+  venue: 2025 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+  details: '{year}.'
+  visibility: both
+  topics:
+    mobile-manipulation-embodiment: 3
+
+- id: conf-2025-010
+  year: 2025
+  authors:
+  - Kazuya Horibe
+  - Takato Horii
+  - Keisuke Suzuki
+  title: Collective Phase Dynamics in an Active Inference Swarm Oscillator
+  venue: 'Proceedings of the ALIFE 2025: Ciphers of Life'
+  details: 'Kyoto, October {year}. DOI: 10.1162/ISAL.a.902.'
+  visibility: both
+
+- id: conf-2025-011
+  style:
+    ref_original_title: true
+  year: 2025
+  authors:
+  - Futa Hidaka
+  - Naomi Imasato
+  - Kazuki Miyazawa
+  - Takato Horii
+  title: 'Cultural Drift in AI Music: Co-evolution of Generative Strategies and Evaluative Preferences'
+  venue: 2025 IEEE International Conference on Development and Learning (ICDL)
+  details: '{year}.9.'
+  visibility: both
+  en:
+    details: September {year}.
+    title_case: true
+  topics:
+    creativity-systems-model-multiagent: 2
+
+- id: conf-2025-012
+  year: 2025
+  authors:
+  - Kentaro Nomura
+  - Tatsuya Aoki
+  - Tadahiro Taniguchi
+  - Takato Horii
+  title: Decentralized Collective World Model for Emergent Communication and Coordination
+  venue: 2025 IEEE International Conference on Development and Learning (ICDL)
+  details: '{year}.9.'
+  visibility: both
+  en:
+    details: September {year}.
+  topics:
+    decentralized-world-model-emergent-communication: 1
+
+- id: conf-2025-013
+  year: 2025
+  authors:
+  - Lotfi El Hafi
+  - Kazuma Onishi
+  - Shoichi Hasegawa
+  - Akira Oyama
+  - Tomochika Ishikawa
+  - Masashi Osada
+  - Carl Tornberg
+  - Ryoma Kado
+  - Kento Murata
+  - Saki Hashimoto
+  - Sebastian Carrera Villalobos
+  - Akira Taniguchi
+  - Gustavo Alfonso Garcia Ricardez
+  - Yoshinobu Hagiwara
+  - Tatsuya Aoki
+  - Kensuke Iwata
+  - Takato Horii
+  - Yukiko Horikawa
+  - Takahiro Miyashita
+  - Tadahiro Taniguchi
+  - Hiroshi Ishiguro
+  title: 'Public Evaluation on Potential Social Impacts of Fully Autonomous Cybernetic Avatars for Physical Support in Daily-Life Environments: Large-Scale Demonstration and Survey at Avatar Land'
+  venue: 2025 IEEE International Conference on Advanced Robotics and its Social Impacts (ARSO)
+  details: Osaka, {year}.
+  visibility: both
+
+- id: conf-2025-014
+  year: 2025
+  authors:
+  - Mayu Omichi
+  - Hideyuki Takahashi
+  - Midori Ban
+  - Yuichiro Yoshikawa
+  - Hiroshi Ishiguro
+  - Hiroki Ishizuka
+  - Takato Horii
+  - Takayuki Kikuchi
+  - Minoru Tomoda
+  - Kazuki Shimasaki
+  - Yoshihisa Toshima
+  title: Development and Preliminary Validation of an Empathetic and Explaining Robot Interface for Proactive Indoor Environment Control
+  venue: International Conference on Social Robotics + AI (ICSR+AI)
+  details: 516–543, {year}.
+  visibility: both
+
+- id: lip-llm-icra2025
+  year: 2025
+  venue: 2025 IEEE International Conference on Robotics and Automation (ICRA)
+  details: Atlanta, May {year}. IEEE RA-L掲載論文の発表。
+  presentation_of: lip-llm2025
+  visibility: both
+  en:
+    details: Atlanta, May {year}. Presentation of the IEEE RA-L article.
+
+- id: conf-2024-016
+  year: 2024
+  authors:
+  - Tomoka Muraoka
+  - Tatsuya Aoki
+  - Masayuki Hirata
+  - Tadahiro Taniguchi
+  - Takato Horii
+  - Takayuki Nagai
+  title: Goal Estimation-based Adaptive Shared Control for Brain-Machine Interfaces Remote Robot Navigation
+  venue: 2024 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+  details: pp. 11448-11455, October {year}.
+  doi: 10.1109/IROS58592.2024.10802197
+  visibility: both
+  topics:
+    bmi-shared-control-robot: 1
+  style:
+    ref_link: false
+    ref_year_only: true
+
+- id: conf-2024-017
+  style:
+    ref_original_title: true
+  year: 2024
+  authors:
+  - Naomi Imasato
+  - Kazuki Miyazawa
+  - Takayuki Nagai
+  - Takato Horii
+  title: '[LBA] Towards Emergence of Human Creativity in silico Simulation of the Systems Model of Creativity using generative AI'
+  venue: 2024 Conference on Artificial Life (ALIFE)
+  details: '{year}.'
+  visibility: both
+  topics:
+    creativity-systems-model-multiagent: 3
+  en:
+    title: '[LBA] Towards Emergence of Human Creativity in silico: Simulation of the Systems Model of Creativity Using Generative AI'
+
+- id: conf-2023-018
+  year: 2023
+  authors:
+  - Kazuya Horibe
+  - Keisuke Suzuki
+  - Takato Horii
+  - Hiroshi Ishiguro
+  title: 'Exploring the adaptive behaviors of particle lenia: A perturbation-response analysis for computational agency'
+  venue: Artificial Life Conference Proceedings 35
+  details: '{year}.'
+  visibility: both
+  en:
+    title_case: true
+
+- id: conf-2020-019
+  year: 2020
+  authors:
+  - Taiga Sano
+  - Takato Horii
+  - Kasumi Abe
+  - Takayuki Nagai
+  title: Explainable Temperament Estimation of Toddlers by a Childcare Robot
+  venue: 29th IEEE International Conference on Robot and Human Interactive Communication (RO-MAN)
+  details: August {year}.
+  visibility: both
+
+- id: conf-2019-020
+  year: 2019
+  authors:
+  - Kohei Fukuda
+  - Takumi Kawasetsu
+  - Hisashi Ishihara
+  - Takato Horii
+  - Ryoichi Nakamura
+  - Hiroshi Kawahira
+  - Minoru Asada
+  title: Measurement of Three-Dimensional Force Applied to Elastic Suture Training Pads for Laparoscopic Suturing
+  venue: 41st Annual International Conference of the IEEE EMBC
+  details: June {year}.
+  visibility: both
+
+- id: conf-2018-021
+  year: 2018
+  authors:
+  - Kazuki Miyazawa
+  - Tatsuya Aoki
+  - Takato Horii
+  - Tomoaki Nakamura
+  - Takayuki Nagai
+  title: Online Language Learning by Integrated Cognitive Architecture
+  venue: ALIFE2018 Workshop on the emergence and evolution of social learning, communication, language and culture in natural and artificial agents
+  details: July {year}.
+  visibility: both
+  en:
+    venue: ALIFE 2018 Workshop on the Emergence and Evolution of Social Learning, Communication, Language and Culture in Natural and Artificial Agents
+
+- id: conf-2018-022
+  year: 2018
+  authors:
+  - Kensuke Iwata
+  - Tatsuya Aoki
+  - Takato Horii
+  - Tomoaki Nakamura
+  - Takayuki Nagai
+  title: Learning and Generation of Actions from Teleoperation for Domestic Service Robots
+  venue: IEEE/RSJ IROS
+  details: October {year}.
+  visibility: both
+
+- id: conf-2018-023
+  year: 2018
+  authors:
+  - Chie Hieida
+  - Takato Horii
+  - Takayuki Nagai
+  title: 'Toward Empathic Communication: Emotion Differentiation Via Face-To-Face Interaction in Generative Model of Emotion'
+  venue: 8th Joint IEEE ICDL-EpiRob
+  details: September {year}.
+  visibility: both
+  en:
+    title_case: true
+
+- id: conf-2018-024
+  year: 2018
+  authors:
+  - Chie Hieida
+  - Takato Horii
+  - Takayuki Nagai
+  title: Emotion Differentiation based on Decision-Making in Emotion Model
+  venue: IEEE RO-MAN
+  details: August {year}.
+  visibility: both
+  en:
+    title_case: true
+
+- id: conf-2018-025
+  year: 2018
+  authors:
+  - Chie Hieida
+  - Takato Horii
+  - Takayuki Nagai
+  title: Decision-Making in Emotion Model
+  venue: 13th Annual ACM/IEEE International Conference on Human Robot Interaction
+  details: March {year}.
+  visibility: both
+  en:
+    venue: 13th Annual ACM/IEEE International Conference on Human-Robot Interaction
+
+- id: conf-2017-026
+  year: 2017
+  authors:
+  - Takato Horii
+  - Yukie Nagai
+  - Minoru Asada
+  title: Active perception based on energy minimization in multimodal human-robot interaction
+  venue: 5th International Conference on Human-Agent Interaction
+  details: October {year}.
+  visibility: both
+  en:
+    title_case: true
+
+- id: conf-2017-027
+  year: 2017
+  authors:
+  - Takumi Kawasetsu
+  - Takato Horii
+  - Hisashi Ishihara
+  - Minoru Asada
+  title: 'Towards rich representation learning in a tactile domain: a flexible tactile sensor providing a vision-like feature based on the dual inductor'
+  venue: HAI 2017 workshop on Representation learning for human and robot cognition
+  details: October {year}.
+  visibility: both
+  en:
+    venue: HAI 2017 Workshop on Representation Learning for Human and Robot Cognition
+    title_case: true
+
+- id: conf-2017-028
+  year: 2017
+  authors:
+  - Niyati Rawal
+  - Takato Horii
+  - Yukie Nagai
+  title: 'How does visual attention to face develop in infancy?: A computational account'
+  venue: HAI 2017 workshop on Representation learning for human and robot cognition
+  details: October {year}.
+  visibility: both
+  en:
+    venue: HAI 2017 Workshop on Representation Learning for Human and Robot Cognition
+    title_case: true
+
+- id: conf-2017-029
+  year: 2017
+  authors:
+  - Takumi Kawasetsu
+  - Takato Horii
+  - Hisashi Ishihara
+  - Minoru Asada
+  title: Size dependency in sensor response of a flexible tactile sensor based on inductance measurement
+  venue: 2017 IEEE SENSORS
+  details: pp. 1-3, October {year}.
+  doi: 10.1109/ICSENS.2017.8233908
+  visibility: both
+
+- id: conf-2017-030
+  year: 2017
+  authors:
+  - Takumi Kawasetsu
+  - Takato Horii
+  - Hisashi Ishihara
+  - Minoru Asada
+  title: Magnetorheological elastomer-gel tactile sensor with an electromagnet
+  venue: ICRA 2017 Workshop on The Robotic Sense of Touch
+  details: May {year}.
+  visibility: both
+  en:
+    title_case: true
+
+- id: conf-2016-031
+  year: 2016
+  authors:
+  - Takumi Kawasetsu
+  - Takato Horii
+  - Hisashi Ishihara
+  - Minoru Asada
+  title: Object Classification with Magnetorheological Elastomer-Gel Tactile Sensor that shows difference of Gaussian like spatial response
+  venue: Humanoids 2016 Workshop on Tactile sensing for manipulation
+  details: November {year}.
+  visibility: both
+  en:
+    venue: Humanoids 2016 Workshop on Tactile Sensing for Manipulation
+    title: Object Classification with Magnetorheological Elastomer-Gel Tactile Sensor that Shows Difference-of-Gaussian-Like Spatial Response
+
+- id: conf-2016-032
+  year: 2016
+  authors:
+  - Takumi Kawasetsu
+  - Takato Horii
+  - Hisashi Ishihara
+  - Minoru Asada
+  title: 'Towards rich physical human-robot interaction: A novel magnetic-type flexible tactile sensor that detects its surface deformation'
+  venue: ICRA 2016 Workshop on human-robot interfaces for enhanced physical interactions
+  details: May {year}.
+  visibility: both
+  en:
+    venue: ICRA 2016 Workshop on Human-Robot Interfaces for Enhanced Physical Interactions
+    title_case: true
+
+- id: conf-2015-033
+  year: 2015
+  authors:
+  - Takato Horii
+  - Yukie Nagai
+  - Minoru Asada
+  title: Emotion Recognition and Generation through Multimodal Restricted Boltzmann Machines
+  venue: IROS 2015 Workshop on Grounding robot autonomy
+  details: October {year}.
+  visibility: both
+  en:
+    venue: IROS 2015 Workshop on Grounding Robot Autonomy
+
+- id: conf-2014-034
+  year: 2014
+  authors:
+  - Takato Horii
+  - Yukie Nagai
+  - Lorenzo Natale
+  - Francesco Giovannini
+  - Giorgio Metta
+  - Minoru Asada
+  title: Compensation for Tactile Hysteresis Using Gaussian Process with Sensory Markov Property
+  venue: IEEE-RAS Humanoid Robots
+  details: November {year}.
+  visibility: both
+
+- id: conf-2014-035
+  year: 2014
+  authors:
+  - Nobutsuna Endo
+  - Tomohiro Kojima
+  - Hisashi Ishihara
+  - Takato Horii
+  - Minoru Asada
+  title: Design and Preliminary Evaluation of the Vocal Cords and Articulator of an Infant-like Vocal Robot 'Lingua'
+  venue: IEEE-RAS Humanoid Robots
+  details: November {year}.
+  visibility: both
+
+- id: conf-2014-036
+  year: 2014
+  authors:
+  - Hideyuki Takahashi
+  - Nobutsuna Endo
+  - Hiroki Yokoyama
+  - Takato Horii
+  - Tomoyo Morita
+  - Minoru Asada
+  title: How does emphatic emotion emerge via human-robot rhythmic interaction?
+  venue: 2nd International Conference on Human-Agent Interaction
+  details: pp. 273-276, October {year}.
+  doi: 10.1145/2658861.2658940
+  visibility: both
+
+- id: conf-2014-037
+  year: 2014
+  authors:
+  - Takato Horii
+  - Francesco Giovannini
+  - Yukie Nagai
+  - Lorenzo Natale
+  - Giorgio Metta
+  - Minoru Asada
+  title: Contact force estimation from flexible tactile sensor values considering hysteresis by Gaussian process
+  venue: 4th IEEE ICDL-EpiRob
+  details: October {year}.
+  visibility: both
+  en:
+    title_case: true
+
+- id: conf-2014-038
+  year: 2014
+  authors:
+  - Takato Horii
+  - Yukie Nagai
+  - Minoru Asada
+  title: Toward analysis of emotional development using physiological and behavioral data
+  venue: '9th ACM/IEEE HRI Workshop on HRI: A Bridge between Robotics and Neuroscience'
+  details: March {year}.
+  visibility: both
+  en:
+    title_case: true
+
+- id: conf-2013-039
+  year: 2013
+  authors:
+  - Takato Horii
+  - Yukie Nagai
+  - Minoru Asada
+  title: 'Touch and emotion: Modeling of developmental differentiation of emotion lead by tactile dominance'
+  venue: 3rd IEEE ICDL-EpiRob
+  details: pp. 1-6, August {year}.
+  doi: 10.1109/DEVLRN.2013.6652538
+  visibility: both
+  topics:
+    tactile-emotion-development: 2
+  style:
+    ref_link: false
+    ref_no_pages: true
+    ref_title_case_en: true
+    ref_capital_ja: 'emotion:'
+
+- id: conf-2012-040
+  year: 2012
+  authors:
+  - Yuji Kawai
+  - Jihoon Park
+  - Takato Horii
+  - Yuji Oshima
+  - Kazuaki Tanaka
+  - Hiroki Mori
+  - Takashi Takuma
+  - Minoru Asada
+  - Yukie Nagai
+  title: Throwing Skill Optimization through Synchronization and Desynchronization of Degree of Freedom
+  venue: RoboCup Symposium 2012
+  details: Mexico, June {year}.
+  visibility: both
+
+- id: conf-2020-041
+  year: 2020
+  authors:
+  - Kazuki Miyazawa
+  - Takato Horii
+  - Tatsuya Aoki
+  - Takayuki Nagai
+  title: Integration of multiple probabilistic generative models for robot learning
+  venue: 2nd International Symposium on Symbiotic Intelligent System
+  details: January {year}.
+  visibility: both
+  en:
+    title_case: true
+
+- id: conf-2020-042
+  year: 2020
+  authors:
+  - Tatsuya Aoki
+  - Takato Horii
+  - Takayuki Nagai
+  title: 'Towards continuous robot learning in a real environment: Probabilistic generative model based on nonparametric Bayes and auto-encoding variational inference'
+  venue: 2nd International Symposium on Symbiotic Intelligent System
+  details: January {year}.
+  visibility: both
+  en:
+    title_case: true
+
+- id: conf-2019-043
+  year: 2019
+  authors:
+  - Takato Horii
+  - Yukie Nagai
+  title: Attention control based on free-energy minimization in multimodal interaction with familiar friends
+  venue: 1st International Symposium on Symbiotic Intelligent Systems
+  details: Osaka, January {year}.
+  visibility: both
+  en:
+    title_case: true
+
+- id: conf-2019-044
+  year: 2019
+  authors:
+  - Kyoichiro Kobayashi
+  - Takato Horii
+  - Ryo Iwaki
+  - Yukie Nagai
+  - Minoru Asada
+  title: 'Situated GAIL: Multi-Task Imitation Using Latent Conditioned Adversarial Inverse Reinforcement Learning'
+  venue: 1st International Symposium on Symbiotic Intelligent Systems
+  details: 'Osaka, January {year}. 関連プレプリント — [Situated GAIL: Multitask imitation using task-conditioned adversarial inverse reinforcement learning](https://arxiv.org/abs/1911.00238) (arXiv:1911.00238).'
+  visibility: both
+  en:
+    details: 'Osaka, January {year}. Related preprint — [Situated GAIL: Multitask imitation using task-conditioned adversarial inverse reinforcement learning](https://arxiv.org/abs/1911.00238) (arXiv:1911.00238).'
+
+- id: conf-2016-045
+  year: 2016
+  authors:
+  - Takato Horii
+  - Yukie Nagai
+  - Minoru Asada
+  title: Ancestral sampling based on energy minimization in multimodal DBN for accurate emotion estimation from ambiguous human expressions
+  venue: 3rd International symposium on Cognitive Neuroscience Robotics
+  details: Osaka, December {year}.
+  visibility: both
+  en:
+    venue: 3rd International Symposium on Cognitive Neuroscience Robotics
+    title_case: true
+
+- id: conf-2016-046
+  year: 2016
+  authors:
+  - Takumi Kawasetsu
+  - Takato Horii
+  - Hisashi Ishihara
+  - Minoru Asada
+  title: A magnetic type tactile sensor that detects deformation of its surface made of dual layer elastomer
+  venue: Workshop "From Robotics to Cognitive Interaction and Beyond"
+  details: Bielefeld, March {year}.
+  visibility: both
+  en:
+    title: A Magnetic-Type Tactile Sensor That Detects Deformation of Its Surface Made of Dual Layer Elastomer
+
+- id: conf-2016-047
+  year: 2016
+  authors:
+  - Takato Horii
+  - Yukie Nagai
+  - Minoru Asada
+  title: Emotional Human-Robot Interaction via Multimodal Deep Belief Network
+  venue: Workshop "From Robotics to Cognitive Interaction and Beyond"
+  details: Bielefeld, March {year}.
+  visibility: both
+
+- id: conf-2016-048
+  year: 2016
+  authors:
+  - Takato Horii
+  - Yukie Nagai
+  - Minoru Asada
+  title: Emotional Human-Robot Interaction through Multimodal Restricted Boltzmann Machines
+  venue: 2nd International Workshop on Cognitive Neuroscience Robotics
+  details: Osaka, February {year}.
+  visibility: both
+
+- id: conf-2015-049
+  year: 2015
+  authors:
+  - Takato Horii
+  - Yukie Nagai
+  - Minoru Asada
+  title: Emotion Recognition and Generation through Multimodal Restricted Boltzmann Machines
+  venue: International Workshop on Cognitive Development for Friendly Robots and Rehabilitation
+  details: Genoa, December {year}.
+  visibility: both
+
+- id: conf-2014-050
+  year: 2014
+  authors:
+  - Takato Horii
+  - Yukie Nagai
+  - Minoru Asada
+  title: A Probabilistic Approach to Analyze Temporal Change of Emotion
+  venue: International Conference on Infant Studies 2014 Pre-Conference on Computational Models of Infant Development
+  details: Berlin, July {year}.
+  visibility: both
+
+- id: conf-2012-051
+  year: 2012
+  authors:
+  - Kiril Kiryazov
+  - Vikram Narayan
+  - Christian Becker-Asano
+  - Giorgio Metta
+  - Robert Lowe
+  - Tom Ziemke
+  - Takato Horii
+  - Hector Barron
+  title: Multimodal Emotion Recognition and Behaviour Modulation via Appraisal Model of Affect with iCub Robot
+  venue: EUCogIII Conference
+  details: Denmark, August {year}.
+  visibility: both

@@ -31,7 +31,7 @@ Hugo Academic (HugoBlox) + GitHub Pages。
 
 ### コンテンツフォルダ名（末尾の s に注意！）
 - お知らせ: `content/{lang}/blog/`（post ではない！）
-- 論文: `content/{lang}/publications/`（publication ではない！末尾 s あり）
+- 業績・主要論文・論文要旨・関連文献は `catalog/records/*.yaml`、受賞は `catalog/awards.yaml` を編集。詳細は `catalog/README.md`。画像は `content/{lang}/publications/<id>/` に配置。
 - プロジェクト: `content/{lang}/projects/`（project ではない！末尾 s あり）
 - 学会発表: `content/{lang}/events/`（event ではない！末尾 s あり）
 - スライド: `content/{lang}/slides/`
@@ -79,5 +79,6 @@ Hugo Academic (HugoBlox) + GitHub Pages。
 - PDF等は `static/uploads/` に配置
 
 ## コマンド
-- `hugo server` - ローカルプレビュー
-- `hugo server -D` - 下書き含むプレビュー
+- `pnpm dev` - 台帳を読み込んでプレビュー（Python のセットアップは README.md 参照）
+- `pnpm dev -D` - 下書き含むプレビュー
+- `pnpm build` - 台帳・Hugo・Pagefind のビルド

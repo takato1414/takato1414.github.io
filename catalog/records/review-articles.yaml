@@ -1,0 +1,133 @@
+# 解説・総説・Editorial
+
+- id: review-2024-001
+  year: 2024
+  authors:
+  - 堀井 隆斗
+  - 堀部 和也
+  - 鈴木 啓介
+  title: OS-30『大規模・高品質な生成AI時代における人工生命と人工意識』
+  venue: 人工知能
+  details: 39(6), 921-922, {year}.11.
+  visibility: ja
+
+- id: review-2023-002
+  year: 2023
+  authors:
+  - 堀井 隆斗
+  title: 自由エネルギー原理による感情の表現学習—マルチモーダル情報の予測と統合を通じた感情の構成的理解に向けて—
+  venue: 人工知能
+  details: 38(6), 818-825, {year}.11.
+  url: https://www.jstage.jst.go.jp/article/jjsai/38/6/38_818/_article/-char/ja
+  visibility: ja
+
+- id: review-2023-003
+  year: 2023
+  authors:
+  - 堀井 隆斗
+  title: ロボットは感情クオリアをもつことができるのだろうか？
+  venue: 科学
+  details: 93(6), 503-506, {year}.6.
+  url: https://tanemaki.iwanami.co.jp/posts/7237
+  visibility: ja
+
+- id: review-2021-004
+  year: 2021
+  authors:
+  - Tadahiro Taniguchi
+  - Takato Horii
+  - Xavier Hinaut
+  - Michael Spranger
+  - Daichi Mochihashi
+  - Takayuki Nagai
+  title: 'Editorial: Language and Robotics'
+  venue: Frontiers in Robotics and AI
+  details: Vol. 8, 674832, {year}.
+  doi: 10.3389/frobt.2021.674832
+  visibility: both
+
+- id: review-2020-005
+  year: 2020
+  authors:
+  - 長井 隆行
+  - 堀井 隆斗
+  title: 強化学習とロボティクス
+  venue: 電子情報通信学会誌
+  details: 103(12), 1239-1247, {year}.12.
+  url: https://app.journal.ieice.org/trial/103_12/k103_12_1239/index.html
+  visibility: ja
+
+- id: review-2020-006
+  year: 2020
+  authors:
+  - 日永田 智絵
+  - 堀井 隆斗
+  - 長井 隆行
+  - 大平 英樹
+  title: 企画セッション KS-10『感情とAI』
+  venue: 人工知能
+  details: 35(6), 794-795, {year}.11.
+  visibility: ja
+
+- id: review-2019-007
+  year: 2019
+  authors:
+  - 日永田 智絵
+  - 堀井 隆斗
+  - 長井 隆行
+  title: OS-18 感情とAI
+  venue: 人工知能
+  details: 34(6), 881-887, {year}.11.
+  url: https://www.jstage.jst.go.jp/article/jjsai/34/6/34_881/_article/-char/ja
+  visibility: ja
+
+- id: review-2018-008
+  year: 2018
+  authors:
+  - 堀井 隆斗
+  title: 12年間のRoboCup参加経験を通じて
+  venue: 計算工学
+  details: 23(1), 3695-3698, {year}.2.
+  visibility: ja
+
+- id: review-2016-009
+  year: 2016
+  authors:
+  - 長井 志江
+  - 堀井 隆斗
+  title: 予測学習に基づく情動の計算論的モデル
+  venue: 人工知能
+  details: 31(5), 694-701, {year}.9.
+  url: https://www.jstage.jst.go.jp/article/jjsai/31/5/31_694/_article/-char/ja
+  visibility: ja
+  en:
+    title: Computational Model of Emotion Based on Predictive Learning
+    authors:
+    - Yukie Nagai
+    - Takato Horii
+    venue: Journal of the Japanese Society for Artificial Intelligence
+    details: 31(5), 694-701, September {year}.
+    translated: true
+  topics:
+    active-inference-emotion-communication: 3
+
+- id: review-2010-010
+  year: 2010
+  authors:
+  - 堀井 隆斗
+  - 杉浦 藤虎
+  title: RoboCup世界大会を経験して — 高専で培った技術力とコミュニケーション能力の集大成 —
+  venue: 日本高専学会誌
+  details: 15(2), 47-50, {year}.7.
+  visibility: ja
+
+- id: review-2009-011
+  year: 2009
+  authors:
+  - 堀井 隆斗
+  - 渡辺 正人
+  - 杉浦 藤虎
+  title: RoboCup SSL (Humanoid)における分散思考型AIサーバの開発に関する研究
+  venue: 国立高等専門学校機構 創造性を育む「卒業研究」集 平成20年度版
+  details: 124, {year}.3.
+  visibility: ja
