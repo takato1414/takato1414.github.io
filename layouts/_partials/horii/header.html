@@ -13,40 +13,20 @@
     {{ $label = cond $ja "English home" "日本語ホーム" }}
   {{ end }}
 {{ end }}
-{{ $contact := "collaboration/" | relLangURL }}
-{{ $current := .Section }}
-{{ if .IsHome }}{{ $current = "home" }}{{ end }}
-{{ if eq .RelPermalink ("experience/" | relLangURL) }}{{ $current = "experience" }}{{ end }}
-{{ if eq .RelPermalink $contact }}{{ $current = "mail" }}{{ end }}
-{{ if eq $current "completed-projects" }}{{ $current = "projects" }}{{ end }}
 <header class="mast{{ if .IsHome }} homebar{{ end }}">
   <div class="wrap bar">
     {{ partial "horii/brand.html" . }}
     <nav id="nav" aria-label="{{ cond $ja "メイン" "Main" }}">
-      <a class="sidebar-home" href="{{ site.Home.RelPermalink }}"{{ if .IsHome }} aria-current="page"{{ end }}>{{ partial "horii/icon.html" "home" }}{{ cond $ja "ホーム" "Home" }}</a>
       {{ range site.Menus.main }}
-        {{ $key := .Page.Section | default "experience" }}
-        <a href="{{ .URL }}"{{ if eq $current $key }} aria-current="{{ if eq $.RelPermalink .URL }}page{{ else }}true{{ end }}"{{ end }}>{{ partial "horii/icon.html" $key }}{{ .Name }}</a>
+        {{ $active := or (eq $.RelPermalink .URL) (and (ne $.Section "") (eq .Page.Section $.Section)) (and (eq $.Section "completed-projects") (eq .Page.Section "projects")) }}
+        <a href="{{ .URL }}"{{ if $active }} aria-current="{{ if eq $.RelPermalink .URL }}page{{ else }}true{{ end }}"{{ end }}>{{ .Name }}</a>
       {{ end }}
-      <a href="{{ $contact }}"{{ if eq $current "mail" }} aria-current="page"{{ end }}>{{ partial "horii/icon.html" "mail" }}{{ cond $ja "共同研究・連絡先" "Contact" }}</a>
+      <a href="{{ "collaboration/" | relLangURL }}"{{ if eq .RelPermalink ("collaboration/" | relLangURL) }} aria-current="page"{{ end }}>{{ cond $ja "共同研究" "Contact" }}</a>
     </nav>
     <div class="tools">
-      <a class="language" lang="{{ $lang }}" hreflang="{{ $lang }}" href="{{ $to }}" aria-label="{{ if $ja }}EN · {{ end }}{{ $label }}" title="{{ $label }}">{{ cond $ja "EN" "日本語" }}</a>
+      <button type="button" id="open-search" class="bare" hidden aria-label="{{ cond $ja "サイト内を検索" "Search site" }}" aria-haspopup="dialog">{{ partial "horii/icon.html" "find" }}</button>
+      <a class="language" lang="{{ $lang }}" hreflang="{{ $lang }}" href="{{ $to }}" aria-label="{{ if $ja }}EN · {{ end }}{{ $label }}" title="{{ $label }}">{{ cond $ja "English" "日本語" }}</a>
       <button class="bare toggle" hidden type="button" aria-controls="nav" aria-expanded="false" aria-label="{{ cond $ja "メニュー" "Menu" }}">{{ partial "horii/icon.html" "menu" }}{{ partial "horii/icon.html" "close" }}</button>
-    </div>
-    <div class="dock">
-      <nav aria-label="{{ cond $ja "よく使うページ" "Shortcuts" }}">
-        {{ $tabs := slice
-           (dict "id" "home" "url" site.Home.RelPermalink "label" (cond $ja "ホーム" "Home"))
-           (dict "id" "research" "url" ("research/" | relLangURL) "label" (cond $ja "研究" "Research"))
-           (dict "id" "publications" "url" ("publications/" | relLangURL) "label" (cond $ja "業績" "Papers"))
-           (dict "id" "mail" "url" $contact "label" (cond $ja "連絡先" "Contact")) }}
-        {{ range $tabs }}
-          {{ $active := or (eq $current .id) (and (eq .id "research") (eq $current "projects")) (and (eq .id "home") (in (slice "blog" "experience") $current)) }}
-          <a href="{{ .url }}"{{ if $active }} aria-current="{{ if eq $.RelPermalink .url }}page{{ else }}true{{ end }}"{{ end }}>{{ partial "horii/icon.html" .id }}{{ .label }}</a>
-        {{ end }}
-      </nav>
-      <button type="button" id="open-search" class="bare" hidden aria-label="{{ cond $ja "サイト内を検索" "Search site" }}" aria-haspopup="dialog">{{ partial "horii/icon.html" "find" }}<span>{{ cond $ja "サイト内を検索" "Search site" }}</span></button>
     </div>
   </div>
 </header>

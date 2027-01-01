@@ -86,6 +86,9 @@
   url: https://arxiv.org/abs/2604.09026
   topics:
     active-inference-norm-creativity: 1
+  style:
+    list_link: false
+    ref_detail_ja: Waterloo, {year}.8.
 
 - id: conf-2026-008
   year: 2026
@@ -123,6 +126,8 @@
   visibility: both
 
 - id: conf-2025-011
+  style:
+    ref_original_title: true
   year: 2025
   authors:
   - Futa Hidaka
@@ -135,6 +140,7 @@
   visibility: both
   en:
     details: September {year}.
+    title_case: true
   topics:
     creativity-systems-model-multiagent: 2
 
@@ -227,8 +233,13 @@
   visibility: both
   topics:
     bmi-shared-control-robot: 1
+  style:
+    ref_link: false
+    ref_year_only: true
 
 - id: conf-2024-017
+  style:
+    ref_original_title: true
   year: 2024
   authors:
   - Naomi Imasato
@@ -241,6 +252,8 @@
   visibility: both
   topics:
     creativity-systems-model-multiagent: 3
+  en:
+    title: '[LBA] Towards Emergence of Human Creativity in silico: Simulation of the Systems Model of Creativity Using Generative AI'
 
 - id: conf-2023-018
   year: 2023
@@ -253,6 +266,8 @@
   venue: Artificial Life Conference Proceedings 35
   details: '{year}.'
   visibility: both
+  en:
+    title_case: true
 
 - id: conf-2020-019
   year: 2020
@@ -319,6 +334,8 @@
   venue: 8th Joint IEEE ICDL-EpiRob
   details: September {year}.
   visibility: both
+  en:
+    title_case: true
 
 - id: conf-2018-024
   year: 2018
@@ -330,6 +347,8 @@
   venue: IEEE RO-MAN
   details: August {year}.
   visibility: both
+  en:
+    title_case: true
 
 - id: conf-2018-025
   year: 2018
@@ -354,6 +373,8 @@
   venue: 5th International Conference on Human-Agent Interaction
   details: October {year}.
   visibility: both
+  en:
+    title_case: true
 
 - id: conf-2017-027
   year: 2017
@@ -368,6 +389,7 @@
   visibility: both
   en:
     venue: HAI 2017 Workshop on Representation Learning for Human and Robot Cognition
+    title_case: true
 
 - id: conf-2017-028
   year: 2017
@@ -381,6 +403,7 @@
   visibility: both
   en:
     venue: HAI 2017 Workshop on Representation Learning for Human and Robot Cognition
+    title_case: true
 
 - id: conf-2017-029
   year: 2017
@@ -406,6 +429,8 @@
   venue: ICRA 2017 Workshop on The Robotic Sense of Touch
   details: May {year}.
   visibility: both
+  en:
+    title_case: true
 
 - id: conf-2016-031
   year: 2016
@@ -420,6 +445,7 @@
   visibility: both
   en:
     venue: Humanoids 2016 Workshop on Tactile Sensing for Manipulation
+    title: Object Classification with Magnetorheological Elastomer-Gel Tactile Sensor that Shows Difference-of-Gaussian-Like Spatial Response
 
 - id: conf-2016-032
   year: 2016
@@ -434,6 +460,7 @@
   visibility: both
   en:
     venue: ICRA 2016 Workshop on Human-Robot Interfaces for Enhanced Physical Interactions
+    title_case: true
 
 - id: conf-2015-033
   year: 2015
@@ -503,6 +530,8 @@
   venue: 4th IEEE ICDL-EpiRob
   details: October {year}.
   visibility: both
+  en:
+    title_case: true
 
 - id: conf-2014-038
   year: 2014
@@ -514,6 +543,8 @@
   venue: '9th ACM/IEEE HRI Workshop on HRI: A Bridge between Robotics and Neuroscience'
   details: March {year}.
   visibility: both
+  en:
+    title_case: true
 
 - id: conf-2013-039
   year: 2013
@@ -528,6 +559,11 @@
   visibility: both
   topics:
     tactile-emotion-development: 2
+  style:
+    ref_link: false
+    ref_no_pages: true
+    ref_title_case_en: true
+    ref_capital_ja: 'emotion:'
 
 - id: conf-2012-040
   year: 2012
@@ -557,6 +593,8 @@
   venue: 2nd International Symposium on Symbiotic Intelligent System
   details: January {year}.
   visibility: both
+  en:
+    title_case: true
 
 - id: conf-2020-042
   year: 2020
@@ -568,6 +606,8 @@
   venue: 2nd International Symposium on Symbiotic Intelligent System
   details: January {year}.
   visibility: both
+  en:
+    title_case: true
 
 - id: conf-2019-043
   year: 2019
@@ -578,6 +618,8 @@
   venue: 1st International Symposium on Symbiotic Intelligent Systems
   details: Osaka, January {year}.
   visibility: both
+  en:
+    title_case: true
 
 - id: conf-2019-044
   year: 2019
@@ -606,6 +648,7 @@
   visibility: both
   en:
     venue: 3rd International Symposium on Cognitive Neuroscience Robotics
+    title_case: true
 
 - id: conf-2016-046
   year: 2016
@@ -618,6 +661,8 @@
   venue: Workshop "From Robotics to Cognitive Interaction and Beyond"
   details: Bielefeld, March {year}.
   visibility: both
+  en:
+    title: A Magnetic-Type Tactile Sensor That Detects Deformation of Its Surface Made of Dual Layer Elastomer
 
 - id: conf-2016-047
   year: 2016

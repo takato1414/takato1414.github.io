@@ -1,0 +1,48 @@
+{{/* Schematic illustration. The two valleys and the path have no measured values. */}}
+<svg class="landform" viewBox="0 0 600 346" fill="none" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="altitude" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="13" y2="315">
+      <stop stop-color="#ac3c2c"/>
+      <stop offset=".32" stop-color="#db7045"/>
+      <stop offset=".52" stop-color="#d2a269"/>
+      <stop offset=".65" stop-color="#549597"/>
+      <stop offset="1" stop-color="#184d67"/>
+    </linearGradient>
+    <linearGradient id="land" x1=".2" y1="0" x2="0" y2="1">
+      <stop stop-color="#f7c9ad"/><stop offset=".55" stop-color="#fff1d7"/><stop offset="1" stop-color="#bcdcdf"/>
+    </linearGradient>
+  </defs>
+  {{/* Project an undulating surface as a family of section curves. */}}
+  {{ $rows := slice }}
+  {{ range $j := seq 0 44 }}
+    {{ $row := slice }}
+    {{ $v := div $j 44.0 }}
+    {{ range $i := seq 0 72 }}
+      {{ $u := div $i 72.0 }}
+      {{ $p := add (mul 54.0 (math.Pow (sub $u 0.3) 2)) (mul 11.0 (math.Pow (sub $v 0.37) 2)) }}
+      {{ $q := add (mul 44.0 (math.Pow (sub $u 0.75) 2)) (mul 13.0 (math.Pow (sub $v 0.52) 2)) }}
+      {{ $r := add (mul 50.0 (math.Pow (sub $u 0.49) 2)) (mul 14.0 (math.Pow (sub $v 0.63) 2)) }}
+      {{ $z := sub (add (mul 146.0 (math.Pow 2.71828183 (mul -1.0 $p))) (mul 116.0 (math.Pow 2.71828183 (mul -1.0 $q)))) (mul 53.0 (math.Pow 2.71828183 (mul -1.0 $r))) }}
+      {{ $z = add $z (mul 12.0 (math.Sin (add (mul 10.0 $u) (mul 4.4 $v)))) }}
+      {{ $x := add 12 (mul 419.0 $u) (mul 152.0 $v) }}
+      {{ $y := sub (add 156.0 (mul 33.0 $u) (mul 132.0 $v)) $z }}
+      {{ $row = $row | append (printf "%.1f,%.1f" $x $y) }}
+    {{ end }}
+    {{ $rows = $rows | append (dict "coords" $row) }}
+  {{ end }}
+  <g stroke="url(#altitude)" stroke-width="1" stroke-linejoin="round">
+    {{ range $j, $row := $rows }}
+      {{ if $j }}
+        {{ $prev := (index $rows (sub $j 1)).coords }}
+        <path fill="url(#land)" fill-opacity=".64" stroke="none" d="M{{ delimit $row.coords " " }} L{{ range $i := seq 72 -1 0 }}{{ index $prev $i }} {{ end }}Z"/>
+        <path stroke-width=".65" stroke-opacity=".78" d="{{ range $i := seq 0 2 72 }}M{{ index $prev $i }} L{{ index $row.coords $i }} {{ end }}"/>
+      {{ end }}
+      <path d="M{{ delimit $row.coords " " }}"/>
+    {{ end }}
+  </g>
+  <g stroke="#382e32" stroke-width="2.6" stroke-linecap="round">
+    <path d="M94 184 C172 203 147 67 210 93 S253 239 317 233 S340 158 412 166 S456 274 536 269" stroke-width="6" stroke="#fffcf6"/>
+    <path d="M94 184 C172 203 147 67 210 93 S253 239 317 233 S340 158 412 166 S456 274 536 269"/>
+    <g fill="#fffcf6"><circle cx="94" cy="184" r="5"/><circle cx="210" cy="93" r="5"/><circle cx="317" cy="233" r="5"/><circle cx="412" cy="166" r="5"/><circle cx="536" cy="269" r="6" fill="#c14a2c"/></g>
+  </g>
+</svg>

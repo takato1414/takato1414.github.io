@@ -19,6 +19,14 @@ TARGET=ROOT/'generated'/'content'
 EXPORT=ROOT/'static'/'exports'
 
 
+def citation(r):
+    title=r['title']
+    if r['url']:
+        title=f"[{title}]({r['url']})"
+    s=f"{', '.join(r['authors'])}. {title}. *{r['venue']}*, {r['details']}"
+    return s+(' **('+r['award']+')**' if r['award'] else '')
+
+
 def markdown(p):
     meta,body=p.read_text(encoding='utf-8')[4:].split('\n---\n',1)
     return yaml.safe_load(meta),body
@@ -89,10 +97,10 @@ def render(lang,index,awards):
         with p.open('a',encoding='utf-8') as f:
             f.write('\n## '+('関連論文' if ja else 'Related publications')+'\n\n')
             for order,key in sorted(refs):
-                f.write('- '+lib.citation(allrows[key])+'\n')
+                f.write('- '+citation(allrows[key])+'\n')
     for r in rows:
         r['bib']=lib.to_bib(r)
-        r['citation']=lib.clean(lib.citation(r)).replace('*','')
+        r['citation']=lib.clean(citation(r)).replace('*','')
         r['topics']=[{'slug':t,'title':markdown(src/'research'/t/'index.md')[0]['title']} for t in r.get('topics',{})]
         r['extra']=[{'label':a,'url':b} for a,b in lib.LINK.findall(r['details'])]+[
                     {'label':a,'url':b} for a,b in r.get('links',{}).items()]
