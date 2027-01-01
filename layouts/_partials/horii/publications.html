@@ -1,16 +1,49 @@
-{{ $ja := eq site.Language.Lang "ja" }}
-<div class="pubfilter" hidden>
-  <label for="filter">{{ cond $ja "キーワード" "Keywords" }}<input id="filter" type="search" placeholder="{{ cond $ja "題名・著者・DOI" "Title, author or DOI" }}"></label>
-  <label for="kind">{{ cond $ja "種別" "Type" }}<select id="kind"><option value="">{{ cond $ja "すべて" "All" }}</option>{{ range .Params.sections }}<option value="{{ .id }}">{{ .content.title }}</option>{{ end }}</select></label>
-  <label for="year">{{ cond $ja "年" "Year" }}<select id="year"><option value="">{{ cond $ja "すべて" "All" }}</option></select></label>
-  <button type="button" id="reset" class="outline">{{ cond $ja "条件を解除" "Clear filters" }}</button>
+{{- $lang := site.Language.Lang -}}
+{{- $ja := eq $lang "ja" -}}
+{{- $db := index hugo.Data.library $lang -}}
+{{- if not $db }}{{ errorf "Run python scripts/prepare.py before hugo" }}{{ end -}}
+<aside class="library-tools" aria-label="{{ cond $ja "資料" "Downloads" }}">
+  <a href="/exports/counts-{{ $lang }}.html">{{ cond $ja "年別集計" "Statistics" }}</a>
+  <a href="/exports/cv-{{ $lang }}.html">{{ cond $ja "印刷用CV" "Printable CV" }}</a>
+  <a href="/exports/works-{{ $lang }}.csv" download data-export="csv">CSV ↓</a>
+  <a href="/exports/works-{{ $lang }}.bib" download data-export="bib">BibTeX ↓</a>
+  <a href="/exports/awards-{{ $lang }}.csv" download>{{ cond $ja "受賞歴" "Awards" }} CSV ↓</a>
+</aside>
+<form class="pubfilter" hidden role="search">
+  <label for="filter">{{ cond $ja "キーワード" "Search" }}<input id="filter" type="search" placeholder="{{ cond $ja "題名・著者・掲載誌・DOI" "Title, author, venue or DOI" }}"></label>
+  <label for="kind">{{ cond $ja "種別" "Type" }}<select id="kind"><option value="">{{ cond $ja "すべて" "All" }}</option>{{ range $db.groups }}<option value="{{ .id }}">{{ .name }} ({{ len .rows }})</option>{{ end }}</select></label>
+  <label for="year">{{ cond $ja "年" "Year" }}<select id="year"><option value="">{{ cond $ja "すべて" "All" }}</option>{{ range $db.years }}<option value="{{ .year }}">{{ .year }}</option>{{ end }}</select></label>
+  <button type="reset" class="outline" id="reset">{{ cond $ja "解除" "Reset" }}</button>
+</form>
+<div class="pub-status"><p class="meta" role="status" id="count">{{ $db.total }}{{ cond $ja "件" " entries" }}</p>
+  <button class="more" type="button" id="selected" aria-pressed="false" hidden>{{ cond $ja "主要論文のみ" "Selected only" }}</button>
 </div>
-<div class="pub-status"><p class="meta" role="status" id="count"></p><a class="more" href="{{ site.Home.RelPermalink }}#papers">{{ cond $ja "主要論文" "Selected papers" }}{{ partial "horii/icon.html" "arrow" }}</a></div>
 <div class="publication-list">
-  {{ range .Params.sections }}
-    <section class="bibliography" id="{{ .id }}" data-pagefind-meta="section:{{ .content.title }}">
-      <h2>{{ .content.title }}</h2>
-      {{ .content.text | markdownify }}
-    </section>
+  {{ range $db.groups }}
+  <section class="bibliography" id="{{ .id }}">
+    <h2>{{ .name }} <span>{{ len .rows }}</span></h2>
+    <ol class="plain">
+    {{ range .rows }}
+      <li class="work" id="work-{{ .id }}" data-id="{{ .id }}" data-year="{{ .year }}"{{ if .featured }} data-selected{{ end }}>
+        <time>{{ .year }}</time>
+        <div>
+          <h3>{{ if .url }}<a href="{{ .url }}">{{ .title }}</a>{{ else }}{{ .title }}{{ end }}</h3>
+          <p class="people">{{ range $i,$a := .authors }}{{ if $i }}, {{ end }}{{ if in (slice "Takato Horii" "堀井 隆斗" "堀井隆斗") $a }}<strong>{{ $a }}</strong>{{ else }}{{ $a }}{{ end }}{{ end }}</p>
+          <p class="where">{{ .venue }}, {{ .display }}{{ with .award }} <strong>{{ . }}</strong>{{ end }}</p>
+          <div class="work-links">
+            {{ with .slug }}<a href="{{ (printf "publications/%s/" .) | relLangURL }}">{{ cond $ja "論文概要" "Abstract" }}</a>{{ end }}
+            {{ range .topics }}<a href="{{ (printf "research/%s/" .slug) | relLangURL }}">{{ .title }}</a>{{ end }}
+            {{ range .extra }}<a href="{{ .url }}">{{ .label }}</a>{{ end }}
+          </div>
+          <details class="bib"><summary>BibTeX</summary>
+            <button type="button" class="more copy-bib" hidden>{{ cond $ja "コピー" "Copy" }}</button>
+            <pre>{{ .bib }}</pre>
+          </details>
+        </div>
+      </li>
+    {{ end }}
+    </ol>
+  </section>
   {{ end }}
 </div>
+<span role="status" id="export-status"></span>

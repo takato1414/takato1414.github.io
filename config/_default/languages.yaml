@@ -1,7 +1,7 @@
 # デフォルト言語（日本語）
 ja:
   locale: ja
-  contentDir: content/ja
+  contentDir: generated/content/ja
   title: "堀井隆斗 | 大阪大学"
   params:
     description: "堀井隆斗（大阪大学 准教授）の個人サイト"
@@ -12,7 +12,7 @@ ja:
 # 英語
 en:
   locale: en-us
-  contentDir: content/en
+  contentDir: generated/content/en
   title: "Takato Horii | The University of Osaka"
   params:
     description: "Personal website of Takato Horii, Associate Professor at The University of Osaka"

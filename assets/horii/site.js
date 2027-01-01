@@ -149,54 +149,6 @@
     });
   }
 
-  if ($('.pubfilter')) {
-    const search = $('#filter'), kind = $('#kind'), year = $('#year'), count = $('#count');
-    const list = [...document.querySelectorAll('.bibliography')];
-    const entries = [...document.querySelectorAll('.bibliography li')].map(node => {
-      const visible = node.cloneNode(true);
-      for (const link of visible.querySelectorAll('a')) link.replaceWith(' ');
-      const dates = (visible.textContent.replace(/arXiv:\s*\d{4}\.\d+/gi,'').match(/\b(?:19|20)\d{2}\b/g) || []);
-      return {node, section:node.closest('.bibliography').id, year:dates.at(-1),
-        match:norm(node.textContent + ' ' + [...node.querySelectorAll('a')].map(a => a.href).join(' '))};
-    });
-    for (const y of [...new Set(entries.map(i=>i.year).filter(Boolean))].sort().reverse()) year.add(new Option(y,y));
-    const url = new URL(location.href);
-    search.value = url.searchParams.get('q') || '';
-    for (const field of [kind,year]) {
-      const val = url.searchParams.get(field.id);
-      if (val && [...field.options].some(o=>o.value === val)) field.value = val;
-    }
-    function apply(changeURL) {
-      const terms = words(search.value).map(norm);
-      let n = 0;
-      for (const entry of entries) {
-        entry.node.hidden = !!((kind.value && entry.section !== kind.value) ||
-          (year.value && entry.year !== year.value) || !terms.every(t=>entry.match.includes(t)));
-        if (!entry.node.hidden) n++;
-      }
-      for (const section of list) section.hidden = !section.querySelector('li:not([hidden])');
-      count.textContent = n ? (ja ? '全' + entries.length + '件中' + n + '件を表示' : n + ' of ' + entries.length + ' entries') :
-        (ja ? '該当する業績がありません。条件を解除してお試しください。' : 'No matches. Try clearing the filters.');
-      if (changeURL && /^https?:$/.test(location.protocol) && !document.body.dataset.preview) {
-        const next = new URL(location.href);
-        for (const [key,val] of [['q',search.value],['kind',kind.value],['year',year.value]]) {
-          if (val) next.searchParams.set(key,val);
-          else next.searchParams.delete(key);
-        }
-        next.hash = '';
-        history.replaceState(null,'',next);
-      }
-    }
-    for (const input of [search,kind,year]) input.addEventListener('input',()=>apply(true));
-    $('#reset').addEventListener('click', () => {
-      search.value = kind.value = year.value = '';
-      apply(true);
-      search.focus();
-    });
-    $('.pubfilter').hidden = false;
-    apply(false);
-  }
-
   const copy = $('#copy');
   if (copy && navigator.clipboard) {
     copy.hidden = false;

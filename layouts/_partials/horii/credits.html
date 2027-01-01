@@ -1,9 +1,11 @@
 {{ $ja := eq site.Language.Lang "ja" }}
 <details class="sources meta"><summary>{{ cond $ja "図版の出典" "Image credits" }}</summary>
   <ul>
-    <li>K. Yanagida, K. Miyazawa &amp; T. Horii, <a href="https://arxiv.org/abs/2608.28090">Stay Seated</a> (2026), Fig. 6, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</li>
-    <li>Y. Nagai, Y. Terasawa &amp; T. Horii, <a href="https://doi.org/10.1016/j.cobeha.2026.101703">Emotion as dynamics in embodied predictive processing</a> (2027), Fig. 2b, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</li>
-    <li>K. Obata, T. Aoki, T. Horii, T. Taniguchi &amp; T. Nagai, <a href="https://arxiv.org/abs/2410.21040">LiP-LLM</a> (2024), Fig. 2a, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</li>
+    {{ range site.Home.Params.cases }}
+      {{ $paper := .paper }}{{ $year := .year }}
+      {{ if eq .image "lip-llm" }}{{ $paper = "https://arxiv.org/abs/2410.21040" }}{{ $year = 2024 }}{{ end }}
+      <li>{{ .citation }}, <a href="{{ $paper }}">{{ .paper_title }}</a> ({{ $year }}), Fig. {{ index (dict "seated" "6" "landscape" "2b" "lip-llm" "2a") .image }}, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</li>
+    {{ end }}
   </ul>
   <p>{{ cond $ja "各図の一部を抜粋し、画面幅に合わせて表示しています。" "Excerpts from the figures, cropped to fit the layout." }}</p>
 </details>

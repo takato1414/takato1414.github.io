@@ -1,4 +1,4 @@
-"""Check generated bilingual Hugo pages and local resources with Python 3."""
+"""Check generated bilingual pages and local resources with Python 3."""
 import argparse
 import json
 from collections import Counter
@@ -71,7 +71,7 @@ def check(root, previous):
         if page.redirect:
             counts["redirects"] += 1
             continue
-        expected = "en" if path.startswith("/en/") else "ja"
+        expected = "en" if path.startswith("/en/") or path in ("/exports/cv-en.html","/exports/counts-en.html") else "ja"
         counts[expected] += 1
         if page.lang != expected:
             page.problems.append("unexpected document language")

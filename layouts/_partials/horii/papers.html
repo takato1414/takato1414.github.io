@@ -1,6 +1,10 @@
+{{ $db := index hugo.Data.library site.Language.Lang }}
 <ul class="plain papers">
-  {{ range . }}
-    <li><a href="{{ .RelPermalink }}"><time>{{ .Date.Format "2006" }}</time>
-    <div><h3 lang="en">{{ .Title }}</h3><p class="meta">{{ .Params.publication | markdownify }}</p></div>{{ partial "horii/icon.html" "arrow" }}</a></li>
+  {{ range $db.selected }}
+    {{ $url := printf "%spublications/#work-%s" site.Home.RelPermalink .id }}
+    {{ if .url }}{{ $url = .url }}{{ end }}
+    {{ with .slug }}{{ $url = printf "%spublications/%s/" site.Home.RelPermalink . }}{{ end }}
+    <li><a href="{{ $url }}"><time>{{ .year }}</time>
+    <div><h3>{{ .title }}</h3><p class="meta">{{ .venue }}, {{ .display }}</p></div>{{ partial "horii/icon.html" "arrow" }}</a></li>
   {{ end }}
 </ul>

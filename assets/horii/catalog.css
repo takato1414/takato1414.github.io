@@ -1,0 +1,50 @@
+.library-tools,.work-links {display:flex;flex-wrap:wrap;align-items:center;gap:0 1.25rem}
+.library-tools {margin-block:-.5rem 1.25rem}
+.library-tools a,.work-links a,.bib summary,.pub-status button,.copy-bib {display:inline-flex;align-items:center;min-height:2.75rem;font-size:.9375rem;text-decoration:none;color:var(--blue);font-weight:550}
+.library-tools a:hover,.work-links a:hover, .bib summary:hover{text-decoration:underline}
+.pub-status button[aria-pressed=true]{background:var(--tint);box-shadow:inset 0 0 0 1px currentColor;border-radius:.5rem}
+.pub-status button[aria-pressed=true]::before{content:"✓";margin-right:.5rem}
+.bibliography h2 span {margin-inline-start:.25rem;font-size:1rem;color:var(--muted);font-weight:500}
+.bibliography .work{display:grid;grid-template-columns:3.25rem minmax(0,1fr);gap:0 1rem;max-width:none;padding:1.25rem 0 1rem;line-height:1.55;border-top:1px solid var(--rule)}
+.bibliography .work time,.bibliography .work .where {font-size:.9375rem;color:var(--muted)}
+.bibliography .work time {font-weight:600;font-variant-numeric:tabular-nums}
+.bibliography .work h3 {font-size:1.125rem;line-height:1.5;letter-spacing:0;text-wrap:pretty}
+.bibliography .work h3 a{font:inherit;text-decoration:none;color:var(--ink)}
+.bibliography .work h3 a:hover {color:var(--blue);text-decoration:underline}
+.bibliography .people {font-size:1rem;margin-block:.375rem .125rem}
+.bibliography .where strong {color:var(--blue)}
+.bibliography .work-links,.bibliography .bib:not([open]){display:inline}
+.bibliography .work-links a {margin-right:1rem}
+.bib summary::before{content:"+";margin-right:.25rem}
+.bib[open] summary::before{content:"−"}
+.bib pre {font: .875rem/1.6 ui-monospace,monospace;white-space:pre-wrap;overflow-wrap:anywhere;background:var(--wash);padding:1rem;border-radius:.5rem;margin:0}
+.bib .copy-bib{margin-inline-start:1rem}
+.work:target{background:var(--tint)}
+#export-status:not(:empty){display:block;padding:1rem 0}
+@media(max-width:38rem){
+ .bibliography .work {grid-template-columns:minmax(0,1fr);gap:.25rem}
+ .library-tools {gap:0 1rem}
+}
+@media print {
+  .library-tools,.work-links,.bib,.pubfilter,.pub-status{display:none!important}
+  .bibliography .work{display:block;break-inside:avoid}
+}
+[hidden]{display:none!important}
+
+@media(max-width:40rem){
+ .page:has(.pubfilter) .trail,.inside:has(.pubfilter) .crumbs {display:none}
+ .page:has(.pubfilter) h1,.inside:has(.pubfilter) .page-title {margin:0 0 .75rem}
+ .page .library-tools,.inside .library-tools {gap:0 1rem;margin-block:0 .75rem}
+ .page .pubfilter,.inside .pubfilter {grid-template-columns:minmax(0,1fr) 5.5rem auto;gap:.5rem;padding:.75rem}
+ .page .pubfilter label:first-child,.inside .pubfilter label:first-child{grid-column:1/-1}
+ .page .pubfilter label:not(:first-child),.inside .pubfilter label:not(:first-child){grid-column:auto}
+ .pubfilter :is(input, select){min-width:0}
+ .page .pubfilter button,.inside .pubfilter button {padding:.5rem}
+ .page .pub-status,.inside .pub-status {margin-block:.5rem 1rem}
+ .page .pub-status button,.inside .pub-status button{padding-inline:.5rem}
+}
+@media(max-width:22rem){
+ .page .pubfilter,.inside .pubfilter{grid-template-columns:minmax(0,1fr) 5rem}
+ .page .pubfilter label:first-child,.inside .pubfilter label:first-child{grid-column:1}
+ .pubfilter #reset{grid-row:1;grid-column:2;justify-self:stretch}
+}

@@ -2,7 +2,7 @@
 <article>
 {{ if eq .Section "publications" }}
   <p class="authors">{{ delimit .Params.paper_authors ", " | markdownify }}</p>
-  <p class="meta">{{ .Params.publication | markdownify }}, {{ .Date.Format "2006" }}</p>
+  <p class="meta">{{ .Params.publication | markdownify }}</p>
   <p class="lead">{{ .Params.abstract }}</p>
   <div class="actions">{{ range .Params.links }}<a class="cta" href="{{ .url }}">{{ .label }}{{ partial "horii/icon.html" "out" }}</a>{{ end }}</div>
 {{ end }}

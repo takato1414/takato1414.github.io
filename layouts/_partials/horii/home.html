@@ -28,7 +28,7 @@
 </div>
 <section class="wrap block" id="papers">
   {{ partial "horii/heading.html" (dict "title" (cond $ja "主要論文" "Selected papers") "url" ("publications/" | relLangURL) "link" (cond $ja "研究業績一覧" "All publications")) }}
-  {{ partial "horii/papers.html" (where (where site.RegularPages "Section" "publications") "Params.featured" true).ByDate.Reverse }}
+  {{ partial "horii/papers.html" . }}
 </section>
 <section class="wrap block" id="projects">
   {{ partial "horii/heading.html" (dict "title" (cond $ja "研究プロジェクト" "Projects") "url" ("projects/" | relLangURL) "link" (cond $ja "プロジェクト一覧" "All projects")) }}

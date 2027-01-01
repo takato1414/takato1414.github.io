@@ -3,6 +3,7 @@
 {{- range site.Pages -}}
   {{- if and (or .IsSection .IsPage) .Title (ne .Section "authors") -}}
     {{- $text := delimit (slice (.Params.summary | default "") (.Params.abstract | default "") (.Params.lead | default "") (delimit (.Params.paper_authors | default slice) " ") (delimit (.Params.tags | default slice) " ") (.Plain | default "")) " " -}}
+    {{- if and .IsSection (eq .Section "publications") }}{{ $text = (index hugo.Data.library site.Language.Lang).search }}{{ end -}}
     {{- range .Params.sections -}}
       {{- $text = printf "%s %s %s" $text (.content.title | default "") (.content.text | default "") -}}
     {{- end -}}

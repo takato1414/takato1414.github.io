@@ -43,8 +43,9 @@
     <script type="application/ld+json">{{ $person | jsonify | safeJS }}</script>
   {{ end }}
   <link rel="icon" href="{{ (resources.Get "horii/mark.svg").RelPermalink }}" type="image/svg+xml">
-  {{ with resources.Get "horii/site.css" | minify | fingerprint }}<link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">{{ end }}
+  {{ with slice (resources.Get "horii/site.css") (resources.Get "horii/catalog.css") | resources.Concat "horii/site-bundle.css" | minify | fingerprint }}<link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">{{ end }}
   {{ with resources.Get "horii/site.js" | minify | fingerprint }}<script defer src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}"></script>{{ end }}
+  {{ if and .IsSection (eq .Section "publications") }}<script defer src="/catalog.js"></script>{{ end }}
 </head>
 <body id="top" data-root="{{ site.Home.RelPermalink }}">
 <a class="skip" href="#main">{{ cond $ja "本文へ移動" "Skip to content" }}</a>
