@@ -1,0 +1,12 @@
+{{- $ja := eq site.Language.Lang "ja" -}}
+<div class="signature">
+  <h1>{{ cond $ja "堀井 隆斗" "Takato Horii" }}</h1>
+  <span class="alternate" lang="{{ cond $ja "en" "ja" }}">{{ cond $ja "Takato Horii" "堀井 隆斗" }}</span>
+</div>
+<p class="office">{{ if $ja }}<span>大阪大学大学院</span><span>基礎工学研究科</span>&ensp;<span>准教授</span>{{ else }}<span>Associate Professor,</span> <span>The University of Osaka</span>{{ end }}</p>
+<p class="overview" id="section-markdown">{{ if $ja }}人の感情やコミュニケーションの発達を、ロボットや計算モデルを用いて研究しています。近年は、ロボットが人から技能を学び、人や他のロボットと協調して作業するための技術を開発しています。{{ else }}I use robots and computational models to study how emotions and communication develop. I also work on robots that learn skills from people and coordinate their actions with humans and other robots.{{ end }}</p>
+<div class="shortcuts">
+  <a href="{{ "experience/" | relLangURL }}">{{ cond $ja "プロフィール" "Profile" }}</a>
+  <a href="{{ "publications/" | relLangURL }}">{{ cond $ja "研究業績" "Publications" }}</a>
+  <a href="{{ "collaboration/" | relLangURL }}">{{ cond $ja "共同研究・連絡先" "Contact" }}</a>
+</div>

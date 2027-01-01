@@ -1,42 +1,85 @@
 {{ $ja := eq site.Language.Lang "ja" }}
-<div class="wrap portrait" id="section-resume-biography-3">
-  {{ partial "horii/img.html" (dict "img" (resources.Get "media/authors/me.jpg") "width" 360 "sizes" "(min-width: 40rem) 8rem, 5rem" "alt" "" "eager" true) }}
-  <div class="signature" id="section-markdown">
-    <h1>{{ cond $ja "堀井 隆斗" "Takato Horii" }}</h1>
-    {{ if $ja }}<span class="roman" lang="en">Takato Horii</span>{{ end }}
-  </div>
-  {{ partial "horii/affiliation.html" . }}
-  <p class="field">{{ .Params.field }}</p>
-</div>
-<div class="wrap dashboard">
-<section id="research" class="highlights" aria-label="{{ cond $ja "研究紹介" "Research highlights" }}">
-  <div class="selector" hidden role="tablist" aria-label="{{ cond $ja "研究の切り替え" "Choose study" }}">
-    {{ range $i, $case := .Params.cases }}
-      <button type="button" role="tab" aria-controls="work-{{ .image }}" id="choose-{{ .image }}" aria-selected="{{ eq $i 0 }}" tabindex="{{ cond (eq $i 0) 0 -1 }}">{{ .tab }}</button>
+<div class="hero" id="section-resume-biography-3">
+  <div class="stage">
+    {{ with site.GetPage "/blog/nyu-creo-seminar2026-talk" }}
+      <a class="lecture" href="{{ .RelPermalink }}">
+        {{ partial "horii/img.html" (dict "img" (.Resources.GetMatch "featured.*") "width" 1660 "sizes" "(min-width: 55rem) 54vw, 100vw" "eager" true "alt" (cond $ja "ニューヨーク大学で講演する堀井隆斗" "Takato Horii speaking at New York University")) }}
+        <span>NYU CREO Seminar&ensp;·&ensp;{{ .Date.Format "2006.01" }}</span>
+      </a>
     {{ end }}
+    <div class="identity">
+       <p class="specialty">{{ .Params.field }}</p>
+       {{ partial "horii/intro.html" . }}
+    </div>
   </div>
-  {{ partial "horii/cases.html" . }}
-  <div class="line">
-    <a class="more" href="{{ "research/" | relLangURL }}">{{ cond $ja "研究テーマ一覧" "All research" }}{{ partial "horii/icon.html" "arrow" }}</a>
-    {{ partial "horii/credits.html" . }}
-  </div>
-</section>
-<section class="block" id="news">
-  {{ partial "horii/heading.html" (dict "title" (cond $ja "お知らせ" "News") "url" ("blog/" | relLangURL) "link" (cond $ja "すべて" "See all")) }}
-  {{ partial "horii/news.html" (first 3 (where site.RegularPages "Section" "blog").ByDate.Reverse) }}
-</section>
 </div>
-<section class="wrap block" id="papers">
-  {{ partial "horii/heading.html" (dict "title" (cond $ja "主要論文" "Selected papers") "url" ("publications/" | relLangURL) "link" (cond $ja "研究業績一覧" "All publications")) }}
-  {{ partial "horii/papers.html" . }}
+
+{{/* Date ties follow the public site's title order. */}}
+{{ $posts := (where site.RegularPages "Section" "blog").ByTitle }}
+{{ $latest := first 3 (sort $posts "Date" "desc") }}
+<section class="wrap ribbon updates" id="news">
+  <div class="ruler">
+    <h2>{{ cond $ja "お知らせ" "News" }}</h2>
+    <a href="{{ "blog/" | relLangURL }}">{{ cond $ja "お知らせ一覧" "All news" }}</a>
+  </div>
+  {{ partial "horii/news.html" $latest }}
 </section>
-<section class="wrap block" id="projects">
-  {{ partial "horii/heading.html" (dict "title" (cond $ja "研究プロジェクト" "Projects") "url" ("projects/" | relLangURL) "link" (cond $ja "プロジェクト一覧" "All projects")) }}
-  <ul class="plain rows">
-    {{ range slice "shipyard-ai-cobot" "social-touch" "moonshot-cybernetic-avatar" }}
-      {{ with site.GetPage (printf "/projects/%s" .) }}
-      <li><a href="{{ .RelPermalink }}"><span>{{ .Title }}</span>{{ partial "horii/icon.html" "arrow" }}</a></li>
+<div class="research-band">
+  <section class="wrap ribbon" id="research">
+    <div class="ruler">
+      <h2>{{ cond $ja "研究テーマ" "Research" }}</h2>
+      <a href="{{ "research/" | relLangURL }}">{{ cond $ja "研究テーマ一覧" "All topics" }}</a>
+    </div>
+    <div class="fields">
+      {{ range $i,$slug := slice "autonomous-intelligence" "emotion-consciousness" }}
+      {{ with site.GetPage (printf "/research/%s" $slug) }}
+        <article>
+          <a href="{{ .RelPermalink }}">
+            <div class="study-visual {{ if $i }}mind{{ else }}robot{{ end }}">
+              {{ if $i }}
+                {{ range hugo.Sites }}{{ if eq .Language.Lang "ja" }}
+                  {{ with (.GetPage "/blog/cobeha-emotion-embodied-predictive-processing").Resources.GetMatch "featured.*" }}
+                    {{ partial "horii/img.html" (dict "img" . "width" 1040 "sizes" "(min-width: 48rem) 33rem, 100vw" "alt" "") }}
+                  {{ end }}
+                {{ end }}{{ end }}
+              {{ else }}
+                {{ partial "horii/img.html" (dict "img" (resources.Get "horii/seated.jpg") "width" 1080 "sizes" "(min-width: 48rem) 33rem, 100vw" "alt" "") }}
+              {{ end }}
+            </div>
+            <h3>{{ .Title }}</h3>
+            <p>{{ .Params.summary }}</p>
+          </a>
+        </article>
       {{ end }}
-    {{ end }}
-  </ul>
-</section>
+      {{ end }}
+    </div>
+    {{ partial "horii/credits.html" . }}
+  </section>
+</div>
+<div class="wrap study-index">
+  <section class="ribbon" id="papers">
+    <div class="ruler">
+      <h2>{{ cond $ja "主要論文" "Selected papers" }}</h2>
+      <a href="{{ "publications/" | relLangURL }}">{{ cond $ja "業績一覧" "Publications" }}</a>
+    </div>
+    {{ partial "horii/papers.html" . }}
+  </section>
+  <section class="ribbon" id="projects">
+    <div class="ruler">
+      <h2>{{ cond $ja "研究プロジェクト" "Projects" }}</h2>
+      <a href="{{ "projects/" | relLangURL }}">{{ cond $ja "一覧" "All projects" }}</a>
+    </div>
+    <ul class="plain rows">
+      {{ range first 4 (where site.RegularPages "Section" "projects").ByDate.Reverse }}
+        <li><a href="{{ .RelPermalink }}"><span>{{ .Title }}</span></a></li>
+      {{ end }}
+    </ul>
+    <h2 class="labs-heading">{{ cond $ja "所属研究室" "Research groups" }}</h2>
+    {{ $me := partial "horii/identity.html" . }}
+    <ul class="plain labs">
+      {{ range $me.research_groups }}
+        <li><a href="{{ .url }}">{{ with resources.Get .logo }}<img src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="" loading="lazy">{{ end }}<span>{{ .name }}<wbr> {{ .sub }}</span></a></li>
+      {{ end }}
+    </ul>
+  </section>
+</div>

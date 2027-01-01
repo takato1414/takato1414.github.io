@@ -1,8 +1,33 @@
-<ul class="news plain">
+{{- $ja := eq site.Language.Lang "ja" -}}
+{{- $copy := index hugo.Data.cards site.Language.Lang -}}
+<ul class="dispatches plain">
   {{ range . }}
-  <li><a href="{{ .RelPermalink }}">
-    <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006.01.02" }}</time>
-    <span>{{ .Title }}</span>{{ partial "horii/icon.html" "arrow" }}
-  </a></li>
+    {{ $slug := path.Base .File.Dir }}
+    {{ $card := index $copy $slug }}
+    {{ $image := .Resources.GetMatch "featured.*" }}
+    {{ $kind := cond $ja "お知らせ" "News" }}
+    {{ with .Params.tags }}{{ $kind = index . 0 }}{{ end }}
+    <li>
+      <article class="dispatch">
+        <a class="dispatch-link" href="{{ .RelPermalink }}">
+          <div class="artwork">
+            {{ if $image }}
+              {{ partial "horii/img.html" (dict "img" $image "width" 960 "sizes" "(min-width:64rem) 26rem, (min-width:42rem) 48vw, 100vw" "alt" "") }}
+            {{ else }}
+              <span class="no-image">{{ $card.category | default $kind }}</span>
+            {{ end }}
+          </div>
+          <div class="copy">
+            <div class="byline">
+              <span>{{ $card.category | default $kind }}</span>
+              <time datetime="{{ .Date.Format "2006-01-02" }}">{{ if $ja }}{{ .Date.Format "2006.01.02" }}{{ else }}{{ .Date.Format "2 Jan 2006" }}{{ end }}</time>
+            </div>
+            <h3>{{ with $card.phrases }}{{ range . }}<span>{{ . }}</span>{{ end }}{{ else }}{{ $card.heading | default .Title }}{{ end }}</h3>
+            {{ if $card.intro }}<p>{{ $card.intro }}</p>{{ else }}{{ with .Summary | plainify | htmlUnescape }}<p>{{ . | truncate 105 }}</p>{{ end }}{{ end }}
+            <span class="read">{{ cond $ja "続きを読む" "Read more" }}</span>
+          </div>
+        </a>
+      </article>
+    </li>
   {{ end }}
 </ul>

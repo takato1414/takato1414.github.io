@@ -1,6 +1,6 @@
 # 研究業績の更新方法
 
-業績と受賞歴の編集先は [publications/catalog の catalog](https://github.com/takato1414/takato1414.github.io/tree/publications/catalog/catalog) です。サイトのデザインが変わっても、このフォルダを引き継ぎます。編集は論文や発表ごとに一度で済みます。
+業績と受賞歴の編集先は [公開サイトの共通台帳](https://github.com/takato1414/takato1414.github.io/tree/main/catalog) です。サイトのデザインが変わっても、このフォルダを引き継ぎます。編集は論文や発表ごとに一度で済みます。
 
 ## 1件追加する
 
@@ -54,18 +54,6 @@ python3 catalog/library.py import-bib new.bib --visibility both
 
 ## デザインへの反映
 
-台帳の修正を publications/catalog にコミットしたあと、採用するデザインのブランチで以下を実行し、取り込んだ内容を確認してからビルドします。両方を比較する期間は両方で実行します。台帳の変更が他のブランチや公開サイトへ即時に配信されることはありません。
+比較用のブランチには、作成時の main と同じレコード、受賞歴、読み込み処理が含まれています。業績を編集する場合は公開サイトの共通台帳を更新します。このブランチへ自動転記される仕組みはありません。
 
-~~~sh
-git fetch origin
-git merge origin/publications/catalog
-npm run build
-~~~
-
-比較中に同じ台帳を使って試すには、別の作業ディレクトリに置いた catalog を CATALOG_DIR で指定できます。コマンド本体は各サイトに取り込まれた版を使います。採用後に管理先を main に一本化する場合にも、catalog 以下の構成は共通です。
-
-現行の Hugo のように sections で一覧を記述するサイトには、次のコマンドで日英の業績一覧と経歴の4ファイルを別の新規ディレクトリに書き出せます。既存のソースを上書きしません。差分をレビューしてから適用します。旧構成では研究テーマと個別ページはこのコマンドの対象外です。
-
-~~~sh
-python3 catalog/legacy.py . /tmp/horii-hugo-review
-~~~
+手元の main の台帳を指定して内容を確認する場合は、CATALOG_DIR にその catalog ディレクトリのパスを設定して python3 scripts/prepare.py を実行した後、ルートの README に従ってビルドしてください。新しい項目が導入された場合は読み込み処理とテストもあわせて確認します。
