@@ -1,24 +1,25 @@
 {{ $ja := eq site.Language.Lang "ja" }}
-<div class="cases grid">
-  {{ range site.Home.Params.cases }}
+{{ $level := cond .IsHome "h2" "h3" }}
+<div class="studies">
+  {{ range $i, $case := site.Home.Params.cases }}
     {{ $image := resources.Get "horii/seated.jpg" }}
     {{ if eq .image "lip-llm" }}{{ $image = resources.Get "horii/lip-llm.png" }}{{ end }}
     {{ if eq .image "landscape" }}
       {{ range hugo.Sites }}{{ if eq .Language.Lang "ja" }}{{ $image = (.GetPage "/blog/cobeha-emotion-embodied-predictive-processing").Resources.GetMatch "featured.*" }}{{ end }}{{ end }}
     {{ end }}
-    <article class="story">
-      <div class="photo {{ .image }}">{{ partial "horii/img.html" (dict "img" $image "alt" .alt "width" 900 "sizes" "(min-width: 64rem) 24rem, (min-width: 40rem) 50vw, 100vw") }}</div>
-      <p class="topic">{{ .label }}</p>
-      <h3><a href="{{ if .path }}{{ (site.GetPage .path).RelPermalink }}{{ else }}{{ .url }}{{ end }}">{{ .title }}{{ partial "horii/icon.html" (cond (isset . "url") "out" "arrow") }}</a></h3>
-      <p>{{ .text }}</p>
-    </article>
+    <div class="story" id="work-{{ .image }}">
+      <div class="photo {{ .image }}">
+        {{ partial "horii/img.html" (dict "img" $image "alt" .alt "width" 1280 "sizes" (cond $.IsHome "(min-width: 75rem) 44rem, 100vw" "(min-width: 40rem) 16rem, 100vw") "eager" (and $.IsHome (eq $i 0))) }}
+      </div>
+      <div class="caption">
+        {{ if eq $level "h2" }}<h2>{{ .title }}</h2>{{ else }}<h3>{{ .title }}</h3>{{ end }}
+        <p>{{ .text }}</p>
+        <p class="meta">{{ .citation }}<span lang="en">{{ .venue }}</span></p>
+        <div class="study-links">
+          {{ with .path }}<a class="more" href="{{ (site.GetPage .).RelPermalink }}" aria-label="{{ if eq $case.image "lip-llm" }}{{ cond $ja "論文概要" "Abstract" }}{{ else }}{{ cond $ja "関連記事" "News article" }}{{ end }} · {{ $case.title }}">{{ if eq $case.image "lip-llm" }}{{ cond $ja "論文概要" "Abstract" }}{{ else }}{{ cond $ja "関連記事" "News article" }}{{ end }}{{ partial "horii/icon.html" "arrow" }}</a>{{ end }}
+          <a class="more" href="{{ .paper }}" aria-label="{{ cond $ja "論文" "Paper" }} · {{ .title }}">{{ cond $ja "論文" "Paper" }}{{ partial "horii/icon.html" "out" }}</a>
+        </div>
+      </div>
+    </div>
   {{ end }}
 </div>
-<details class="sources meta"><summary>{{ cond $ja "図版の出典" "Image credits" }}</summary>
-  <ul>
-    <li>K. Yanagida, K. Miyazawa &amp; T. Horii, <a href="https://arxiv.org/abs/2608.28090">Stay Seated</a> (2026), Fig. 6, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</li>
-    <li>Y. Nagai, Y. Terasawa &amp; T. Horii, <a href="https://doi.org/10.1016/j.cobeha.2026.101703">Emotion as dynamics in embodied predictive processing</a> (2027), Fig. 2b, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</li>
-    <li>K. Obata, T. Aoki, T. Horii, T. Taniguchi &amp; T. Nagai, <a href="https://arxiv.org/abs/2410.21040">LiP-LLM</a> (2024), Fig. 2a, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</li>
-  </ul>
-  <p>{{ cond $ja "各図の一部を抜粋し、画面幅に合わせて表示しています。" "Excerpts from the figures, cropped to fit the layout." }}</p>
-</details>

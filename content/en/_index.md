@@ -1,28 +1,35 @@
 ---
 title: Takato Horii
 date: 2022-10-24
-description: Takato Horii studies how emotions develop and how robots learn from people at The University of Osaka. Explore his research, publications and collaborative projects.
-position: Associate Professor, The University of Osaka
+description: Takato Horii, Associate Professor at The University of Osaka. Cognitive developmental robotics and robot learning.
+position: The University of Osaka
+role: Associate Professor
 field: Cognitive developmental robotics and robot learning
-intro: I use robots and computational models to study how human emotions and communication develop. I also work on robots that learn skills from people and coordinate their actions with humans and other robots.
-lecture: Discussing multi-robot coordination at NYU
 cases:
   - image: seated
-    alt: A humanoid robot propels an office chair by pushing against the floor with its feet.
-    label: Real-world robotics
-    title: A robot that moves while seated
-    text: A humanoid learned to push an ordinary office chair with its feet in simulation. We tested the same policy on a physical robot without extra training.
+    tab: Motion
+    alt: A humanoid robot sits on an office chair with its feet on the floor.
+    title: A humanoid on an office chair
+    text: The robot pushes off the floor to move in any direction. It uses only joint feedback and a target velocity, with no information about the chair’s position or the orientation of its wheels.
+    citation: Kango Yanagida, Kazuki Miyazawa & Takato Horii
+    venue: Humanoids 2026
     path: blog/humanoids2026-yanagida-stay-seated
+    paper: https://arxiv.org/abs/2608.28090
   - image: landscape
-    alt: A model of emotional trajectories across a changing landscape.
-    label: Computational models of emotion
+    tab: Emotion
+    alt: A trajectory across a landscape that changes with the state of the body and its surroundings.
     title: How the body shapes emotion
-    text: The same event can feel different as our posture, heartbeat and surroundings change. We describe emotions as paths through a landscape shaped by these signals.
-    url: https://doi.org/10.1016/j.cobeha.2026.101703
+    text: We describe changes in emotion as a path across a landscape. As the state of the body changes, the landscape itself changes too.
+    citation: Yukie Nagai, Yuri Terasawa & Takato Horii
+    venue: Current Opinion in Behavioral Sciences
+    paper: https://doi.org/10.1016/j.cobeha.2026.101703
   - image: lip-llm
-    alt: Two robot arms sharing a workbench in a simulation.
-    label: Multi-robot coordination
-    title: One instruction, several robots
-    text: When you say “clear the table,” which robot should do what, and in what order? We combine language models with mathematical optimization to divide up the work.
+    tab: Teamwork
+    alt: Two robot arms at a shared workbench in a simulation.
+    title: Dividing tasks among robots
+    text: Given an instruction such as “clear the table,” LiP-LLM combines a language model with linear programming to decide which robot should handle each step and in what order.
+    citation: K. Obata, T. Aoki, T. Horii, T. Taniguchi & T. Nagai
+    venue: IEEE Robotics and Automation Letters
     path: publications/lip-llm2025
+    paper: https://doi.org/10.1109/LRA.2024.3518105
 ---

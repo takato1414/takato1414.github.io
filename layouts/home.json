@@ -11,6 +11,9 @@
       {{- range $me.experience }}{{ $text = printf "%s %s %s" $text .role .org }}{{ end -}}
       {{- range $me.education }}{{ $text = printf "%s %s %s %s" $text .degree .institution (.award_name | default "") }}{{ end -}}
     {{- end -}}
+    {{- if eq .RelPermalink ("collaboration/" | relLangURL) -}}
+      {{- $text = printf "%s %s %s %s" $text $me.name.display $me.role (cond (eq site.Language.Lang "ja") "メール 大阪大学" "contact email Osaka") -}}
+    {{- end -}}
     {{- range .Params.funding }}{{ $text = printf "%s %s %s %s" $text .title .agency (.number | default "") }}{{ end -}}
     {{- range .Params.topics }}{{ $text = printf "%s %s %s" $text .title .text }}{{ end -}}
     {{- $result = $result | append (dict "url" .RelPermalink "title" .Title "text" (trim $text " \n\t") "section" .Section) -}}

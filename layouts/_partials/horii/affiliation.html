@@ -1,0 +1,1 @@
+<p class="position">{{ if eq site.Language.Lang "ja" }}<span>{{ replace site.Home.Params.position "大学院" "大学院<wbr>" | safeHTML }}</span> <span>{{ site.Home.Params.role }}</span>{{ else }}{{ site.Home.Params.role }}, {{ site.Home.Params.position }}{{ end }}</p>

@@ -1,67 +1,39 @@
-# 堀井隆斗 個人サイトの設計案　講演写真と研究紹介
+# E案　タブとサイドバーのある研究者サイト
 
-## 最初の一分で伝えたいこと
+## 何を先に見せるか
 
-関心を持って訪れた人に、堀井隆斗がどこで何を研究しているかを伝え、気になった実験を一つ選んでもらう。論文名を知っている人は常設の「業績」から、企業の方は「共同研究」から入れるようにする。
+初めて訪れた人が、氏名、所属、専門、実際の研究を順に確認できるようにする。実験の説明には、何を使って何を確かめたかを書く。研究者名と発表先を併記し、論文へ直接リンクする。共同研究のページは堀井のメールアドレスと関連する研究から始める。依頼の条件や手続きは追加しない。
 
-氏名、所属、研究の概要とニューヨーク大学での講演写真を並べる。実機での移動、感情の計算モデル、複数ロボットの作業分担を続けて紹介する。
+デザイン上の判断は [Apple Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines/) に基づく。下のサイズや切り替え幅はこのサイトでの実装値。Appleのアプリ用の寸法をWebの必須条件として扱わない。
 
-## 根拠と採用した原則
-
-判断の基準は [Apple HIG](https://developer.apple.com/design/human-interface-guidelines/) の [アクセシビリティ](https://developer.apple.com/design/human-interface-guidelines/accessibility)、[レイアウト](https://developer.apple.com/design/human-interface-guidelines/layout)、[文字](https://developer.apple.com/design/human-interface-guidelines/typography)、[ボタン](https://developer.apple.com/design/human-interface-guidelines/buttons)。内容の重要度と読み順を一致させる。利用者の文字サイズ、コントラスト、動きの設定を尊重し、指とキーボードの双方で操作できるようにする。Webでの検証には [WCAG 2.2](https://www.w3.org/TR/WCAG22/) を用いる。以下の寸法はこのサイト用に定めた値である。
-
-| 参照先 | サイトへの適用 |
+| Appleの項目 | 適用内容 |
 |---|---|
-| [Material 3](https://m3.material.io/foundations/layout/layout-overview/overview)・[アクセシビリティ](https://m3.material.io/foundations/overview/principles) | 端末名に依存せず、使える幅で配置と情報の優先順を決める。 |
-| [Fluent 2](https://fluent2.microsoft.design/layout)・[アクセシビリティ](https://fluent2.microsoft.design/accessibility) | タイトルと本文の左端、ラベルと操作部の対応を固定。文字とアイコンで状態が分かるようにする。 |
-| [Carbon](https://carbondesignsystem.com/elements/spacing/overview/)・[2x Grid](https://carbondesignsystem.com/elements/2x-grid/overview/) | 余白は一つの段階表から選ぶ。同じ役割の繰り返しと、話題が変わる箇所の間隔に差をつける。 |
-| [Atlassian](https://atlassian.design/foundations/spacing/)・[Grid](https://atlassian.design/foundations/grid/) | 8を基準に余白を命名。幅が変わっても個々の値は固定し、選ぶ段階を変える。 |
-| [Ant Design](https://ant.design/docs/spec/alignment/)・[Layout](https://ant.design/docs/spec/layout/) | 業績、年表、研究費は行の先頭と日付をそろえる。表の罫線、色、囲みを絞る。 |
+| [Design principles](https://developer.apple.com/design/human-interface-guidelines/design-principles) | 研究者の情報と各研究の要点を先に置く。機能に関係のないマーク、英語の飾り見出し、全ページ共通の勧誘文は省く。 |
+| [Writing](https://developer.apple.com/design/human-interface-guidelines/writing) | 研究固有の情報を書く。操作名には移動先か動作を示す。日本語と英語で説明の長さをそろえる必要はない。 |
+| [Layout](https://developer.apple.com/design/human-interface-guidelines/layout) | 余白で内容のまとまりを区別する。説明、著者名、発表先、リンクの順を保つ。幅が足りなければ段組みを解除する。 |
+| [Typography](https://developer.apple.com/design/human-interface-guidelines/typography) | OS標準の書体と相対サイズを使う。本文は標準17px、補助は15px、長文は最大44rem。行高は日本語1.76、英語1.55。見出しの太さと上下の間隔で階層を示す。 |
+| [Color](https://developer.apple.com/design/human-interface-guidelines/color)・[Accessibility](https://developer.apple.com/design/human-interface-guidelines/accessibility) | 青を操作に使い、リンクや現在位置を形・下線・太さでも表す。通常の文字は4.5対1、大きい文字は3対1以上を目安にする。明暗、強制配色、文字拡大、キーボード、動きの抑制に対応する。独立した操作は高さ44 CSS px、アイコン単独なら幅も44 CSS pxを基本とする。 |
+| [Tab bars](https://developer.apple.com/design/human-interface-guidelines/tab-bars)・[Sidebars](https://developer.apple.com/design/human-interface-guidelines/sidebars) | 狭い画面ではホーム、研究、業績、連絡先を下部に置く。検索は独立したボタン。広い画面ではすべての移動先を左にまとめる。 |
+| [Materials](https://developer.apple.com/design/human-interface-guidelines/materials) | 半透明の効果はナビゲーションに限定する。本文は不透明な面に表示。透明度を下げる設定では不透明にする。 |
+| [Segmented controls](https://developer.apple.com/design/human-interface-guidelines/segmented-controls) | 同じ研究紹介の中で3件を手動で切り替える。ラベルは短い名詞とし、選択状態を支援技術に伝える。 |
 
-研究者サイトでは [Sergey Levine](https://people.eecs.berkeley.edu/~svlevine/) の所属と研究方針から研究室や論文に進む構成、[Chelsea Finn](https://ai.stanford.edu/~cbfinn/) の研究の問いと講演、[Deepak Pathak](https://deepakpathak.com/) の業績への近道を参考にした。各サイトの閲覧数は非公開のため比較に用いていない。
+## 配置と操作
 
-## 共通仕様
+- 幅20rem以上64rem未満は下部ナビゲーションを使う。端末のセーフエリアを確保し、キーボードフォーカスが下部の操作に隠れないようにする。20rem未満ではメニューにまとめる。64rem以上はサイドバーを表示し、75rem以上では研究紹介とお知らせを並べる。
+- 外側の余白は幅24rem未満で12、40rem未満で16、75rem未満で32、それ以上で40。本文の外枠は最大66rem。研究の見出しは22または26、写真下の説明は16、著者名は14、下部の短いラベルは11または12。文字を拡大したときは文章や操作名を折り返す。
+- タブ切り替えは左右キー、Home、Endに対応し、選択中の研究をURLの末尾に反映する。JavaScriptを無効にした場合と印刷時は3件を順に表示する。研究テーマ一覧には常に全件を表示する。
 
-- 全画面の変数は `assets/horii/site.css` に置く。余白は 0、4、8、12、16、24、32、40、48、64、80、96 のみ。8pxの半単位を含む一つの尺度をremで表す。枠線、アイコン寸法、文字間隔、操作対象の最小寸法は余白と分ける。カードごとの独自の余白やインラインのスタイルは置かない。
-- 基準16pxで本文16、リード18、補助14、短い欧文の分類12、項目名20・24、節見出し28・36、ページ見出し36・48、氏名48・64を使う。本文の行高は和文1.85、英文1.65。見出しは1.15〜1.5。本文は最大44rem。日本語の禁則と英語の長い題名・DOIの折り返しを優先する。
-- 見出しには明朝・セリフ、本文と操作にはシステムのサンセリフを使う。背景は白で、リンクは青。色のみで意味を伝えない。通常文字4.5対1以上、大文字・操作部の視認に必要な境界は3対1以上。OSのダークモードと強制配色に対応。
-- 独立したナビゲーション、ボタン、入力欄は原則44 CSS px以上の操作高を確保。アイコン単独の操作は幅も44以上とし、読み上げ名を付ける。文中のリンクは下線で識別する。フォーカスは輪郭線で示す。自動送り、動画の自動再生、視差効果は使わない。
+## 共通仕様と保守
 
-| ビューポート幅 | 基本列数 | 左右の余白 | 列間 | 節の上下 | 主な配置 |
-|---|---:|---:|---:|---:|---|
-| 40rem未満 | 4 | 16 | 16 | 40 | 氏名、研究概要、講演写真を縦に配置。 |
-| 40rem以上、64rem未満 | 8 | 32 | 24 | 48 | 2段まで。ナビは開閉式。 |
-| 64rem以上 | 12 | 48 | 32 | 64 | 本文の外枠は最大1200px。研究例は3列で表示。 |
-
-## ページと操作
-
-1. ヘッダーとフッターを全言語で共有。スキップリンク、ページ内の見出し、メニュー、検索、言語選択、共同研究への経路を一貫させる。未翻訳の詳細からは移動先を明記して翻訳先の一覧へ戻す。
-2. ホーム、研究テーマ、進行中・終了済みの研究、業績、経歴、ニュース、タグ、エラー画面で同じ基準を使う。論文、プロジェクト、記事の詳細は一つの読書用レイアウトにまとめる。更新に伴う並び替えや件数表示はコンテンツから導出する。
-3. 業績では種別と年、題名・著者・DOIを併用できる。該当件数を読み上げ、0件時に条件を戻せるようにする。元の節へのリンクを維持。印刷時は全件を読みやすく表示する。
-4. 共同研究のページでは、具体的な研究計画がなくても連絡できることを伝える。研究テーマの例と関連する成果、連絡先を示す。メールアプリに渡す前に内容を確認できるようにし、フォームからの自動送信や個人情報の保存は行わない。
-5. 写真と図は既存の資料から出典が分かるものを選択。図は内容を伝える代替テキストを記す。検索窓はEscで閉じ、呼び出し元に戻る。JavaScriptなしでも本文と連絡先、リンクを利用できるようにする。
-
-確認時は320pxから広い画面、200%拡大相当、日本語・英語、明暗、TabとEsc、絞り込み解除、印刷、内部リンク、下書き除外、旧URLの維持を検査する。結果と未確認事項は同じブランチのレビュー記録に残す。
-
-幅は画面内で実際に使える領域に対して CSS コンテナクエリで判定する。75rem以上ではナビゲーションの文字と間隔を一段広げる。20remを下回る拡大表示では操作と日付も折り返す。対応していないブラウザでは一段組みで本文を表示する。業績は書誌単位で走査できるよう最大64rem、通常の記事は44remに制限する。幅の狭い一覧では装飾用のサムネイルを省き、タイトル・種別・日付を残す。
-
-## 構成と文章
-
-講演の様子から人物と研究の両方が伝わる。スマホでは最初の研究事例までのスクロール量が多いため、最初の段落に研究の目的と対象を明記した。
-
-自己紹介は、人の発達とロボットの技能学習に分けて書く。研究紹介には、手法や実験で分かったことを具体的に記す。企業や研究機関からの問い合わせには、所属と氏名、関心のある内容を簡潔に書いてもらう。メールの送信は読者自身が行う。
+- 余白は4pxを基準にした一つの尺度。0、4、8、12、16、20、24、32、40、48、64、80、96をremに変換し、CSS変数で使用する。画面の安全領域、文字サイズ、アイコン寸法、輪郭線、角丸は別に定める。
+- 日英の全ページに `layouts/baseof.html` と `assets/horii/site.css` を適用する。部品は `layouts/_partials/horii/`、検索・メニュー・コピーの動作は `assets/horii/site.js` で共有する。翻訳がないお知らせは他言語の一覧に戻す。
+- ホームの研究は `content/{ja,en}/_index.md` の `cases` に書く。写真・図・著者・発表先・論文URL・図の出典を一緒に点検する。共同研究の項目は各言語の `collaboration.md` に、連絡先は `data/authors/me.yaml` に置く。
+- 業績は題名・著者・DOIと年、種別を併用して検索する。解除時に入力欄へ戻す。日英とも記事、経歴、研究テーマ、研究費、プロジェクト、タグ、エラー画面に同じ文字と操作の規則を適用する。公開前の検証手順と結果は[レビュー記録](review.md)に残す。
 
 ## 使用した資料
 
-- 講演写真はサイト掲載済みの [NYU CREO Seminar](https://www.takatohorii.jp/blog/nyu-creo-seminar2026-talk/)。記事を更新する場合は日本語・英語の両方で同じスラグと撮影内容を保つ。
+- SNSでの共有画像はサイト掲載済みの [NYU CREO Seminar](https://www.takatohorii.jp/blog/nyu-creo-seminar2026-talk/)。記事を更新する場合は日本語・英語の両方で同じスラグと撮影内容を保つ。
 - [Yanagida, Miyazawa & Horii, Stay Seated](https://arxiv.org/abs/2608.28090) Fig. 6 から実機のフレームを使用。`assets/horii/seated.jpg`。
 - [Nagai, Terasawa & Horii, Emotion as dynamics in embodied predictive processing](https://doi.org/10.1016/j.cobeha.2026.101703) Fig. 2b は既存のお知らせの画像を共用。
 - [Obata et al., LiP-LLM](https://arxiv.org/abs/2410.21040) Fig. 2a からシミュレーション環境を使用。`assets/horii/lip-llm.png`。
 - 上記3点の論文図は [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。抜粋・表示領域への調整を行い、図の下から著者、出典、ライセンスを確認できるようにした。図を差し替える際は権利とキャプションを併せて更新する。生成したロボット写真や架空の共同研究先は使っていない。
-
-## 保守
-
-- 入口は `layouts/baseof.html`。ナビ、フッター、記事、各種一覧は `layouts/_partials/horii/` に集約する。スタイルと動作は `assets/horii/` に置き、ビルド時に圧縮し内容の指紋をファイル名に付ける。旧テーマのブロック設定は描画に使わない。
-- 見出し・研究例は日英の `content/{ja,en}/_index.md`、共同研究の案内と各研究テーマの例は `collaboration.md` に記す。業績は各言語の `publications/_index.md`、経歴は `data/authors/me.yaml` と英語差分、受賞・研究費は各言語の `experience.md` が原稿となる。
-- 研究の詳細図は表題だけが見える状態から必要に応じて開く。ニュース記事では画像を表示する。既存の図の説明は `data/figure_alt.yaml` にまとめ、新規の図には記事の `image_alt` を使える。記事へ移動する一覧のサムネイルはリンク名を重複させない。
-- 欧文誌、国内発表などで日英の収録範囲は異なる。翻訳のない日本語のお知らせは英語の一覧へ誘導し、未翻訳の本文を自動生成しない。日英で原稿を共有できる場合は同じスラグを用いる。研究一覧を変更するときは所属タグと見出しの対応を確認する。

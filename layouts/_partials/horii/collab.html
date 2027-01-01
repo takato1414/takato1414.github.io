@@ -1,25 +1,27 @@
 {{ $ja := eq site.Language.Lang "ja" }}
 {{ $address := strings.TrimPrefix "mailto:" (index hugo.Data.authors.me.links 0).url }}
-<div class="grid split">
-  <section class="topics">
-    <h2>{{ cond $ja "研究テーマの例" "Research areas" }}</h2>
-    {{ range .Params.topics }}
-      <div class="topic-row">
-        <h3>{{ .title }}</h3><p>{{ .text }}</p>
-        {{ range .links }}{{ with site.GetPage . }}
-        <a href="{{ .RelPermalink }}" class="more">{{ if in .Title "LiP-LLM" }}LiP-LLM{{ else }}{{ .Title }}{{ end }}{{ partial "horii/icon.html" "arrow" }}</a>
-        {{ end }}{{ end }}
-      </div>
-    {{ end }}
-  </section>
-  <aside class="contact">
-    <h2>{{ cond $ja "連絡先" "Contact" }}</h2>
-    <p>{{ cond $ja "堀井 隆斗" "Takato Horii" }}<br>{{ site.Home.Params.position }}</p>
-    <p>{{ cond $ja "ご所属とお名前、ご関心のある研究内容を簡単にお書きください。" "Please include your name, affiliation and a short description of your research interests." }}</p>
-    <p class="meta">{{ cond $ja "機密情報はメールに記載しないようお願いします。" "Please omit confidential details from your initial message." }}</p>
-    <a class="cta" href="mailto:{{ $address }}?subject={{ cond $ja "共同研究のご相談" "Research collaboration" }}">{{ partial "horii/icon.html" "mail" }}{{ cond $ja "メールを作成" "Write an email" }}</a>
-    <p class="email">{{ $address }}</p>
-    <button type="button" id="copy" class="more" hidden>{{ cond $ja "アドレスをコピー" "Copy address" }}</button>
-    <p id="copy-result" role="status" class="meta"></p>
-  </aside>
+<div class="contact">
+  <div class="person">
+    {{ partial "horii/img.html" (dict "img" (resources.Get "media/authors/me.jpg") "width" 240 "sizes" "6rem" "eager" true "alt" "") }}
+    <div>
+      <h2>{{ cond $ja "堀井 隆斗" "Takato Horii" }}</h2>
+      {{ partial "horii/affiliation.html" . }}
+    </div>
+  </div>
+  <div class="address">
+    <a class="email cta" href="mailto:{{ $address }}?subject={{ cond $ja "共同研究について" "Research collaboration" }}">{{ $address }}</a>
+    <button type="button" class="more" aria-label="{{ cond $ja "メールアドレスをコピー" "Copy email address" }}" id="copy" hidden>{{ cond $ja "コピー" "Copy email" }}</button>
+    <span id="copy-result" role="status" class="meta"></span>
+  </div>
 </div>
+<section class="topics">
+  {{ partial "horii/heading.html" (dict "title" (cond $ja "関連する研究" "Related research") "url" ("projects/" | relLangURL) "link" (cond $ja "プロジェクト一覧" "All projects")) }}
+  <ul class="plain rows">
+    {{ range .Params.topics }}
+    <li class="topic-row"><a href="{{ (site.GetPage .path).RelPermalink }}">
+      <div><h3>{{ .title }}</h3><p>{{ .text }}</p></div>
+      {{ partial "horii/icon.html" "arrow" }}
+    </a></li>
+    {{ end }}
+  </ul>
+</section>

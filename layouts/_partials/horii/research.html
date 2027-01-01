@@ -20,6 +20,7 @@
   <section class="group">
     <h2>{{ cond $ja "研究事例" "Research in practice" }}</h2>
     {{ partial "horii/cases.html" . }}
+    {{ partial "horii/credits.html" . }}
   </section>
 {{ else }}
   {{ range .Params.sections }}
