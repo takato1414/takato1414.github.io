@@ -1,0 +1,163 @@
+- date: '2026.12'
+  ja:
+    name: Best Poster Award
+    by: Humanoids 2026 Workshop on Designing the Human-Robot Boundary
+  en:
+    name: Best Poster Award
+    by: Humanoids 2026 Workshop on Designing the Human-Robot Boundary
+  work: conf-2026-001
+- date: '2025.9'
+  ja:
+    name: HSRコミュニティ優秀成果賞（令和7年）
+    by: HSRコミュニティ
+  en:
+    name: HSR Community Award for Outstanding Achievement (FY2025)
+    by: HSR Community
+- date: '2024.7'
+  ja:
+    name: 人工知能学会全国大会 優秀賞
+    by: 人工知能学会
+  en:
+    name: JSAI Annual Conference Excellent Paper Award
+    by: Japanese Society for Artificial Intelligence
+- date: '2021.7'
+  ja:
+    name: 人工知能学会全国大会 優秀賞
+    by: 人工知能学会
+  en:
+    name: JSAI Annual Conference Excellent Paper Award
+    by: Japanese Society for Artificial Intelligence
+- date: '2020.10'
+  ja:
+    name: 第5回 HSRユーザ会 優秀成果賞
+    by: HSRユーザ会
+  en:
+    name: 5th HSR User Meeting Award for Outstanding Achievement
+    by: HSR User Meeting
+- date: '2018.3'
+  ja:
+    name: 第3回 HSRユーザ会 優秀成果賞
+    by: HSRユーザ会
+  en:
+    name: 3rd HSR User Meeting Award for Outstanding Achievement
+    by: HSR User Meeting
+- date: '2017.12'
+  ja:
+    name: 優秀ポスター発表賞
+    by: HAIシンポジウム2017
+  en:
+    name: Outstanding Poster Award
+    by: HAI Symposium 2017
+- date: '2017.10'
+  work: conf-2017-026
+  ja:
+    name: Best Student Paper Award
+    by: 5th International Conference on Human-Agent Interaction (HAI 2017)
+  en:
+    name: Best Student Paper Award
+    by: 5th International Conference on Human-Agent Interaction (HAI 2017)
+- date: '2017.9'
+  ja:
+    name: 優秀発表賞
+    by: 日本赤ちゃん学会若手部会 第5回研究合宿
+  en:
+    name: Outstanding Presentation Award
+    by: 5th Research Camp, Japan Society of Baby Science (Young Researchers' Section)
+- date: '2017.5'
+  ja:
+    name: 日本ロボット学会賞
+    by: ロボカップジャパンオープン2017
+  en:
+    name: Robotics Society of Japan Award
+    by: RoboCup Japan Open 2017
+- date: '2015.11'
+  ja:
+    name: 優秀ポスター講演論文賞
+    by: 第24回MAGDAコンファレンス
+  en:
+    name: Best Poster Paper Award
+    by: 24th MAGDA Conference
+- date: '2014.12'
+  ja:
+    name: Honorable Mention Poster Award
+    by: 2nd International Conference on Human-Agent Interaction
+  en:
+    name: Honorable Mention Poster Award
+    by: 2nd International Conference on Human-Agent Interaction
+- date: '2013.6'
+  ja:
+    name: 研究会優秀賞
+    by: 人工知能学会
+  en:
+    name: SIG Outstanding Paper Award
+    by: Japanese Society for Artificial Intelligence
+- date: '2013.5'
+  ja:
+    name: ロボカップ研究賞
+    by: ロボカップ日本委員会
+  en:
+    name: RoboCup Research Award
+    by: RoboCup Japan Committee
+- date: '2013.5'
+  ja:
+    name: 日本ロボット学会賞
+    by: ロボカップジャパンオープン2013
+  en:
+    name: Robotics Society of Japan Award
+    by: RoboCup Japan Open 2013
+- date: '2012.5'
+  ja:
+    name: 人工知能学会賞
+    by: 第35回 人工知能学会AIチャレンジ研究会
+  en:
+    name: Japanese Society for Artificial Intelligence Award
+    by: 35th JSAI AI-Challenge SIG
+- date: '2011.3'
+  ja:
+    name: 学生表彰
+    by: 独立行政法人 国立高等専門学校機構
+  en:
+    name: Student Award
+    by: National Institute of Technology
+- date: '2010.12'
+  ja:
+    name: 平成22年度 優秀学生顕彰 学術部門 優秀賞
+    by: 独立行政法人 日本学生支援機構
+  en:
+    name: Outstanding Student Commendation – Academic Excellence (FY2010)
+    by: Japan Student Services Organization
+- date: '2010.9'
+  ja:
+    name: 日本高専学会奨励賞
+    by: 日本高専学会
+  en:
+    name: Encouragement Award
+    by: Japan Association for College of Technology
+- date: '2010.5'
+  ja:
+    name: 日本ロボット学会賞
+    by: ロボカップジャパンオープン2010
+  en:
+    name: Robotics Society of Japan Award
+    by: RoboCup Japan Open 2010
+- date: '2008.2'
+  ja:
+    name: 学生表彰
+    by: 独立行政法人 国立高等専門学校機構
+  en:
+    name: Student Award
+    by: National Institute of Technology
+- date: '2008.2'
+  ja:
+    name: 文部科学大臣奨励賞
+    by: 文部科学省
+  en:
+    name: Award of the Minister of MEXT
+    by: Ministry of Education, Culture, Sports, Science and Technology
+- date: '2004.11'
+  ja:
+    name: ロボコン大賞
+    by: 高専ロボコン全国大会
+  en:
+    name: Robocon Grand Prize
+    by: National College of Technology Robocon
