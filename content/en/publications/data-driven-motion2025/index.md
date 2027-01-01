@@ -1,15 +1,15 @@
 ---
-title: "Data-Driven Motion Planning: A Survey on Deep Neural Networks, RL, and LLM Approaches"
+title: "Data-Driven Motion Planning: A Survey on Deep Neural Networks, Reinforcement Learning, and Large Language Model Approaches"
 authors:
   - me
 paper_authors:
-  - Gabriel Peixoto De Carvalho
+  - Gabriel Peixoto de Carvalho
   - Tetsuya Sawanobori
   - "**Takato Horii**"
 date: "2025-01-01T00:00:00Z"
 publication_types:
   - article-journal
-publication: "*IEEE Access*, 13"
+publication: "*IEEE Access*, 13, 52195-52245"
 links:
   - type: pdf
     url: "https://doi.org/10.1109/ACCESS.2025.3552225"

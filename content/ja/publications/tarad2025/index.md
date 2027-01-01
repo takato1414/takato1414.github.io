@@ -9,7 +9,7 @@ paper_authors:
 date: "2025-10-01T00:00:00Z"
 publication_types:
   - article-journal
-publication: "*IEEE Robotics and Automation Letters*, 10(10)"
+publication: "*IEEE Robotics and Automation Letters*, 10(10), 10122-10129"
 links:
   - type: pdf
     url: "https://doi.org/10.1109/LRA.2025.3598998"

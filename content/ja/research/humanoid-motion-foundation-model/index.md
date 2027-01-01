@@ -10,5 +10,5 @@ GPTなどの **基盤モデル** をヒューマノイドの運動制御に応�
 <!--more-->
 
 関連論文：
-- Siddharth Padmanabhan, Kazuki Miyazawa, Takato Horii. "[LocoGPT: GPT-Based Multi-Humanoid-Task Policy for Humanoid Locomotion](https://doi.org/10.1109/ACCESS.2026.3661568)". *IEEE Access*, Vol. 14, 2026.
-- Siddharth Padmanabhan, Kazuki Miyazawa, Takato Horii, Takayuki Nagai. "[Data-Efficient Approach to Humanoid Control by Fine-Tuning a Pre-Trained GPT on Action Data](https://doi.org/10.1109/ACCESS.2025.3568784)". *IEEE Access*, Vol. 13, 2025.
+- Siddharth Padmanabhan, Kazuki Miyazawa, Takato Horii. "[LocoGPT: GPT-Based Multi-Humanoid-Task Policy for Humanoid Locomotion](https://doi.org/10.1109/ACCESS.2026.3661568)". *IEEE Access*, Vol. 14, pp. 20905-20915, 2026.
+- Siddharth Padmanabhan, Kazuki Miyazawa, Takato Horii, Takayuki Nagai. "[Data-Efficient Approach to Humanoid Control by Fine-Tuning a Pre-Trained GPT on Action Data](https://doi.org/10.1109/ACCESS.2025.3568784)". *IEEE Access*, Vol. 13, pp. 83857-83866, 2025.

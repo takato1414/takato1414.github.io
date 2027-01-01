@@ -9,7 +9,7 @@ paper_authors:
 date: "2026-01-01T00:00:00Z"
 publication_types:
   - article-journal
-publication: "*IEEE Access*, 14"
+publication: "*IEEE Access*, 14, 20905-20915"
 links:
   - type: pdf
     url: "https://doi.org/10.1109/ACCESS.2026.3661568"

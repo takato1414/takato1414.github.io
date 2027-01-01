@@ -10,7 +10,7 @@ paper_authors:
 date: "2025-03-01T00:00:00Z"
 publication_types:
   - article-journal
-publication: "*IEEE Access*, 13"
+publication: "*IEEE Access*, 13, 157712-157729"
 links:
   - type: pdf
     url: "https://doi.org/10.1109/ACCESS.2025.3606498"

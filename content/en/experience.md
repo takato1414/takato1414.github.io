@@ -125,6 +125,7 @@ sections:
       text: |
         | Date | Award | Awarding Body |
         |---|---|---|
+        | 2026.12 | [Best Poster Award](/en/blog/humanoids2026-hrb-workshop/) | Humanoids 2026 Workshop on Designing the Human-Robot Boundary |
         | 2025.9 | HSR Community Award for Outstanding Achievement (FY2025) | HSR Community |
         | 2024.7 | JSAI Annual Conference Excellent Paper Award | Japanese Society for Artificial Intelligence |
         | 2021.7 | JSAI Annual Conference Excellent Paper Award | Japanese Society for Artificial Intelligence |

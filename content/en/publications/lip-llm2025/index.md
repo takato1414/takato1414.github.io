@@ -1,5 +1,5 @@
 ---
-title: "LiP-LLM: Integrating Linear Programming and Dependency Graph With LLMs for Multi-Robot Task Planning"
+title: "LiP-LLM: Integrating Linear Programming and Dependency Graph With Large Language Models for Multi-Robot Task Planning"
 authors:
   - me
 paper_authors:

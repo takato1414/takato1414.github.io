@@ -137,6 +137,10 @@ languages:
     label: 学術論文・国際会議
 
 awards:
+  - title: Best Poster Award
+    awarder: Humanoids 2026 Workshop on Designing the Human-Robot Boundary
+    date: "2026-12-07"
+    icon: hero/trophy
   - title: 令和7年 HSRコミュニティ優秀成果賞
     awarder: HSRコミュニティ
     date: "2025-09-01"

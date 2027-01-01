@@ -10,4 +10,4 @@ tags:
 <!--more-->
 
 関連論文：
-- Akihiro Eguchi, Takato Horii, Takayuki Nagai, Ryota Kanai, Masafumi Oizumi. "[An Information Theoretic Approach to Reveal the Formation of Shared Representation](https://doi.org/10.3389/fncom.2020.00001)". *Frontiers in Computational Neuroscience*, 2020.
+- Akihiro Eguchi, Takato Horii, Takayuki Nagai, Ryota Kanai, Masafumi Oizumi. "[An Information Theoretic Approach to Reveal the Formation of Shared Representations](https://doi.org/10.3389/fncom.2020.00001)". *Frontiers in Computational Neuroscience*, Vol. 14, 1, 2020.
