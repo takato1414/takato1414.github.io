@@ -1,0 +1,6 @@
+{{ $image := .img }}
+{{ $width := .width | default 960 }}
+{{ $src := $image.Fit (printf "%dx1600 webp q87" $width) }}
+{{ $small := $src }}
+{{ if gt $src.Width 520 }}{{ $small = $image.Fit "520x800 webp q84" }}{{ end }}
+<img width="{{ $src.Width }}" height="{{ $src.Height }}" src="{{ $src.RelPermalink }}"{{ if gt $src.Width $small.Width }} srcset="{{ $small.RelPermalink }} {{ $small.Width }}w, {{ $src.RelPermalink }} {{ $src.Width }}w" sizes="{{ .sizes | default "(min-width: 64rem) 44rem, 100vw" }}"{{ end }} alt="{{ .alt }}"{{ if .eager }} fetchpriority="high"{{ else }} loading="lazy"{{ end }} decoding="async">

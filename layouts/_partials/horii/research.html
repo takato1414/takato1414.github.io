@@ -1,0 +1,36 @@
+{{ $ja := eq site.Language.Lang "ja" }}
+{{ if .IsSection }}
+  <p class="lead">{{ (index .Params.sections 0).content.text }}</p>
+  <div class="themes grid" id="section-collection">
+    {{ range slice "autonomous-intelligence" "emotion-consciousness" }}
+    {{ with site.GetPage (printf "/research/%s" .) }}
+      <section>
+        <h2><a href="{{ .RelPermalink }}">{{ .Title }}{{ partial "horii/icon.html" "arrow" }}</a></h2>
+        <p>{{ .Params.summary }}</p>
+        <ul class="plain">
+          {{ $base := .RelPermalink }}
+          {{ range where .Params.sections "block" "collection" }}
+            <li><a class="more" href="{{ $base }}#{{ .content.filters.tag }}">{{ .content.title }}{{ partial "horii/icon.html" "arrow" }}</a></li>
+          {{ end }}
+        </ul>
+      </section>
+    {{ end }}
+    {{ end }}
+  </div>
+  <section class="group">
+    <h2>{{ cond $ja "研究事例" "Research in practice" }}</h2>
+    {{ partial "horii/cases.html" . }}
+  </section>
+{{ else }}
+  {{ range .Params.sections }}
+    {{ if eq .block "markdown" }}
+      <div class="prose" id="{{ .id }}">{{ .content.text | markdownify }}</div>
+    {{ else }}
+      <section class="group" id="{{ .content.filters.tag }}">
+        <h2>{{ .content.title }}</h2>
+        {{ $group := where (where site.RegularPages "Section" "research") "Params.tags" "intersect" (slice .content.filters.tag) }}
+        {{ partial "horii/rows.html" (dict "top" false "pages" $group.ByDate.Reverse) }}
+      </section>
+    {{ end }}
+  {{ end }}
+{{ end }}

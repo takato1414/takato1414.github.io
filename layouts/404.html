@@ -1,0 +1,6 @@
+{{ define "main" }}
+{{ $ja := eq site.Language.Lang "ja" }}
+<div class="wrap block"><p class="eyebrow">404</p><h1>{{ cond $ja "ページが見つかりません" "Page not found" }}</h1>
+<p>{{ cond $ja "リンク先が変更された可能性があります。" "The page may have moved." }}</p>
+<a class="more" href="{{ site.Home.RelPermalink }}">{{ partial "horii/icon.html" "back" }}{{ cond $ja "ホームに戻る" "Return home" }}</a></div>
+{{ end }}

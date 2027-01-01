@@ -9,14 +9,14 @@
 - **対象：** 研究紹介、論文・講演などの業績、研究プロジェクト、お知らせ
 - **構成：** 日本語（デフォルト） + 英語の2言語
 - **配信：** GitHub Pages による静的サイトホスティング
-- **テーマ：** [Hugo Blox（Academic CV テンプレート）](https://github.com/HugoBlox/hugo-theme-academic-cv) ベース
+- **画面設計**　[設計仕様](docs/design.md)・[確認記録](docs/review.md)
 
 ## 技術スタック
 
 | 領域 | 採用技術 |
 |---|---|
 | 静的サイトジェネレータ | [Hugo](https://gohugo.io/) |
-| テーマ | Hugo Blox |
+| ページテンプレート | Hugo 標準機能による自作レイアウト |
 | ホスティング | GitHub Pages |
 | ビルド／デプロイ | GitHub Actions |
 
@@ -28,8 +28,8 @@
 |---|---|---|
 | Git + **Git LFS** | 最新 | PDF（`static/uploads/*.pdf`）は LFS 管理。LFS なしだと PDF が130バイトのポインタファイルになる |
 | **Hugo extended** | **0.159.2**（`hugoblox.yaml` で固定） | サイト生成。extended 版必須 |
-| Go | 1.19 以上 | Hugo Modules（HugoBlox テーマ）の取得 |
-| Node.js + pnpm | Node 20 / pnpm 10 | Tailwind CSS・Pagefind のビルド |
+| Go | 1.19 以上 | 既存のモジュールを管理する場合に使用 |
+| Node.js + pnpm | Node 20 / pnpm 10 | CIと同様に Pagefind の索引も生成する場合に使用 |
 
 ### 新しい PC でのセットアップ
 
@@ -58,11 +58,11 @@ Homebrew / winget の Hugo は最新版が入ります。通常はそのまま�
 git clone https://github.com/takato1414/takato1414.github.io.git
 cd takato1414.github.io
 git lfs pull        # PDF の実体を取得
-pnpm install        # Tailwind / Pagefind
+pnpm install        # Pagefind 等の既存ビルド用依存関係
 hugo server -D      # http://localhost:1313/ で下書き込みプレビュー
 ```
 
-`hugo server` の初回は Hugo Modules（テーマ）のダウンロードが走るため数十秒かかります。
+画面のプレビューには Hugo を使います。サイト内検索は言語別の `index.json` を読み込みます。既存の CI では追加で Pagefind の索引も作成します。
 
 **Claude Code を使う場合**
 
@@ -91,10 +91,11 @@ hugo server -D      # 下書き（draft: true）も含めてプレビュー
 
 ```
 .
-├── config/_default/        # Hugo / Hugo Blox 設定（hugo.yaml, params.yaml, menus.yaml など）
+├── config/_default/        # Hugo 設定（hugo.yaml, params.yaml, menus.yaml など）
 ├── content/
 │   ├── ja/                 # 日本語コンテンツ（デフォルト言語、URL ルート / に対応）
 │   │   ├── _index.md       # トップページ
+│   │   ├── collaboration.md # 相談例と研究ページの対応
 │   │   ├── experience.md   # 経歴詳細
 │   │   ├── blog/           # お知らせ
 │   │   ├── publications/   # 業績詳細・論文
@@ -103,8 +104,10 @@ hugo server -D      # 下書き（draft: true）も含めてプレビュー
 │   │   └── research/       # 研究テーマ
 │   └── en/                 # 英語コンテンツ（/en/ に対応）
 ├── data/
+│   ├── figure_alt.yaml     # 既存の記事・研究図版の代替テキスト
 │   ├── authors/me.yaml     # 日本語プロフィール（schema: hugoblox/author/v1）
 │   └── en/authors/me.yaml  # 英語プロフィール（翻訳オーバーライド）
+├── assets/horii/           # スタイル・動作・図版・マーク
 ├── assets/media/           # 画像
 ├── static/uploads/         # PDF などのファイル配信
 ├── layouts/                # カスタムテンプレート・ショートコード
@@ -113,11 +116,13 @@ hugo server -D      # 下書き（draft: true）も含めてプレビュー
 
 ## コンテンツ更新の流れ
 
-1. `content/ja/...` 配下のMarkdownを編集
-2. `hugo server` でローカル確認
-3. `git commit` → `git push` → GitHub Actions が自動でビルド & 公開
+1. `content/ja/` と `content/en/` の対応する原稿を編集します。同じディレクトリ名を使うと言語切り替えが有効になります。記事の図は `featured.*` とし、本文に必要な情報を含む場合は `image_alt` に説明を書きます。
+2. `hugo server` でプレビューし、`hugo --minify` と `python3 scripts/check_site.py public` で静的な検査を行います。
+3. 作業ブランチからプルリクエストを開くと GitHub Actions がビルドを確認します。`main` の更新時に GitHub Pages へ公開されます。
 
 ## ライセンス
 
 - サイトのコンテンツ（記事・画像など）：© 堀井 隆斗 — All rights reserved
 - サイト構築用テンプレート（[Hugo Blox Academic CV](https://github.com/HugoBlox/hugo-theme-academic-cv)）部分：MIT License
+
+- 図版ごとの出典・ライセンスは [設計仕様](docs/design.md) の「使用した資料」を参照してください。

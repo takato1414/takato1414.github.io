@@ -1,0 +1,3 @@
+{{ $id := .Get 0 }}
+<iframe src="https://www.youtube-nocookie.com/embed/{{ $id }}" title="{{ .Page.Title }}" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<a class="more" href="https://www.youtube.com/watch?v={{ $id }}">{{ if eq site.Language.Lang "ja" }}YouTubeで見る{{ else }}Watch on YouTube{{ end }}{{ partial "horii/icon.html" "out" }}</a>

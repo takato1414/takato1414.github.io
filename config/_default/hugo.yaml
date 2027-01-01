@@ -41,9 +41,9 @@ enableEmoji: true
 enableRobotsTXT: true
 footnotereturnlinkcontents: <sup>^</sup>
 ignoreFiles: [".ipynb_checkpoints$", "\\.Rmd$", "\\.Rmarkdown$", "_cache$"]
-disableAliases: true
+disableAliases: false
 outputs:
-  home: [HTML, RSS, headers, redirects, backlinks]
+  home: [HTML, RSS, JSON]
   section: [HTML, RSS]
 imaging:
   resampleFilter: lanczos
@@ -56,7 +56,9 @@ taxonomies:
   tag: tags
   publication_type: publication_types
 markup:
-  _merge: deep
+  goldmark:
+    renderer:
+      unsafe: false
   highlight:
     lineNos: false
 security:

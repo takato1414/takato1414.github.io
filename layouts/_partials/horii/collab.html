@@ -1,0 +1,25 @@
+{{ $ja := eq site.Language.Lang "ja" }}
+{{ $address := strings.TrimPrefix "mailto:" (index hugo.Data.authors.me.links 0).url }}
+<div class="grid split">
+  <section class="topics">
+    <h2>{{ cond $ja "研究テーマの例" "Research areas" }}</h2>
+    {{ range .Params.topics }}
+      <div class="topic-row">
+        <h3>{{ .title }}</h3><p>{{ .text }}</p>
+        {{ range .links }}{{ with site.GetPage . }}
+        <a href="{{ .RelPermalink }}" class="more">{{ if in .Title "LiP-LLM" }}LiP-LLM{{ else }}{{ .Title }}{{ end }}{{ partial "horii/icon.html" "arrow" }}</a>
+        {{ end }}{{ end }}
+      </div>
+    {{ end }}
+  </section>
+  <aside class="contact">
+    <h2>{{ cond $ja "連絡先" "Contact" }}</h2>
+    <p>{{ cond $ja "堀井 隆斗" "Takato Horii" }}<br>{{ site.Home.Params.position }}</p>
+    <p>{{ cond $ja "ご所属とお名前、ご関心のある研究内容を簡単にお書きください。" "Please include your name, affiliation and a short description of your research interests." }}</p>
+    <p class="meta">{{ cond $ja "機密情報はメールに記載しないようお願いします。" "Please omit confidential details from your initial message." }}</p>
+    <a class="cta" href="mailto:{{ $address }}?subject={{ cond $ja "共同研究のご相談" "Research collaboration" }}">{{ partial "horii/icon.html" "mail" }}{{ cond $ja "メールを作成" "Write an email" }}</a>
+    <p class="email">{{ $address }}</p>
+    <button type="button" id="copy" class="more" hidden>{{ cond $ja "アドレスをコピー" "Copy address" }}</button>
+    <p id="copy-result" role="status" class="meta"></p>
+  </aside>
+</div>

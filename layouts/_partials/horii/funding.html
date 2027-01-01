@@ -1,0 +1,12 @@
+{{ $ja := eq site.Language.Lang "ja" }}
+<ul class="plain funds">
+  {{ range . }}
+    <li>
+      <p class="meta">{{ .period }}</p>
+      <h3>{{ if .url }}<a href="{{ .url }}">{{ .title }}{{ partial "horii/icon.html" "out" }}</a>{{ else }}{{ .title }}{{ end }}</h3>
+      <p>{{ .agency }}{{ with .scheme }} · {{ . }}{{ end }}{{ with .number }} ({{ . }}){{ end }}</p>
+      <p>{{ .role }}{{ with .pi }} · {{ cond $ja "研究代表者 " "PI " }}{{ . }}{{ end }}{{ with .pi_org }} ({{ . }}){{ end }}</p>
+      {{ with .note }}<p class="meta">{{ . | markdownify }}</p>{{ end }}
+    </li>
+  {{ end }}
+</ul>

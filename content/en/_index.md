@@ -1,96 +1,28 @@
 ---
-title: ''
-summary: ''
+title: Takato Horii
 date: 2022-10-24
-type: landing
-
-design:
-  spacing: '6rem'
-
-sections:
-  - block: resume-biography-3
-    content:
-      username: me
-      text: ''
-      headings:
-        about: 'Profile'
-        education: ''
-        interests: ''
-    design:
-      background:
-        gradient_mesh:
-          enable: true
-      name:
-        size: md
-      avatar:
-        size: medium
-        shape: circle
-
-  - block: markdown
-    content:
-      title: 'Research'
-      subtitle: ''
-      text: |-
-        <style>
-        /* Hide tag chips inside the home Research section only (other sections unaffected) */
-        #research a[href^="/tags/"] { display: none !important; }
-        #research div:has(> a[href^="/tags/"]) { display: none !important; }
-        </style>
-
-        Can robots have emotions? How does the human mind develop?
-
-        Our research group explores these questions from the perspectives of cognitive developmental robotics and symbol emergence robotics. We work on the computational modeling of emotional development, human-robot interaction based on active inference, the correspondence between qualia structures and information structures, and the modeling of creativity. We also investigate behavior acquisition through imitation and reinforcement learning, robot action planning and task execution leveraging foundation models such as Large Language Models (LLMs) and Vision-Language Models (VLMs), and the construction of embodied intelligence grounded in the integration of multimodal information. Centered on robot learning, our research approaches the essence of intelligence from multiple angles.
-    design:
-      columns: '1'
-
-  - block: collection
-    id: news
-    content:
-      title: News
-      filters:
-        folders:
-          - blog
-      count: 3
-    design:
-      view: article-grid
-      columns: 3
-
-  - block: collection
-    id: research
-    content:
-      title: Research Themes
-      filters:
-        tag: research-theme
-      count: 2
-    design:
-      view: article-grid
-      columns: 2
-      show_date: false
-      show_read_time: false
-      show_read_more: false
-
-  - block: collection
-    id: projects
-    content:
-      title: Research Projects
-      filters:
-        folders:
-          - projects
-      count: 3
-    design:
-      view: article-grid
-      columns: 3
-
-  - block: collection
-    id: papers
-    content:
-      title: Featured Publications
-      filters:
-        folders:
-          - publications
-        featured_only: true
-      count: 4
-    design:
-      view: article-grid
-      columns: 2
+description: Takato Horii studies how emotions develop and how robots learn from people at The University of Osaka. Explore his research, publications and collaborative projects.
+position: Associate Professor, The University of Osaka
+field: Cognitive developmental robotics and robot learning
+intro: I use robots and computational models to study how human emotions and communication develop. I also work on robots that learn skills from people and coordinate their actions with humans and other robots.
+lecture: Discussing multi-robot coordination at NYU
+cases:
+  - image: seated
+    alt: A humanoid robot propels an office chair by pushing against the floor with its feet.
+    label: Real-world robotics
+    title: A robot that moves while seated
+    text: A humanoid learned to push an ordinary office chair with its feet in simulation. We tested the same policy on a physical robot without extra training.
+    path: blog/humanoids2026-yanagida-stay-seated
+  - image: landscape
+    alt: A model of emotional trajectories across a changing landscape.
+    label: Computational models of emotion
+    title: How the body shapes emotion
+    text: The same event can feel different as our posture, heartbeat and surroundings change. We describe emotions as paths through a landscape shaped by these signals.
+    url: https://doi.org/10.1016/j.cobeha.2026.101703
+  - image: lip-llm
+    alt: Two robot arms sharing a workbench in a simulation.
+    label: Multi-robot coordination
+    title: One instruction, several robots
+    text: When you say “clear the table,” which robot should do what, and in what order? We combine language models with mathematical optimization to divide up the work.
+    path: publications/lip-llm2025
 ---

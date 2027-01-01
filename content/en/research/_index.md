@@ -10,7 +10,7 @@ sections:
   - block: collection
     content:
       title: Research Themes
-      text: We pursue two interlocking questions at the intersection of cognitive developmental robotics and symbol emergence robotics. Choose a theme to see its sub-areas and individual research topics.
+      text: I study how people develop emotions and learn to communicate through interactions with others. I use robots to investigate these processes and draw on human development to design learning algorithms for robots.
       filters:
         tag: research-theme
     design:

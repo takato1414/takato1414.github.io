@@ -1,0 +1,177 @@
+active-inference-emotion-communication:
+  en: A model links sensory prediction, simulation of mental states and expressive interaction.
+  ja: 感覚の予測、心的状態のシミュレーション、表情のやりとりを結ぶモデル
+active-inference-norm-creativity:
+  en: Active inference models how social norms form and creative actions emerge.
+  ja: 能動的推論を用いて、社会規範の形成と創造的な行動をモデル化する考え方
+alife2026-nomura-social-reality:
+  en: Neighboring agents influence one another through internal states and actions.
+  ja: 隣接するエージェントが内部状態と行動を通じて影響し合うモデル
+asymmetric-mind-synchrony:
+  en: A model of how asymmetric interactions may lead to synchronization between two minds.
+  ja: 非対称な相互作用が二者の認知の同期につながる過程を検討するモデル
+bmi-shared-control-robot:
+  en: The operator’s goal is inferred from brain activity and combined with autonomous robot control.
+  ja: 脳信号から推定した目的とロボットの自律制御を組み合わせる遠隔操作
+co-constructed-emotion:
+  en: Agents combine sensory signals and interact to develop shared symbols for emotion.
+  ja: 複数の感覚をもつエージェントが相互作用を通して感情を表す記号を共有するモデル
+co-creative-music-preference:
+  en: The system estimates a person’s preferences during collaborative music creation.
+  ja: 好みを推定しながら人とシステムが共同で音楽を作る流れ
+cobeha-emotion-embodied-predictive-processing:
+  en: Emotional trajectories across a landscape that changes with the body and context.
+  ja: 身体や文脈によって変形する地形の上に、感情の変化を軌跡として描いた図
+complementary-action-concept-curiosity:
+  en: Curiosity drives exploration as actions and concepts are learned together.
+  ja: 好奇心による探索を通して行動と概念が互いの学習を助ける仕組み
+creative-agents2025:
+  en: A feedback loop between creators and evaluators in a model of creativity.
+  ja: 作品を作る側と評価する側のフィードバックを描いた創造性のモデル
+creative-data-generation-gan:
+  en: Generated data are evaluated against a goal to guide an agent’s behavior.
+  ja: 生成したデータを目的に照らして評価し、行動に利用する仕組み
+creativity-systems-model-multiagent:
+  en: Generative agents and evaluators interact as preferences change over time.
+  ja: 作品を生成するエージェントと評価者が影響し合い、選好が変化するモデル
+data-driven-motion-planning:
+  en: Motion planning approaches combine deep learning, reinforcement learning, language models and classical algorithms.
+  ja: 深層学習と強化学習、言語モデル、従来の運動計画の組み合わせの比較
+decentralized-world-model-emergent-communication:
+  en: Agents with separate world models exchange messages and learn shared symbols.
+  ja: 個別の世界モデルをもつエージェントが、やりとりを通して記号を学ぶ仕組み
+emotion-structure-human-llm:
+  en: Relations among emotion words are compared across human judgments and language models.
+  ja: 人と言語モデルが感情語の間に見いだす関係の比較
+frai-self-mirroring-twins:
+  en: A digital twin of an object is compared with a twin reflecting a person’s relationships.
+  ja: 物理的な対象のデジタルツインと、人や周囲との関係を映すツインの比較
+horii2021frontiers:
+  en: A robot uses active inference to infer a person’s emotions.
+  ja: 能動的推論を使ってロボットが人の感情を読み取る仕組み
+humanoid-motion-foundation-model:
+  en: A general policy for humanoid motion is adapted to a specific robot.
+  ja: ヒューマノイドの多様な運動を一つの方策で扱い、実機に合わせて調整する流れ
+humanoid-teleoperation-data-collection:
+  en: Modular hardware connects demonstration collection with evaluation of whole-body motion.
+  ja: モジュール式ハードウェア、実演のデータ収集、全身動作の評価をつなぐ構成
+humanoids2026-hrb-workshop:
+  en: Opening slide of the invited talk, Sliding the Human–Robot Boundary.
+  ja: ヒューマンロボット境界の変化を扱った招待講演の表紙。英題はSliding the Human–Robot Boundary
+humanoids2026-yanagida-stay-seated:
+  en: A sequence of a humanoid steering an office chair with its feet.
+  ja: キャスター付きの椅子に座り、足で向きを変えながら移動するヒューマノイドの連続写真
+icra2026-tarad:
+  en: The TARAD framework for learning robot actions without expert demonstrations.
+  ja: 専門家による実演なしに動作を学習するTARADの仕組み
+ieee-access-collision-feedback-vla:
+  en: Predicted contact between a robot arm and a person sharing a workspace.
+  ja: ロボットアームと人が作業空間を共有する際の衝突予測
+ieee-access-distance-aware-world-model:
+  en: The world model incorporates the distance from the robot to the object.
+  ja: ロボットと対象物との距離を世界モデルに取り入れる方法
+information-theoretic-shared-representation:
+  en: Information structures are compared to assess how much two agents’ representations overlap.
+  ja: 二者の表現がどの程度共通しているかを、情報構造の違いから比較する模式図
+iwai2026-misic-sensory-precision:
+  en: A model estimates sensory precision to combine information across modalities.
+  ja: 視覚など複数の感覚情報の精度を推定して統合するモデル
+jass2026-semiotics-talk:
+  en: Opening slide of the talk on how goals emerge through interaction.
+  ja: 「相互作用から目的が立ち上がるとき」の講演スライド表紙
+jsai2026-nomura-award:
+  en: JSAI award announcement for research on social norm formation.
+  ja: 社会規範形成の研究に対する人工知能学会全国大会優秀賞の案内
+jsai2026-presentations:
+  en: Overview of four studies presented at JSAI.
+  ja: 人工知能学会で発表した四つの研究の概要
+jsbs-youth-seminar2026-invited:
+  en: An infant and silhouettes of people in conversation.
+  ja: 乳児と、語り合う人たちのシルエット
+jsdn15-talk:
+  en: Banner of the 15th meeting of the Japan Society for Developmental Neuroscience.
+  ja: 日本発達神経科学学会第15回学術集会の開催案内
+lip-llm2025:
+  en: LiP-LLM decomposes a task, builds a dependency graph and assigns steps with linear programming.
+  ja: 言語による作業分解、依存グラフの生成、線形計画法による割り当てというLiP-LLMの三段階
+llm-autonomous-motion-learning:
+  en: A language model generates movements for a robot to test and refine.
+  ja: 言語モデルで運動を生成し、動作を評価して改善する学習過程
+llm-multi-robot-coordination:
+  en: A language model divides the task into steps. A dependency graph and linear programming assign them to robots.
+  ja: 言語モデルで作業を分解し、依存関係と線形計画法で複数ロボットに割り当てる流れ
+mask-guided-vla-foundation-model:
+  en: An image mask directs the robot’s attention to a selected region.
+  ja: 画像のマスクでロボットが注目する領域を指定する方法
+mobile-manipulation-embodiment:
+  en: A mobile manipulation system selects a body and uses a world model that accounts for distance.
+  ja: 身体の選択と距離を考慮する世界モデルによる移動マニピュレーション
+multimodal-language-action-concept:
+  en: A model combines visual and auditory cues to learn how words relate to actions.
+  ja: 視覚や音の情報をまとめ、言葉と行動の対応を学習する過程
+nyu-creo-seminar2026-talk:
+  en: Takato Horii speaking about multi-robot coordination at NYU.
+  ja: ニューヨーク大学で複数ロボットの作業分担について講演する堀井隆斗
+oceans-symposium2026-talk:
+  en: Logo of OCEANS, a research collaboration on marine systems.
+  ja: 海事分野の共創研究拠点OCEANSのロゴ
+qualia-interview-yomitai:
+  en: Banner of the interview series on qualia.
+  ja: インタビュー連載「クオリアをめぐる冒険」の見出し
+qualia-language-emergence:
+  en: The structure of subjective experience and the emergence of language may influence one another.
+  ja: クオリアの構造と言語の成立が互いに影響する二つの方向
+robomech2026-presentations:
+  en: Overview of four ROBOMECH presentations on locomotion, interaction and hardware.
+  ja: 歩行、対話、機体開発などROBOMECH 2026の四つの発表の概要
+robot-explanation-generation:
+  en: A robot uses a world model and an estimate of its partner’s mental state to explain its decisions.
+  ja: 世界モデルと相手の心の推定を用いて、ロボットが行動を説明する仕組み
+rsj2026-yanagida-seated-locomotion:
+  en: Robot and chair models used to learn seated locomotion.
+  ja: 実機の衝突形状と椅子をモデル化し、足で移動する方策を学習する仕組み
+sab2026-wwin-workshop-poster:
+  en: Sensorimotor feedback between body and world alongside a loop within the agent.
+  ja: 身体と世界の間の感覚運動ループと、エージェント内部のループ
+social-allostasis-emergence:
+  en: A proposed link between mutual bodily regulation, interpretation and shared emotions.
+  ja: 身体の状態を互いに調整する過程から、集団で感情を共有するまでの仮説
+soft-tactile-sensor:
+  en: Three soft touch sensors use magnetic materials, liquid metal or reflected light to measure deformation.
+  ja: 接触に伴う変形を磁性材料、液体金属、光反射で計測する三つの触覚センサ
+student-nakamura-jske-award:
+  en: The award recipient holding a certificate.
+  ja: 賞状を手にした受賞者
+student-nomura-cpc-mvp:
+  en: A presenter explaining the model projected onto the screen.
+  ja: 会場で投影されたモデル図を前に発表する様子
+tactile-emotion-development:
+  en: A model of how touch and other senses contribute to the development of emotion perception.
+  ja: 触覚優位の時期から複数の感覚を使って感情を知覚するまでの発達モデル
+tarad2025:
+  en: TARAD uses generated data to learn robot actions without expert demonstrations.
+  ja: 専門家による実演を使わず、生成したデータから動作を学ぶTARADの概要
+tele-communication-support-robot:
+  en: Robots mediate remote communication and help people build relationships.
+  ja: 遠隔での交流にロボットを介在させ、関係づくりを支援する場面
+toddler-temperament-estimation:
+  en: An analysis of behavior during robot interactions is used to estimate a toddler’s temperament.
+  ja: ロボットと幼児のやりとりから、行動を分析して気質を推定する流れ
+tsubamoto-jnns-award:
+  en: The research award announcement on the conference screen.
+  ja: 大会会場のスクリーンに映された優秀研究賞の発表
+utp-affect-studies-book2026:
+  en: Front cover and spine of the book.
+  ja: 書籍の表紙と背表紙
+youtube-crosstalk-emotion-robot:
+  en: Two researchers discussing whether robots can have emotions.
+  ja: 「ロボットは感情をもてる？」と題した対談のサムネイル
+youtube-hakase-emotion:
+  en: Cover image of the conversation about the nature of emotion.
+  ja: 「感情の正体」と題した対談のサムネイル
+youtube-hakase-heart:
+  en: Cover image for the discussion on whether a robot needs a heart.
+  ja: ロボットに心臓が必要かをテーマにした対談のサムネイル
+youtube-hakase-killed:
+  en: Cover image of the discussion about robots and the mind.
+  ja: ロボットと心をめぐる対談のサムネイル
