@@ -1,0 +1,30 @@
+# Short headings for the news grid. Full article titles are unchanged.
+ja:
+  humanoids2026-hrb-workshop:
+    category: 講演・受賞
+    phrases: [Humanoids 2026の, ワークショップで, 招待講演]
+    intro: 研究室からはポスターを2件発表し、衝突を予測してロボットの動作を修正する研究がBest Poster Awardを受賞しました。
+  cobeha-emotion-embodied-predictive-processing:
+    category: 論文掲載
+    phrases: [身体の状態と, 感情の, 移り変わりに, 関する総説]
+    intro: 長井志江先生、寺澤悠理先生との総説がCurrent Opinion in Behavioral Sciencesに掲載されました。
+  ieee-access-collision-feedback-vla:
+    category: 論文掲載
+    phrases: [衝突時の情報を, VLAモデルに, どう取り入れるか]
+    intro: 人と同じ空間でロボットが安全に作業するための課題を整理した展望論文が、IEEE Accessに掲載されました。
+  frai-self-mirroring-twins:
+    category: 論文掲載
+    heading: JST CREST「Self-Mirroring Twins」のコンセプト論文が掲載されました
+en:
+  humanoids2026-hrb-workshop:
+    category: Talk & award
+    heading: Invited talk and Best Poster Award at Humanoids 2026
+    intro: I gave a talk at a workshop in Santa Clara, where one of the two posters from our lab received the Best Poster Award.
+  jsdn15-talk:
+    category: Talk
+    heading: Cognitive developmental robotics at JSDN 2026
+    intro: I spoke about physical AI and models of development at the annual meeting of the Japan Society for Developmental Neuroscience.
+  jsai2026-nomura-award:
+    category: Award
+    heading: Kentaro Nomura receives the JSAI Annual Conference Award
+    intro: Kentaro presented our research on social norms, creativity and active inference at JSAI 2026.

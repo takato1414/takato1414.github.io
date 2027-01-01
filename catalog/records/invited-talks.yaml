@@ -9,6 +9,8 @@
   details: Santa Clara, CA, USA, December 7, {year}.
   url: /blog/humanoids2026-hrb-workshop/
   visibility: both
+  style:
+    italic_venue: true
 
 - id: talk-2026-002
   year: 2026
@@ -92,6 +94,8 @@
   venue: Eighth International Workshop on Symbolic-Neural Learning (SNL2024)
   details: '{year}.'
   visibility: both
+  en:
+    title_case: true
 
 - id: talk-2023-011
   year: 2023
@@ -138,6 +142,7 @@
   en:
     venue: Workshop on Socialware in Human-Robot Collaboration and Physical Interaction, RO-MAN 2020
     details: '{year}.'
+    title_case: true
 
 - id: talk-2020-015
   year: 2020

@@ -11,7 +11,6 @@
     nav.classList.toggle('open',open);
     toggle.setAttribute('aria-expanded', String(open));
   }
-  // Keep the expanded menu next to its trigger in keyboard order.
   const tools = $('.tools');
   toggle.hidden = false;
   let desktop;
@@ -20,22 +19,10 @@
     if (wide === desktop) return;
     desktop = wide;
     setMenu(false);
-    if (desktop) $('.dock').after(nav);
+    if (desktop) tools.before(nav);
     else tools.after(nav);
   }
   positionMenu();
-  // Keep keyboard navigation clear of the fixed controls on short displays.
-  document.addEventListener('focusin',e => {
-    const dock = $('.dock');
-    if (dock.contains(e.target) || e.target.closest('dialog,header') ||
-        getComputedStyle(dock).position !== 'fixed') return;
-    requestAnimationFrame(() => {
-      if (document.activeElement !== e.target) return;
-      const rect = e.target.getBoundingClientRect();
-      const room = dock.getBoundingClientRect().top - 12;
-      if (rect.bottom > room && rect.height < room) window.scrollBy(0,rect.bottom-room);
-    });
-  });
   if (window.ResizeObserver) new ResizeObserver(positionMenu).observe(toggle);
   else window.addEventListener('resize',positionMenu);
   document.addEventListener('focusin',e => {
@@ -52,49 +39,6 @@
     if (!toggle.contains(e.target)) setMenu(false);
   });
   document.documentElement.classList.add('js');
-
-  // Native document links and every study remain available without scripting.
-  const selector = $('.selector');
-  if (selector) {
-    const tabs = [...selector.querySelectorAll('[role="tab"]')];
-    const language = $('.language');
-    const panels = tabs.map(tab => document.getElementById(tab.getAttribute('aria-controls')));
-    function select(i,focus=false,remember=false) {
-      tabs.forEach((tab,j) => {
-        tab.setAttribute('aria-selected',String(j === i));
-        tab.tabIndex = j === i ? 0 : -1;
-        panels[j].hidden = j !== i;
-      });
-      language.hash = i ? panels[i].id : '';
-      if (focus) tabs[i].focus({preventScroll:true});
-      if (remember && /^https?:$/.test(location.protocol)) {
-        const dest = new URL(location.href);
-        dest.hash = panels[i].id;
-        history.replaceState(history.state,'',dest);
-      }
-    }
-    function followHash() {
-      const i = panels.findIndex(p => '#'+p.id === location.hash);
-      if (i >= 0) select(i);
-    }
-    tabs.forEach((tab,i) => {
-      const panel = panels[i];
-      panel.setAttribute('role','tabpanel');
-      panel.setAttribute('aria-labelledby',tab.id);
-      panel.tabIndex = 0;
-      tab.addEventListener('click',() => select(i,false,true));
-      tab.addEventListener('keydown',e => {
-        const actions = {ArrowLeft:(i+tabs.length-1)%tabs.length,ArrowRight:(i+1)%tabs.length,Home:0,End:tabs.length-1};
-        if (!Object.hasOwn(actions,e.key)) return;
-        e.preventDefault();
-        select(actions[e.key],true,true);
-      });
-    });
-    select(0);
-    followHash();
-    selector.hidden = false;
-    window.addEventListener('hashchange',followHash);
-  }
 
   const dialog = $('#search');
   const trigger = $('#open-search');

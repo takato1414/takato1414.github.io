@@ -509,6 +509,9 @@
     translated: true
   topics:
     co-creative-music-preference: 1
+  style:
+    ref_names_ja:
+      Imasato Naomi: Naomi Imasato
 
 - id: domestic-2025-033
   year: 2025

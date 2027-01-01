@@ -1,34 +1,22 @@
-# E案　タブとサイドバーのある研究者サイト
+# F案　藤色のプロフィール
 
-## 何を先に見せるか
+藤色を基調に氏名と顔写真をまとめ、最近の講演・論文を同じ大きさで載せる。見出しは明朝体を優先し、本文はゴシック体を使う。現行サイトの画像付きカードと中央の節見出しを残し、日付を分類の横に置く。
 
-初めて訪れた人が、氏名、所属、専門、実際の研究を順に確認できるようにする。実験の説明には、何を使って何を確かめたかを書く。研究者名と発表先を併記し、論文へ直接リンクする。共同研究のページは堀井のメールアドレスと関連する研究から始める。依頼の条件や手続きは追加しない。
+登録済みのプロフィール写真を使用する。
 
-デザイン上の判断は [Apple Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines/) に基づく。下のサイズや切り替え幅はこのサイトでの実装値。Appleのアプリ用の寸法をWebの必須条件として扱わない。
+## 表示規則
 
-| Appleの項目 | 適用内容 |
-|---|---|
-| [Design principles](https://developer.apple.com/design/human-interface-guidelines/design-principles) | 研究者の情報と各研究の要点を先に置く。機能に関係のないマーク、英語の飾り見出し、全ページ共通の勧誘文は省く。 |
-| [Writing](https://developer.apple.com/design/human-interface-guidelines/writing) | 研究固有の情報を書く。操作名には移動先か動作を示す。日本語と英語で説明の長さをそろえる必要はない。 |
-| [Layout](https://developer.apple.com/design/human-interface-guidelines/layout) | 余白で内容のまとまりを区別する。説明、著者名、発表先、リンクの順を保つ。幅が足りなければ段組みを解除する。 |
-| [Typography](https://developer.apple.com/design/human-interface-guidelines/typography) | OS標準の書体と相対サイズを使う。本文は標準17px、補助は15px、長文は最大44rem。行高は日本語1.76、英語1.55。見出しの太さと上下の間隔で階層を示す。 |
-| [Color](https://developer.apple.com/design/human-interface-guidelines/color)・[Accessibility](https://developer.apple.com/design/human-interface-guidelines/accessibility) | 青を操作に使い、リンクや現在位置を形・下線・太さでも表す。通常の文字は4.5対1、大きい文字は3対1以上を目安にする。明暗、強制配色、文字拡大、キーボード、動きの抑制に対応する。独立した操作は高さ44 CSS px、アイコン単独なら幅も44 CSS pxを基本とする。 |
-| [Tab bars](https://developer.apple.com/design/human-interface-guidelines/tab-bars)・[Sidebars](https://developer.apple.com/design/human-interface-guidelines/sidebars) | 狭い画面ではホーム、研究、業績、連絡先を下部に置く。検索は独立したボタン。広い画面ではすべての移動先を左にまとめる。 |
-| [Materials](https://developer.apple.com/design/human-interface-guidelines/materials) | 半透明の効果はナビゲーションに限定する。本文は不透明な面に表示。透明度を下げる設定では不透明にする。 |
-| [Segmented controls](https://developer.apple.com/design/human-interface-guidelines/segmented-controls) | 同じ研究紹介の中で3件を手動で切り替える。ラベルは短い名詞とし、選択状態を支援技術に伝える。 |
+- [Apple Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines/) の可読性、操作対象の大きさ、画面幅と文字設定への適応を優先する。以下はWeb版の設計値。
+- 共通の本文幅の上限は 67rem。余白は 0.25rem を単位とし、4・8・12・16・20・24・32・40・48・64・80・96px 相当から選ぶ。罫線の太さや写真の比率は余白と別に指定する。
+- 藤色のリンク #4a3da6 と白のカード。カードの角は1rem。幅48rem未満で顔写真の横には氏名だけを置く。
+- 本文の基本サイズは1rem。カードの見出しは原則1.25rem、日付は0.875rem。文字の大きさはブラウザ設定に従う。日本語の語句のまとまりは改行候補として扱う。
+- 幅64rem未満では上部のナビゲーションをメニューにまとめる。独立したボタンの高さは2.75rem以上とし、フォーカスを表示する。検索はキーボードで閉じられる。端末のダークモード、動きの抑制に対応する。
+- お知らせは幅56rem以上の標準3列を基準に各案の規則を適用する。中間幅では先頭を横長にして残りを2列、幅42rem未満で1列にする。画像は16対9の領域に全体を表示する。カード全体が一つのリンクになる。
+- 研究テーマ、論文、経歴、プロジェクト、共同研究、各記事でも同じ配色と操作部品を使う。CVと集計表には既存の印刷用レイアウトを使う。
 
-## 配置と操作
+## 更新時の注意
 
-- 幅20rem以上64rem未満は下部ナビゲーションを使う。端末のセーフエリアを確保し、キーボードフォーカスが下部の操作に隠れないようにする。20rem未満ではメニューにまとめる。64rem以上はサイドバーを表示し、75rem以上では研究紹介とお知らせを並べる。
-- 外側の余白は幅24rem未満で12、40rem未満で16、75rem未満で32、それ以上で40。本文の外枠は最大66rem。研究の見出しは22または26、写真下の説明は16、著者名は14、下部の短いラベルは11または12。文字を拡大したときは文章や操作名を折り返す。
-- タブ切り替えは左右キー、Home、Endに対応し、選択中の研究をURLの末尾に反映する。JavaScriptを無効にした場合と印刷時は3件を順に表示する。研究テーマ一覧には常に全件を表示する。
-
-## 共通仕様と保守
-
-- 余白は4pxを基準にした一つの尺度。0、4、8、12、16、20、24、32、40、48、64、80、96をremに変換し、CSS変数で使用する。画面の安全領域、文字サイズ、アイコン寸法、輪郭線、角丸は別に定める。
-- 日英の全ページに `layouts/baseof.html` と `assets/horii/site.css` を適用する。部品は `layouts/_partials/horii/`、検索・メニュー・コピーの動作は `assets/horii/site.js` で共有する。翻訳がないお知らせは他言語の一覧に戻す。
-- ホームの研究は `content/{ja,en}/_index.md` の `cases` に書く。写真・図・著者・発表先・論文URL・図の出典を一緒に点検する。共同研究の項目は各言語の `collaboration.md` に、連絡先は `data/authors/me.yaml` に置く。
-- 業績は題名・著者・DOIと年、種別を併用して検索する。解除時に入力欄へ戻す。日英とも記事、経歴、研究テーマ、研究費、プロジェクト、タグ、エラー画面に同じ文字と操作の規則を適用する。公開前の検証手順と結果は[レビュー記録](review.md)に残す。
+日英ともに blog の公開記事を日付順に3件表示する。画像には各記事の featured ファイルを使う。data/cards.yaml には一覧用の文面のみを置き、言語と記事のディレクトリ名で参照する。phrases はひとまとまりで表示したい語句の配列、heading は通常の見出し、intro は概要。指定がなければ元記事に戻る。記事本文と業績の台帳は従来の方法で更新する。
 
 ## 使用した資料
 

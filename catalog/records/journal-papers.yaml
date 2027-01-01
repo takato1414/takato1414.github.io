@@ -213,6 +213,8 @@
   details: '13(1): 547, {year}.'
   doi: 10.1186/s40359-025-02900-z
   visibility: both
+  en:
+    title_case: true
 
 - id: journal-2025-013
   year: 2025
@@ -230,6 +232,8 @@
   visibility: both
   topics:
     emotion-structure-human-llm: 1
+  en:
+    title: Correspondence of High-Dimensional Emotion Structures Elicited from Video Clips between Humans and Multimodal LLMs
 
 - id: journal-2025-014
   year: 2025
@@ -246,6 +250,8 @@
   visibility: both
   topics:
     qualia-language-emergence: 1
+  en:
+    title_case: true
 
 - id: journal-2025-015
   year: 2025
@@ -263,6 +269,8 @@
   visibility: both
   topics:
     co-constructed-emotion: 3
+  en:
+    title_case: true
 
 - id: creative-agents2025
   year: 2025
@@ -413,6 +421,8 @@
   visibility: both
   topics:
     robot-explanation-generation: 1
+  en:
+    title_case: true
 
 - id: journal-2024-023
   year: 2024
@@ -533,18 +543,21 @@
       abstract: 能動的推論のフレームワークに基づき、マルチモーダルな情動的ヒューマンロボットインタラクションにおけるエネルギー最小化アプローチを提案。ロボットが感情的な信号を能動的に推論・応答するメカニズムを実現した。
       tags:
       - 能動的推論
-      - HRI
+      - hri
       - 感情
     en:
       abstract: Based on the framework of active inference, we propose an energy-minimization approach to multimodal affective human-robot interaction. The proposed mechanism enables a robot to actively infer and respond to emotional signals.
       tags:
       - Active Inference
-      - HRI
+      - hri
       - Emotion
   featured: true
   visibility: both
   topics:
     active-inference-emotion-communication: 1
+  style:
+    page_capital: through
+    year_only: true
 
 - id: journal-2021-030
   year: 2021
@@ -587,6 +600,8 @@
   visibility: both
   topics:
     robot-explanation-generation: 2
+  style:
+    page_capital: toward
 
 - id: journal-2021-032
   year: 2021
@@ -749,6 +764,8 @@
   visibility: both
   topics:
     active-inference-emotion-communication: 2
+  en:
+    title_case: true
 
 - id: journal-2016-041
   year: 2016
