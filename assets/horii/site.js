@@ -142,6 +142,9 @@
     apply(false);
   }
 
+  const quickSearch = $('#paper-search');
+  if (quickSearch) quickSearch.hidden = false;
+
   const copy = $('#copy');
   if (copy && navigator.clipboard) {
     copy.hidden = false;

@@ -17,6 +17,7 @@
   <div class="wrap bar">
     {{ partial "horii/brand.html" . }}
     <nav id="nav" aria-label="{{ cond $ja "メイン" "Main" }}">
+      <a href="{{ site.Home.RelPermalink }}" class="index-home"{{ if .IsHome }} aria-current="page"{{ end }}>{{ cond $ja "ホーム" "Home" }}</a>
       {{ range site.Menus.main }}
         {{ $active := or (eq $.RelPermalink .URL) (and (ne $.Section "") (eq .Page.Section $.Section)) (and (eq $.Section "completed-projects") (eq .Page.Section "projects")) }}
         <a href="{{ .URL }}"{{ if $active }} aria-current="{{ if eq $.RelPermalink .URL }}page{{ else }}true{{ end }}"{{ end }}>{{ .Name }}</a>
