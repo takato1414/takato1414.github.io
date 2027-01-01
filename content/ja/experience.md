@@ -125,6 +125,7 @@ sections:
       text: |
         | 年月 | 賞 | 授与団体 |
         |---|---|---|
+        | 2026.12 | [Best Poster Award](/blog/humanoids2026-hrb-workshop/) | Humanoids 2026 Workshop on Designing the Human-Robot Boundary |
         | 2025.9 | HSRコミュニティ優秀成果賞（令和7年） | HSRコミュニティ |
         | 2024.7 | 人工知能学会全国大会 優秀賞 | 人工知能学会 |
         | 2021.7 | 人工知能学会全国大会 優秀賞 | 人工知能学会 |

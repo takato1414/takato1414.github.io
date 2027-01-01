@@ -10,4 +10,4 @@ tags:
 <!--more-->
 
 関連論文：
-- Kazuma Obata, Tatsuya Aoki, Takato Horii, Tadahiro Taniguchi, Takayuki Nagai. "[LiP-LLM: Integrating Linear Programming and dependency graph with Large Language Models for multi-robot task planning](https://doi.org/10.1109/LRA.2024.3518105)". *IEEE Robotics and Automation Letters*, 10(2), 1122-1129, December 2024.
+- Kazuma Obata, Tatsuya Aoki, Takato Horii, Tadahiro Taniguchi, Takayuki Nagai. "[LiP-LLM: Integrating Linear Programming and Dependency Graph With Large Language Models for Multi-Robot Task Planning](https://doi.org/10.1109/LRA.2024.3518105)". *IEEE Robotics and Automation Letters*, Vol. 10, No. 2, pp. 1122-1129, 2025.

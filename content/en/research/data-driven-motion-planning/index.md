@@ -10,4 +10,4 @@ We systematically survey how **data-driven approaches** — deep neural networks
 <!--more-->
 
 Related papers:
-- Gabriel Peixoto De Carvalho, Tetsuya Sawanobori, Takato Horii. "[Data-Driven Motion Planning: A Survey on Deep Neural Networks, Reinforcement Learning, and Large Language Model Approaches](https://doi.org/10.1109/ACCESS.2025.3552225)". *IEEE Access*, Vol. 13, 2025.
+- Gabriel Peixoto de Carvalho, Tetsuya Sawanobori, Takato Horii. "[Data-Driven Motion Planning: A Survey on Deep Neural Networks, Reinforcement Learning, and Large Language Model Approaches](https://doi.org/10.1109/ACCESS.2025.3552225)". *IEEE Access*, Vol. 13, pp. 52195-52245, 2025.

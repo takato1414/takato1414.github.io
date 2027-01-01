@@ -10,4 +10,4 @@ Using large language models (LLMs) and vision-language models (VLMs), the robot 
 <!--more-->
 
 Related papers:
-- Hu Site, Takayuki Nagai, Takato Horii. "[TARAD: Task-Aware Robot Affordance-Centric Diffusion Policy Learned From LLM-Generated Demonstrations](https://doi.org/10.1109/LRA.2025.3598998)". *IEEE Robotics and Automation Letters*, August 2025.
+- Site Hu, Takayuki Nagai, Takato Horii. "[TARAD: Task-Aware Robot Affordance-Centric Diffusion Policy Learned From LLM-Generated Demonstrations](https://doi.org/10.1109/LRA.2025.3598998)". *IEEE Robotics and Automation Letters*, Vol. 10, No. 10, pp. 10122-10129, 2025.

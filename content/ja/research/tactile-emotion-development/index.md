@@ -10,6 +10,6 @@ tags:
 <!--more-->
 
 関連論文：
-- Takato Horii, Yukie Nagai, Minoru Asada. "[Modeling emotional development guided by tactile dominance and perceptual improvement during infancy](https://doi.org/10.1109/TCDS.2018.2809434)". *IEEE Transactions on Cognitive and Developmental Systems*, 10(3), 762-775, September 2018.
+- Takato Horii, Yukie Nagai, Minoru Asada. "[Modeling Development of Multimodal Emotion Perception Guided by Tactile Dominance and Perceptual Improvement](https://doi.org/10.1109/TCDS.2018.2809434)". *IEEE Transactions on Cognitive and Developmental Systems*, Vol. 10, No. 3, pp. 762-775, 2018.
 - Takato Horii, Yukie Nagai, Minoru Asada. "Touch and Emotion: Modeling of developmental differentiation of emotion lead by tactile dominance". *3rd IEEE ICDL-EpiRob*, August 2013.
 - 堀井 隆斗. 「身体的・社会的相互作用を通じた感情の構成的理解に向けて」. *ベビーサイエンス*, 24: 46-57, 2025.
