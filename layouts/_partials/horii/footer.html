@@ -2,22 +2,16 @@
 {{ $me := partial "horii/identity.html" . }}
 <footer class="footer">
   <div class="wrap">
-    {{ if not (eq .RelPermalink ("collaboration/" | relLangURL)) }}
-      <div class="invite">
-        <div><h2>{{ cond $ja "共同研究について" "Research collaborations" }}</h2>
-        <p>{{ cond $ja "共同研究にご関心のある方は、堀井までご連絡ください。" "Please email me if you are interested in working together." }}</p></div>
-        <a class="cta" href="{{ "collaboration/" | relLangURL }}">{{ cond $ja "研究内容と連絡先" "Research areas and contact" }}{{ partial "horii/icon.html" "arrow" }}</a>
-      </div>
-    {{ end }}
     <div class="foot-links">
-      <div>{{ partial "horii/brand.html" . }}<p class="meta">{{ site.Home.Params.position }}</p></div>
+      {{ if eq .RelPermalink ("collaboration/" | relLangURL) }}{{ partial "horii/brand.html" . }}
+      {{ else }}<a class="more" href="{{ "collaboration/" | relLangURL }}">{{ cond $ja "共同研究・連絡先" "Collaborations and contact" }}{{ partial "horii/icon.html" "arrow" }}</a>{{ end }}
       <div class="links">
         <a href="https://researchmap.jp/t-horii">researchmap</a>
         {{ range $me.links }}<a href="{{ .url | safeURL }}">{{ if eq .icon "at-symbol" }}Email{{ else if eq .icon "brands/x" }}X{{ else if eq .icon "brands/github" }}GitHub{{ else if eq .icon "academicons/orcid" }}ORCID{{ else }}Google Scholar{{ end }}</a>{{ end }}
       </div>
     </div>
     <div class="line meta legal">
-      <p>© {{ now.Year }} {{ cond $ja "大阪大学大学院 基礎工学研究科" "Graduate School of Engineering Science, The University of Osaka" }} · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a> {{ cond $ja "（別記の図版を除く）" "(except where noted)" }}</p>
+      <p>© {{ now.Year }} {{ cond $ja "大阪大学大学院基礎工学研究科" "Graduate School of Engineering Science, The University of Osaka" }} · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a> {{ cond $ja "（別記の図版を除く）" "(except where noted)" }}</p>
       <a class="more" href="#top">{{ cond $ja "先頭へ" "Back to top" }}{{ partial "horii/icon.html" "up" }}</a>
     </div>
   </div>

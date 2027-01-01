@@ -10,7 +10,7 @@ sections:
   - block: collection
     content:
       title: Research Themes
-      text: I study how people develop emotions and learn to communicate through interactions with others. I use robots to investigate these processes and draw on human development to design learning algorithms for robots.
+      text: I use robots and computational models to study how emotions and communication develop in humans. I also study how robots learn from people and how teams of robots divide up work.
       filters:
         tag: research-theme
     design:
