@@ -14,12 +14,6 @@ sections:
     content:
       title: ''
       text: |
-        <style>
-        body main [class*="max-w-[500px]"] { max-width: 72rem !important; }
-        div:has(> a[href^="/tags/"]) { display: none !important; }
-        a[href^="/tags/"] { display: none !important; }
-        </style>
-
         We work on how to design and train robots so that they can act autonomously in the real world. Centering on imitation learning, reinforcement learning, and foundation models such as large language models (LLMs) and vision-language models (VLMs), we build systems that let robots understand their environment, plan actions, and cooperate with humans.
 
         Underlying this work is the question: *how does an embodied intelligence connect with the world, and with people?* We organize the research into four sub-areas: **Knowledge and Concept Learning, Motor Skill Learning, Action Planning and Multi-Robot Coordination, and Human-Robot Interaction**.

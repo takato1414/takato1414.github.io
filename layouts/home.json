@@ -1,0 +1,19 @@
+{{- $result := slice -}}
+{{- $me := partial "horii/identity.html" . -}}
+{{- range site.Pages -}}
+  {{- if and (or .IsSection .IsPage) .Title (ne .Section "authors") -}}
+    {{- $text := delimit (slice (.Params.summary | default "") (.Params.abstract | default "") (.Params.lead | default "") (delimit (.Params.paper_authors | default slice) " ") (delimit (.Params.tags | default slice) " ") (.Plain | default "")) " " -}}
+    {{- range .Params.sections -}}
+      {{- $text = printf "%s %s %s" $text (.content.title | default "") (.content.text | default "") -}}
+    {{- end -}}
+    {{- if eq .RelPermalink ("experience/" | relLangURL) -}}
+      {{- $text = printf "%s %s %s" $text $me.name.display $me.bio -}}
+      {{- range $me.experience }}{{ $text = printf "%s %s %s" $text .role .org }}{{ end -}}
+      {{- range $me.education }}{{ $text = printf "%s %s %s %s" $text .degree .institution (.award_name | default "") }}{{ end -}}
+    {{- end -}}
+    {{- range .Params.funding }}{{ $text = printf "%s %s %s %s" $text .title .agency (.number | default "") }}{{ end -}}
+    {{- range .Params.topics }}{{ $text = printf "%s %s %s" $text .title .text }}{{ end -}}
+    {{- $result = $result | append (dict "url" .RelPermalink "title" .Title "text" (trim $text " \n\t") "section" .Section) -}}
+  {{- end -}}
+{{- end -}}
+{{- $result | jsonify -}}

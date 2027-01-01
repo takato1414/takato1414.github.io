@@ -5,12 +5,12 @@ name:
 role: Associate Professor
 
 bio: |
-  Associate Professor at Graduate School of Engineering Science, Osaka University.
+  Associate Professor, Graduate School of Engineering Science, The University of Osaka.
   Research interests include cognitive developmental robotics, computational modeling
   of emotional development, and human-robot interaction.
 
 affiliations:
-  - name: Graduate School of Engineering Science, Osaka University
+  - name: Graduate School of Engineering Science, The University of Osaka
     url: https://www.es.osaka-u.ac.jp/en/
   - name: IRCN, The University of Tokyo
     url: https://ircn.jp/en/
@@ -36,7 +36,10 @@ interests:
   - Robot Learning (Imitation / RL / LLM)
 
 education:
-  - degree: Ph.D. in Engineering
+  - degree: Doctoral studies in engineering
+    awarded: 2018-09-25
+    award_name: Ph.D. in Engineering
+    thesis: https://ir.library.osaka-u.ac.jp/repo/ouka/all/70751/
     institution: Osaka University
     start: 2013-04-01
     end: 2017-09-30
@@ -53,7 +56,7 @@ education:
 
 experience:
   - role: Associate Professor
-    org: Graduate School of Engineering Science, Osaka University
+    org: Graduate School of Engineering Science, The University of Osaka
     start: 2024-08-01
     summary: |
       Social Robotics Group (Yoshikawa Lab). Research on emotion, consciousness, robot learning, and human-robot interaction.
@@ -74,7 +77,11 @@ experience:
     org: The University of Electro-Communications
     start: 2018-04-01
     end: 2019-03-31
-  - role: JSPS Research Fellow (DC1)
+  - role: Project Researcher
+    org: The University of Electro-Communications
+    start: 2017-10-01
+    end: 2018-03-31
+  - role: JSPS Research Fellow (DC2)
     org: Japan Society for the Promotion of Science
     start: 2015-04-01
     end: 2017-03-31

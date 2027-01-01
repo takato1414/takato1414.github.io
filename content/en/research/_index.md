@@ -10,7 +10,7 @@ sections:
   - block: collection
     content:
       title: Research Themes
-      text: We pursue two interlocking questions at the intersection of cognitive developmental robotics and symbol emergence robotics. Choose a theme to see its sub-areas and individual research topics.
+      text: How can a robot decide what to do after watching a person perform a task? And what can building robots with human-like bodies and senses tell us about our own emotions?
       filters:
         tag: research-theme
     design:

@@ -1,0 +1,35 @@
+{{ $ja := eq site.Language.Lang "ja" }}
+{{ $me := partial "horii/identity.html" . }}
+<div class="cv grid" id="section-resume-experience">
+  <aside class="bio">
+    {{ partial "horii/img.html" (dict "img" (resources.Get "media/authors/me.jpg") "alt" $me.name.display "width" 480 "eager" true) }}
+    <div><h2>{{ $me.name.display }}</h2><p>{{ $me.bio }}</p>
+      {{ range $me.research_groups }}<a class="more" href="{{ .url }}">{{ .name }} {{ .sub }}{{ partial "horii/icon.html" "out" }}</a>{{ end }}
+    </div>
+  </aside>
+  <div class="cv-body">
+    <nav class="subnav" aria-label="{{ cond $ja "経歴の目次" "Profile sections" }}">
+    <a href="#experience">{{ cond $ja "職歴" "Experience" }}</a><a href="#education">{{ cond $ja "学歴" "Education" }}</a><a href="#funding">{{ cond $ja "競争的資金" "Funding" }}</a><a href="#awards">{{ cond $ja "受賞歴" "Awards" }}</a>
+    </nav>
+    {{ range $key := slice "experience" "education" }}
+    <section id="{{ $key }}" class="cv-part">
+      <h2>{{ if eq $key "experience" }}{{ cond $ja "主な職歴" "Selected appointments" }}{{ else }}{{ cond $ja "学歴" "Education" }}{{ end }}</h2>
+      <ol class="plain timeline">
+        {{ range index $me $key }}
+          <li><div class="meta">{{ time.Format "2006.01" .start }} – {{ with .end }}{{ time.Format "2006.01" . }}{{ else }}{{ cond $ja "現在" "Present" }}{{ end }}</div>
+            <div><h3>{{ .role | default .degree }}</h3><p>{{ .org | default .institution }}</p>
+              {{ if .awarded }}<p>{{ .award_name }}{{ if $ja }}、{{ time.Format "2006年1月" .awarded }}取得{{ else }}, awarded in {{ time.Format "January 2006" .awarded }}{{ end }}
+                <a href="{{ .thesis }}">{{ cond $ja "博士論文" "Doctoral thesis" }}{{ partial "horii/icon.html" "out" }}</a></p>{{ end }}
+              {{ with .summary }}<p class="meta">{{ . }}</p>{{ end }}
+            </div>
+          </li>
+        {{ end }}
+      </ol>
+    </section>
+    {{ end }}
+    <section id="funding" class="cv-part"><h2>{{ cond $ja "競争的資金" "Funding" }}</h2>{{ partial "horii/funding.html" .Params.funding }}</section>
+    {{ range where .Params.sections "id" "awards" }}
+      <section id="awards" class="cv-part"><h2>{{ .content.title }}</h2>{{ .content.text | markdownify }}</section>
+    {{ end }}
+  </div>
+</div>

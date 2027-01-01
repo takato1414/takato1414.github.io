@@ -1,0 +1,51 @@
+{{- $ja := eq site.Language.Lang "ja" -}}
+{{- if .IsHome -}}
+  {{ partial "horii/home.html" . }}
+{{- else -}}
+  {{- $narrow := and .IsPage (not (eq .Type "landing")) (ne .Layout "collaboration") -}}
+  {{- $special := eq .RelPermalink ("collaboration/" | relLangURL) -}}
+  {{- $name := .Title -}}
+  {{- if and .IsSection (eq .Section "publications") }}{{ $name = cond $ja "研究業績" "Publications" }}{{ end -}}
+  <div class="wrap inside{{ if and $narrow (not $special) }} reading{{ end }}">
+    <nav class="crumbs" aria-label="{{ cond $ja "現在位置" "Breadcrumbs" }}">
+      <a href="{{ site.Home.RelPermalink }}">{{ cond $ja "ホーム" "Home" }}</a>
+      {{ if and .IsPage .Parent (not .Parent.IsHome) }}<span aria-hidden="true">/</span><a href="{{ .Parent.RelPermalink }}">{{ .Parent.Title }}</a>{{ end }}
+      {{ if eq .Kind "term" }}<span aria-hidden="true">/</span><a href="{{ .Parent.RelPermalink }}">{{ .Parent.Title }}</a>{{ end }}
+    </nav>
+    <div class="page-title">
+      {{ if and .IsPage (eq .Section "blog") }}<time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006.01.02" }}</time>{{ end }}
+      <h1{{ if and (eq .Section "publications") .IsPage }} lang="en"{{ end }}>{{ $name }}</h1>
+      {{ with .Params.lead }}<p class="lead">{{ . }}</p>{{ end }}
+    </div>
+    {{ if $special }}
+      {{ partial "horii/collab.html" . }}
+    {{ else if and .IsSection (eq .Section "publications") }}
+      {{ partial "horii/publications.html" . }}
+    {{ else if eq .RelPermalink ("experience/" | relLangURL) }}
+      {{ partial "horii/cv.html" . }}
+    {{ else if and (eq .Section "research") (eq .Type "landing") }}
+      {{ partial "horii/research.html" . }}
+    {{ else if and .IsSection (in (slice "projects" "completed-projects") .Section) }}
+      {{ if eq .Section "projects" }}
+        {{ range .Params.sections }}
+          <section class="group" id="{{ .id }}"><h2>{{ .content.title }}</h2><p>{{ .content.text }}</p>
+          {{ partial "horii/rows.html" (dict "top" false "pages" (where site.RegularPages "Section" (index .content.filters.folders 0)).ByDate.Reverse) }}</section>
+        {{ end }}
+      {{ else }}{{ partial "horii/rows.html" (dict "top" true "pages" .RegularPages.ByDate.Reverse) }}{{ end }}
+    {{ else if .IsPage }}
+      {{ partial "horii/article.html" . }}
+    {{ else if eq .Kind "taxonomy" }}
+      <ul class="plain terms">{{ range .Data.Terms.Alphabetical }}<li><a href="{{ .Page.RelPermalink }}">{{ .Page.Title }} <span>({{ .Count }})</span></a></li>{{ end }}</ul>
+    {{ else }}
+      {{ $pages := .Paginator }}
+      {{ if eq .Section "blog" }}{{ partial "horii/news.html" $pages.Pages }}
+      {{ else if $pages.Pages }}{{ partial "horii/rows.html" (dict "top" true "pages" $pages.Pages) }}
+      {{ else }}<a class="more" href="{{ "publications/#invited-talks" | relLangURL }}">{{ cond $ja "これまでの講演を見る" "View invited talks" }}{{ partial "horii/icon.html" "arrow" }}</a>{{ end }}
+      {{ if gt $pages.TotalPages 1 }}
+        <nav class="pager" aria-label="{{ cond $ja "ページ選択" "Pagination" }}">
+        {{ range $pages.Pagers }}<a href="{{ .URL }}"{{ if eq $pages.PageNumber .PageNumber }} aria-current="page"{{ end }}>{{ .PageNumber }}</a>{{ end }}
+        </nav>
+      {{ end }}
+    {{ end }}
+  </div>
+{{- end -}}

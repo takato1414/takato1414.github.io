@@ -1,22 +1,6 @@
 main:
-  - name: Home
-    url: /en/
-    weight: 10
-  - name: News
-    url: /en/#news
-    weight: 20
-  - name: Experience
-    url: /en/experience/
-    weight: 30
-  - name: Research
-    url: /en/research/
-    weight: 40
-  - name: Projects
-    url: /en/projects/
-    weight: 45
-  - name: Featured Papers
-    url: /en/#papers
-    weight: 50
-  - name: Publications
-    url: /en/publications/
-    weight: 60
+  - {name: Research, pageRef: /research, weight: 1}
+  - {name: Projects, pageRef: /projects, weight: 2}
+  - {name: Publications, pageRef: /publications, weight: 3}
+  - {name: Profile, pageRef: /experience, weight: 4}
+  - {name: News, pageRef: /blog, weight: 5}

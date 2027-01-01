@@ -1,0 +1,11 @@
+{{ $ja := eq site.Language.Lang "ja" }}
+<ul class="news plain">
+  {{ range . }}
+  <li><a href="{{ .RelPermalink }}">
+    <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006.01.02" }}</time>
+    <span class="topic">{{ with .Params.tags }}{{ index . 0 }}{{ else }}{{ cond $ja "お知らせ" "News" }}{{ end }}</span>
+    {{ with .Resources.GetMatch "featured.*" }}{{ partial "horii/img.html" (dict "img" . "width" 256 "alt" "" "sizes" "7rem") }}{{ end }}
+    <span>{{ .Title }}</span>{{ partial "horii/icon.html" "arrow" }}
+  </a></li>
+  {{ end }}
+</ul>

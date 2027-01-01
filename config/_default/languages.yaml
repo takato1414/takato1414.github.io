@@ -13,9 +13,9 @@ ja:
 en:
   locale: en-us
   contentDir: content/en
-  title: "Takato Horii | Osaka University"
+  title: "Takato Horii | The University of Osaka"
   params:
-    description: "Personal website of Takato Horii, Associate Professor at Osaka University"
+    description: "Personal website of Takato Horii, Associate Professor at The University of Osaka"
     hugoblox:
       identity:
         name: "Takato Horii"

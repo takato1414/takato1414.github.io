@@ -1,0 +1,56 @@
+{{- $ja := eq site.Language.Lang "ja" -}}
+{{- $name := cond $ja "堀井隆斗" "Takato Horii" -}}
+{{- $title := printf "%s | %s" .Title $name -}}
+{{- if .IsHome }}{{ $title = cond $ja "堀井隆斗 | 大阪大学・認知発達ロボティクスとロボット学習" "Takato Horii | Robotics at The University of Osaka" }}{{ end -}}
+{{- if eq .Kind "404" }}{{ $title = printf "404 | %s" $name }}{{ end -}}
+{{- $desc := .Description | default .Params.abstract | default .Params.summary | default (truncate 155 .Plain) | default $title | plainify -}}
+{{- $img := .Resources.GetMatch "featured.*" | default (resources.Get "media/authors/me.jpg") -}}
+{{- if .IsHome }}{{ $img = (site.GetPage "/blog/nyu-creo-seminar2026-talk").Resources.GetMatch "featured.*" }}{{ end -}}
+<!doctype html>
+<html lang="{{ site.Language.Lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ $title }}</title>
+  <meta name="description" content="{{ $desc }}">
+  <meta name="author" content="{{ $name }}">
+  <meta name="color-scheme" content="light dark">
+  <link rel="canonical" href="{{ .Permalink }}">
+  {{ range .AllTranslations }}<link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ .Permalink }}">{{ end }}
+  {{ with .OutputFormats.Get "RSS" }}<link rel="alternate" type="application/rss+xml" title="{{ $title }}" href="{{ .RelPermalink }}">{{ end }}
+  <meta property="og:site_name" content="{{ $name }}">
+  <meta property="og:type" content="{{ if and .IsPage (eq .Section "blog") }}article{{ else }}website{{ end }}">
+  <meta property="og:url" content="{{ .Permalink }}">
+  <meta property="og:title" content="{{ $title }}">
+  <meta property="og:description" content="{{ $desc }}">
+  <meta name="twitter:creator" content="@takato1414">
+  <meta name="twitter:card" content="{{ if eq $img.Width $img.Height }}summary{{ else }}summary_large_image{{ end }}">
+  <meta name="twitter:image" content="{{ $img.Permalink }}">
+  <meta property="og:image" content="{{ $img.Permalink }}">
+  <meta property="og:image:width" content="{{ $img.Width }}">
+  <meta property="og:image:height" content="{{ $img.Height }}">
+  {{ if and .IsPage (eq .Section "publications") }}
+  <meta name="citation_title" content="{{ .Title }}">
+  {{ range .Params.paper_authors }}<meta name="citation_author" content="{{ replace . "**" "" }}">{{ end }}
+  <meta name="citation_publication_date" content="{{ .Date.Format "2006" }}">
+  {{ range .Params.links }}{{ if hasPrefix .url "https://doi.org/" }}<meta name="citation_doi" content="{{ strings.TrimPrefix "https://doi.org/" .url }}">{{ end }}{{ end }}
+  {{ end }}
+  {{ if .IsHome }}
+    {{ $me := hugo.Data.authors.me }}
+    {{ $ids := slice "https://researchmap.jp/t-horii" }}
+    {{ range $me.links }}{{ if hasPrefix .url "https://" }}{{ $ids = $ids | append .url }}{{ end }}{{ end }}
+    {{ $person := dict "@context" "https://schema.org" "@type" "Person" "name" $name "alternateName" (cond $ja "Takato Horii" "堀井隆斗") "url" .Permalink "image" (resources.Get "media/authors/me.jpg").Permalink "sameAs" $ids "jobTitle" (cond $ja "准教授" "Associate Professor") "affiliation" (dict "@type" "CollegeOrUniversity" "name" (cond $ja "大阪大学" "The University of Osaka")) }}
+    <script type="application/ld+json">{{ $person | jsonify | safeJS }}</script>
+  {{ end }}
+  <link rel="icon" href="{{ (resources.Get "horii/mark.svg").RelPermalink }}" type="image/svg+xml">
+  {{ with resources.Get "horii/site.css" | minify | fingerprint }}<link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">{{ end }}
+  {{ with resources.Get "horii/site.js" | minify | fingerprint }}<script defer src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}"></script>{{ end }}
+</head>
+<body id="top" data-root="{{ site.Home.RelPermalink }}">
+<a class="skip" href="#main">{{ cond $ja "本文へ移動" "Skip to content" }}</a>
+{{ partial "horii/header.html" . }}
+<main id="main" tabindex="-1" data-pagefind-body>
+  {{ block "main" . }}{{ partial "horii/page.html" . }}{{ end }}
+</main>
+{{ partial "horii/footer.html" . }}
+</body></html>

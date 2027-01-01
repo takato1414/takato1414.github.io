@@ -1,22 +1,6 @@
 main:
-  - name: ホーム
-    url: /
-    weight: 10
-  - name: お知らせ
-    url: /#news
-    weight: 20
-  - name: 経歴詳細
-    url: experience/
-    weight: 30
-  - name: 研究テーマ
-    url: research/
-    weight: 40
-  - name: 研究プロジェクト
-    url: projects/
-    weight: 45
-  - name: 主要論文
-    url: /#papers
-    weight: 50
-  - name: 業績詳細
-    url: publications/
-    weight: 60
+  - {name: 研究テーマ, pageRef: /research, weight: 1}
+  - {name: プロジェクト, pageRef: /projects, weight: 2}
+  - {name: 研究業績, pageRef: /publications, weight: 3}
+  - {name: 経歴, pageRef: /experience, weight: 4}
+  - {name: お知らせ, pageRef: /blog, weight: 5}

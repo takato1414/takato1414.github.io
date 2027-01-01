@@ -63,7 +63,10 @@ interests:
   - ロボット学習（模倣学習・強化学習・LLM）
 
 education:
-  - degree: 博士（工学）
+  - degree: 博士後期課程
+    awarded: 2018-09-25
+    award_name: 博士（工学）
+    thesis: https://ir.library.osaka-u.ac.jp/repo/ouka/all/70751/
     institution: 大阪大学大学院 工学研究科 知能・機能創成工学専攻
     start: 2013-04-01
     end: 2017-09-30

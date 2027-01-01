@@ -1,0 +1,6 @@
+<ul class="plain papers">
+  {{ range . }}
+    <li><a href="{{ .RelPermalink }}"><time>{{ .Date.Format "2006" }}</time>
+    <div><h3 lang="en">{{ .Title }}</h3><p class="meta">{{ .Params.publication | markdownify }}</p></div>{{ partial "horii/icon.html" "arrow" }}</a></li>
+  {{ end }}
+</ul>

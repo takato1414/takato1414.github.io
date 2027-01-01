@@ -1,0 +1,28 @@
+{{ $ja := eq site.Language.Lang "ja" }}
+<article>
+{{ if eq .Section "publications" }}
+  <p class="authors">{{ delimit .Params.paper_authors ", " | markdownify }}</p>
+  <p class="meta">{{ .Params.publication | markdownify }}, {{ .Date.Format "2006" }}</p>
+  <p class="lead">{{ .Params.abstract }}</p>
+  <div class="actions">{{ range .Params.links }}<a class="cta" href="{{ .url }}">{{ .label }}{{ partial "horii/icon.html" "out" }}</a>{{ end }}</div>
+{{ end }}
+{{ $alt := .Params.image_alt | default "" }}
+{{ with index hugo.Data.figure_alt (.File.ContentBaseName) }}
+  {{ $alt = index . site.Language.Lang }}
+{{ end }}
+{{ with .Resources.GetMatch "featured.*" }}
+  {{ if in (slice "research" "publications") $.Section }}
+    <details class="article-image">
+      <summary>{{ cond $ja "研究の概要図を見る（英語）" "View the illustrated overview" }}</summary>
+      {{ partial "horii/img.html" (dict "img" . "width" 1408 "alt" $alt) }}
+    </details>
+  {{ else }}
+    <figure class="article-image">
+      {{ partial "horii/img.html" (dict "img" . "width" 1408 "alt" $alt "eager" true) }}
+    </figure>
+  {{ end }}
+{{ end }}
+<div class="prose">{{ .Content }}</div>
+{{ with .GetTerms "tags" }}<ul class="plain terms">{{ range . }}<li><a href="{{ .RelPermalink }}">#{{ .LinkTitle }}</a></li>{{ end }}</ul>{{ end }}
+{{ with .Parent }}<a class="more back" href="{{ .RelPermalink }}">{{ partial "horii/icon.html" "back" }}{{ .Title }}</a>{{ end }}
+</article>

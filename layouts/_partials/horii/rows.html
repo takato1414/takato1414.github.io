@@ -1,0 +1,6 @@
+<ul class="plain rows">
+  {{ range .pages }}
+    <li><a href="{{ .RelPermalink }}"><div>{{ if $.top }}<h2>{{ .Title }}</h2>{{ else }}<h3>{{ .Title }}</h3>{{ end }}
+    {{ with .Params.summary }}<p>{{ . }}</p>{{ end }}</div>{{ partial "horii/icon.html" "arrow" }}</a></li>
+  {{ end }}
+</ul>

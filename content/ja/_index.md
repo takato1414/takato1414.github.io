@@ -1,100 +1,28 @@
 ---
-title: ''
-summary: ''
+title: 堀井隆斗
 date: 2022-10-24
-type: landing
-
-design:
-  spacing: '6rem'
-
-sections:
-  - block: resume-biography-3
-    content:
-      username: me
-      text: ''
-      # CVファイル準備中のため一時的に非表示
-      # button:
-      #   text: Download CV
-      #   url: uploads/resume.pdf
-      headings:
-        about: 'プロフィール'
-        education: ''
-        interests: ''
-    design:
-      background:
-        gradient_mesh:
-          enable: true
-      name:
-        size: md
-      avatar:
-        size: medium
-        shape: circle
-
-  - block: markdown
-    content:
-      title: '研究について'
-      subtitle: ''
-      text: |-
-        <style>
-        /* ホーム「研究テーマ」セクション内のタグchipのみ非表示（お知らせ等は影響なし） */
-        #research a[href^="/tags/"] { display: none !important; }
-        #research div:has(> a[href^="/tags/"]) { display: none !important; }
-        </style>
-
-        ロボットは感情をもつことができるのか？人間の心はどのように発達するのか？
-
-        私たちの研究グループでは、認知発達ロボティクスや記号創発ロボティクスの観点から、人間の感情発達の計算論的モデリング、能動的推論に基づくヒューマンロボットインタラクション、クオリア構造と情報構造の対応関係の解明、そして創造性のモデリングに取り組んでいます。さらに、模倣学習や強化学習による行動獲得、大規模言語モデル（LLM）や視覚言語モデル（VLM）といった基盤モデルを活用したロボットの行動計画とタスク遂行、マルチモーダル情報の統合に基づく身体性を伴った知能の構築など、ロボット学習を軸に知能の本質に迫る多角的な研究を展開しています。
-    design:
-      columns: '1'
-
-  - block: collection
-    id: news
-    content:
-      title: お知らせ
-      filters:
-        folders:
-          - blog
-      count: 3
-    design:
-      view: article-grid
-      columns: 3
-
-  - block: collection
-    id: research
-    content:
-      title: 研究テーマ
-      filters:
-        tag: research-theme
-      count: 2
-    design:
-      view: article-grid
-      columns: 2
-      show_date: false
-      show_read_time: false
-      show_read_more: false
-
-  - block: collection
-    id: projects
-    content:
-      title: 研究プロジェクト
-      filters:
-        folders:
-          - projects
-      count: 3
-    design:
-      view: article-grid
-      columns: 3
-
-  - block: collection
-    id: papers
-    content:
-      title: 主要論文
-      filters:
-        folders:
-          - publications
-        featured_only: true
-      count: 4
-    design:
-      view: article-grid
-      columns: 2
+description: 大阪大学の堀井隆斗です。人の感情が育つ仕組みを探る研究と、人から作業を学び協調するロボットの研究に取り組んでいます。研究事例、論文、共同研究の相談窓口をご紹介します。
+position: 大阪大学 大学院基礎工学研究科　准教授
+field: 認知発達ロボティクス・ロボット学習
+intro: 赤ちゃんは、触れ合いを通してどう感情を育むのか。ロボットは、人の動きを見てどう作業を覚えるのか。身体を通して学ぶ仕組みを、計算モデルとロボット実験で探っています。
+lecture: ニューヨーク大学での講演「複数ロボットの協調」
+cases:
+  - image: seated
+    alt: キャスター付きの椅子に座って床を蹴るヒューマノイド
+    label: ヒューマノイドの実機実験
+    title: 椅子に座ったまま移動するロボット
+    text: モーターのない事務椅子に座り、足で床を蹴って移動する動作を学習。シミュレーションで覚えた動きを実機で確かめました。
+    path: blog/humanoids2026-yanagida-stay-seated
+  - image: landscape
+    alt: 身体や周囲の状況によって変わる感情の軌跡を示したモデル
+    label: 感情の計算モデル
+    title: 感情は身体とともにどう変わるか
+    text: 心拍や姿勢、周囲からの刺激が変わると、同じ出来事の感じ方も変わります。この変化を、起伏のある地形をたどる軌跡として捉えました。
+    path: blog/cobeha-emotion-embodied-predictive-processing
+  - image: lip-llm
+    alt: 作業台の前で二つのロボットアームが働くシミュレーション環境
+    label: 複数ロボットの協調
+    title: 一つの指示から、作業を分担する
+    text: 「机を片付けて」という指示を、どのロボットが何をどの順番で行うかに分解します。言語モデルと数理最適化を組み合わせた研究です。
+    path: publications/lip-llm2025
 ---

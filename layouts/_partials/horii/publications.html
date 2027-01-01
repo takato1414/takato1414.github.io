@@ -1,0 +1,16 @@
+{{ $ja := eq site.Language.Lang "ja" }}
+<div class="pubfilter" hidden>
+  <label for="filter">{{ cond $ja "キーワード" "Keywords" }}<input id="filter" type="search" placeholder="{{ cond $ja "題名・著者・DOI" "Title, author or DOI" }}"></label>
+  <label for="kind">{{ cond $ja "種別" "Type" }}<select id="kind"><option value="">{{ cond $ja "すべて" "All" }}</option>{{ range .Params.sections }}<option value="{{ .id }}">{{ .content.title }}</option>{{ end }}</select></label>
+  <label for="year">{{ cond $ja "年" "Year" }}<select id="year"><option value="">{{ cond $ja "すべて" "All" }}</option></select></label>
+  <button type="button" id="reset" class="outline">{{ cond $ja "条件を解除" "Clear filters" }}</button>
+</div>
+<div class="pub-status"><p class="meta" role="status" id="count"></p><a class="more" href="{{ site.Home.RelPermalink }}#papers">{{ cond $ja "主要論文" "Selected papers" }}{{ partial "horii/icon.html" "arrow" }}</a></div>
+<div class="publication-list">
+  {{ range .Params.sections }}
+    <section class="bibliography" id="{{ .id }}" data-pagefind-meta="section:{{ .content.title }}">
+      <h2>{{ .content.title }}</h2>
+      {{ .content.text | markdownify }}
+    </section>
+  {{ end }}
+</div>
