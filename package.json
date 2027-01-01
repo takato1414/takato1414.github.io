@@ -1,19 +1,23 @@
 {
-  "name": "hugo-blox-academic-cv-starter",
+  "name": "horii-publications-astro",
   "version": "1.0.0",
-  "private": true,
-  "packageManager": "pnpm@10.14.0",
-  "description": "Academic CV starter template for Hugo Blox with Tailwind CSS v4",
+  "description": "Research and publications of Takato Horii",
   "scripts": {
-    "dev": "hugo server --disableFastRender",
-    "build": "hugo --minify && pnpm run pagefind",
-    "pagefind": "pagefind --site public"
+    "catalog": "python3 scripts/prepare.py && node scripts/collect.mjs",
+    "dev": "npm run catalog && astro dev",
+    "build": "npm run catalog && astro build && node scripts/finish.mjs && python3 scripts/check_site.py dist",
+    "preview": "astro preview",
+    "test": "python3 -m unittest discover -s catalog"
   },
+  "type": "module",
   "dependencies": {
-    "@tailwindcss/cli": "^4.1.12",
-    "@tailwindcss/typography": "^0.5.10",
-    "pagefind": "^1.4.0",
-    "preact": "^10.27.2",
-    "tailwindcss": "^4.1.12"
+    "astro": "7.5.8",
+    "marked": "18.4.5",
+    "sharp": "0.35.6",
+    "yaml": "2.9.1"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=22.23.4"
   }
 }

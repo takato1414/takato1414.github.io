@@ -1,0 +1,158 @@
+# プレプリント
+
+- id: preprint-2026-001
+  year: 2026
+  authors:
+  - Gabriel Peixoto de Carvalho
+  - Fernanda Miyuki Yamada
+  - Hiroki Takahashi
+  - Tetsuya Sawanobori
+  - Takato Horii
+  title: 'PRESAGE: Predictive RErouting for Safe Action GEneration'
+  venue: arXiv:2612.14886
+  details: '{year}.'
+  arxiv: '2612.14886'
+  visibility: both
+
+- id: preprint-2026-002
+  year: 2026
+  authors:
+  - Futa Hidaka
+  - Naomi Imasato
+  - Kazuki Miyazawa
+  - Takato Horii
+  title: 'Inferring Value Criteria from Ordinal Preferences: An Iterative In-Context Learning Framework for Music Generation'
+  venue: arXiv:2608.30694
+  details: '{year}.'
+  arxiv: '2608.30694'
+  visibility: both
+
+- id: preprint-2026-003
+  year: 2026
+  authors:
+  - Kyohei Akamine
+  - Takato Horii
+  - Yusuke Sakaue
+  - Hiroki Ishizuka
+  title: Module Number Adaptive Visual Shape Control for Serial Modular Soft Robots
+  venue: arXiv:2608.29547
+  details: '{year}.'
+  arxiv: '2608.29547'
+  visibility: both
+
+- id: preprint-2026-004
+  year: 2026
+  authors:
+  - Kango Yanagida
+  - Tatsuya Aoki
+  - Yuichiro Yoshikawa
+  - Takato Horii
+  title: 'DeicticVLA: Unifying Instruction Modes Based on Language and Deictic Gestures in a Single VLA'
+  venue: arXiv:2608.28108
+  details: '{year}.'
+  arxiv: '2608.28108'
+  visibility: both
+
+- id: preprint-2026-005
+  year: 2026
+  authors:
+  - Yuria Shimizu
+  - Soh Takahashi
+  - Takato Horii
+  - Masafumi Oizumi
+  title: Relational Knowledge Distillation Brings DNN Representations Close Enough to Humans to Be Aligned Without Supervision
+  venue: arXiv:2608.27877
+  details: '{year}.'
+  arxiv: '2608.27877'
+  visibility: both
+
+- id: preprint-2026-006
+  year: 2026
+  authors:
+  - Siddharth Padmanabhan
+  - Kazuki Miyazawa
+  - Takato Horii
+  title: 'VENOM: Versatile Embodied Network for Omni-bodied Motion tracking'
+  venue: arXiv:2606.16696
+  details: '{year}.'
+  arxiv: '2606.16696'
+  visibility: both
+
+- id: preprint-2026-007
+  year: 2026
+  authors:
+  - Zehang Zhang
+  - Nguyen Le Hoang
+  - Tadahiro Taniguchi
+  - Takato Horii
+  title: Emergent Communication for Co-constructed Emotion Between Embodied Agents via Collective Predictive Coding
+  venue: arXiv:2605.09522
+  details: '{year}.'
+  arxiv: '2605.09522'
+  visibility: both
+  topics:
+    co-constructed-emotion: 2
+
+- id: preprint-2026-008
+  year: 2026
+  authors:
+  - Kentaro Nomura
+  - Yushi Tsubamoto
+  - Takato Horii
+  title: Emergence of Social Reality of Emotion through a Social Allostasis Model with Dynamic Interpretants
+  venue: arXiv:2605.07761
+  details: '{year}.'
+  arxiv: '2605.07761'
+  visibility: both
+  topics:
+    social-allostasis-emergence: 3
+
+- id: preprint-2026-009
+  year: 2026
+  authors:
+  - Yushi Tsubamoto
+  - Takato Horii
+  title: 'Dynamic Representational Synchrony through Collective Predictive Coding: A Computational Model of Parent-Infant Homeostatic Co-Regulation'
+  venue: arXiv:2605.07524
+  details: '{year}.'
+  arxiv: '2605.07524'
+  visibility: both
+  topics:
+    asymmetric-mind-synchrony: 2
+
+- id: preprint-2020-010
+  year: 2020
+  authors:
+  - Kazuki Miyazawa
+  - Tatsuya Aoki
+  - Takato Horii
+  - Takayuki Nagai
+  title: 'lamBERT: Language and Action Learning Using Multimodal BERT'
+  venue: arXiv:2004.07093
+  details: '{year}.'
+  arxiv: '2004.07093'
+  visibility: both
+
+- id: preprint-2018-011
+  year: 2018
+  authors:
+  - Chie Hieida
+  - Takato Horii
+  - Takayuki Nagai
+  title: 'Deep Emotion: A Computational Model of Emotion Using Deep Neural Networks'
+  venue: arXiv:1808.08447
+  details: '{year}.'
+  arxiv: '1808.08447'
+  visibility: both
+
+- id: nomura-arxiv-2604
+  year: 2026
+  authors:
+  - Kentaro Nomura
+  - Takato Horii
+  title: 'Social Reality Construction via Active Inference: Modeling the Dialectic of Conformity and Creativity'
+  arxiv: '2604.09026'
+  venue: arXiv:2604.09026
+  visibility: research
+  topics:
+    active-inference-norm-creativity: 3

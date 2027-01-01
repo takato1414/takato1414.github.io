@@ -1,0 +1,110 @@
+---
+import site from '../../generated/site.json';
+import library from '../../data/library.json';
+import Shell from '../components/Shell.astro';
+import Archive from '../components/Archive.astro';
+import Publications from '../components/Publications.astro';
+import Profile from '../components/Profile.astro';
+import Rows from '../components/Rows.astro';
+import Funding from '../components/Funding.astro';
+import Studies from '../components/Studies.astro';
+import { marked } from 'marked';
+
+export function getStaticPaths(){
+  return Object.entries(site.paths).map(([path,props])=>({params:{path:path||undefined},props}));
+}
+const {lang,key,keys,terms,title:groupTitle,links}=Astro.props;
+const ja=lang==='ja',root=ja?'/':'/en/',t=(j,e)=>ja?j:e;
+const db=library[lang], me=site.bios[lang], data=site.articles[lang];
+const canonicalKey=(Astro.params.path||'').replace(/^en(\/|$)/,'');
+const list=Object.values(data);
+const regular=section=>list.filter(a=>a.page&&a.section===section);
+const home=data[''], item=data[key]||{}, title=groupTitle||item.title;
+const themePages=regular('research').filter(a=>a.type==='landing');
+const studies={cases:home.cases,pictures:site.pictures,root,ja};
+const section=key.split('/')[0];
+const email=site.bios.ja.links[0].url;
+const html=(s='')=>marked.parse(s.replace(/<!--more-->/g,'').replace(/\{\{< funding >\}\}/g,'')
+  .replace(/\{\{< youtube ([\w-]+) >\}\}/g,(_,id)=>'<iframe loading="lazy" title="YouTube video '+id+'" src="https://www.youtube-nocookie.com/embed/'+id+'" allowfullscreen></iframe>'));
+---
+<Shell {lang} pageKey={key} {canonicalKey} {title} description={item.description||item.summary||item.abstract} picture={item.image?.url}>
+{key===''?<div class="home">
+  <section class="intro" id="section-resume-biography-3">
+    <img src={site.portrait.url} width="104" height="104" alt={me.name.display}/>
+    <div id="section-markdown"><h1>{t('堀井 隆斗','Takato Horii')}</h1>
+    <p>{ja?home.position+'　'+home.role:home.role+', '+home.position}</p>
+    <p>{home.field}</p></div>
+    <a class="contact" href={root+'collaboration/'}>{t('共同研究・連絡先','Get in touch')} <span aria-hidden="true">↗</span></a>
+  </section>
+  <section id="research">
+    <div class="heading"><h2>{t('研究紹介','Research')}</h2><a href={root+'research/'}>{t('研究テーマ一覧','All topics')} →</a></div>
+    <Studies {...studies}/>
+  </section>
+  <Archive {db} {root} {ja}/>
+  <section id="news">
+    <div class="heading"><h2>{t('お知らせ','News')}</h2><a href={root+'blog/'}>{t('すべて','All news')} →</a></div>
+    <Rows items={regular('blog').slice(0,4)} news/>
+  </section>
+  <section id="projects">
+    <div class="heading"><h2>{t('研究プロジェクト','Projects')}</h2><a href={root+'projects/'}>{t('すべて','All projects')} →</a></div>
+    <Rows items={regular('projects').slice(0,3)}/>
+  </section>
+</div>:
+<div class:list={['page',{'textpage':item.page&&item.type!=='landing'||key==='collaboration'}]}>
+  <nav class="trail" aria-label={t('現在位置','Breadcrumb')}>
+    <a href={root}>{t('ホーム','Home')}</a>
+    {key.includes('/')&&<a href={root+section+'/'}>{data[section]?.title||section}</a>}
+  </nav>
+  {section==='blog'&&item.page&&<time datetime={item.date}>{item.date.replaceAll('-','.')}</time>}
+  <h1>{title}</h1>
+  {key==='publications'?<Publications {lang} {db} {root}/>:
+   key==='experience'?<Profile data={item} {me} {ja}/>:
+   key==='collaboration'?<>
+    <div class="inquiry">
+      <p>{me.name.display}　{me.role}<br/>{me.affiliations[0].name}</p>
+      <a href={email}>{email.slice(7)}</a>
+    </div>
+    <section><h2>{t('関連する研究','Related research')}</h2>
+    <Rows items={item.topics.map(a=>({href:root+a.path+'/',title:a.title,summary:a.text}))}/></section>
+    </>:
+   key==='research'?<>
+    <p class="lead">{item.sections[0].content.text}</p>
+    <section id="section-collection" class="themes">
+      {themePages.map(a=><div><h2><a href={a.href}>{a.title} →</a></h2><p>{a.summary}</p>
+        <ul class="plain">{a.sections.filter(b=>b.block==='collection').map(b=>
+          <li><a href={a.href+'#'+b.content.filters.tag}>{b.content.title}</a></li>)}</ul>
+      </div>)}
+    </section>
+    <section><h2>{t('研究事例','Research highlights')}</h2><Studies {...studies}/></section>
+    </>:
+   section==='research'&&item.type==='landing'?item.sections.map(s=>
+      s.block==='markdown'?<div class="prose" id={s.id} set:html={html(s.content.text)}/>:
+        <section id={s.content.filters.tag}><h2>{s.content.title}</h2>
+        <Rows items={regular('research').filter(a=>a.tags.includes(s.content.filters.tag))}/></section>):
+   key==='projects'?item.sections.map(s=><section id={s.id}><h2>{s.content.title}</h2>
+        <Rows items={regular(s.content.filters.folders[0])}/></section>):
+   terms?<ul class="terms plain">{terms.map(a=><li><a href={root+key+'/'+a.name+'/'}>{a.tag} ({a.keys.length})</a></li>)}</ul>:
+   keys?<>
+        {keys.length?<Rows items={keys.map(k=>data[k])} news={key==='blog'}/>:<a href={root+'publications/#invited-talks'}>{t('招待講演','Invited talks')}</a>}
+        {links.length>1&&<nav aria-label={t('ページ','Pages')} class="inline">{links.map((path,i)=>
+          <a href={root+path+'/'} aria-current={canonicalKey===path?'page':undefined}>{i+1}</a>)}</nav>}
+      </>:
+   <article>
+     {section==='publications'&&<>
+       <p set:html={marked.parseInline(item.paper_authors.join(', '))}/>
+       <p class="source" set:html={marked.parseInline(item.publication)}/>
+       <p class="lead">{item.abstract}</p>
+       <div class="inline">{item.links.map(l=><a href={l.url}>{l.label} ↗</a>)}
+        <a href={root+'publications/#work-'+item.id}>BibTeX</a></div>
+     </>}
+     {item.image&&(['research','publications'].includes(section)?
+       <details><summary>{t('研究の概要図を見る（英語）','View the illustrated overview')}</summary>
+         <img src={item.image.url} width={item.image.width} height={item.image.height} alt={item.image.alt}/></details>:
+       <img src={item.image.url} width={item.image.width} height={item.image.height} alt={item.image.alt}/>)}
+     <div class="prose" set:html={html(item.body)}/>
+     {item.funding&&<section><h2>{t('関連する研究費','Funding')}</h2><Funding {ja} items={item.funding}/></section>}
+     <ul class="plain terms">{item.tagLinks.map(tag=><li><a href={tag.path}>#{tag.name}</a></li>)}</ul>
+     {section==='research'&&<a class="contact" href={email+'?subject='+encodeURIComponent(item.title)}>{t('この研究について連絡する','Discuss this research')} ↗</a>}
+   </article>}
+</div>}
+</Shell>

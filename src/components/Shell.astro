@@ -1,0 +1,96 @@
+---
+import '../styles/site.css';
+import site from '../../generated/site.json';
+const {lang,pageKey='',title,description,canonicalKey=pageKey,picture}=Astro.props;
+const ja=lang==='ja',t=(a,b)=>ja?a:b;
+const me=site.bios[lang],other=ja?'en':'ja';
+const name=me.name.display;
+const root=ja?'/':'/en/';
+const path=canonicalKey?canonicalKey+'/':'';
+const otherRoot=ja?'/en/':'/';
+const equivalent=Object.hasOwn(site.paths,(otherRoot.slice(1)+path).replace(/\/$/,''));
+const languageTarget=equivalent?otherRoot+path:otherRoot+(pageKey.startsWith('blog/')?'blog/':'');
+const nav=[['research',t('研究テーマ','Research')],['publications',t('研究業績','Publications')],['projects',t('プロジェクト','Projects')],['experience',t('経歴','Profile')],['blog',t('お知らせ','News')],['collaboration',t('連絡先','Contact')]];
+const here=pageKey.split('/')[0].replace('completed-projects','projects');
+const pageTitle=title&&title!==name?title+' | '+name:t('堀井隆斗 | 大阪大学','Takato Horii | The University of Osaka');
+const social=['Email','X','GitHub','Google Scholar','ORCID'];
+const canonical=new URL(root+(pageKey==='404'?'404.html':path),Astro.site);
+---
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>{pageTitle}</title><meta name="description" content={description||me.bio}/>
+    <link rel="canonical" href={canonical}/>
+    <link rel="alternate" hreflang={lang} href={canonical}/>
+    {equivalent&&<link rel="alternate" hreflang={other} href={new URL(languageTarget,Astro.site)}/>}
+    <link rel="icon" href="/mark.svg"/><link rel="alternate" type="application/rss+xml" href={root+'index.xml'}/>
+    <meta property="og:title" content={pageTitle}/><meta property="og:url" content={canonical}/>
+    <meta property="og:image" content={new URL(picture||site.portrait.url,Astro.site)}/>
+    {pageKey===''&&<script type="application/ld+json" set:html={JSON.stringify({'@context':'https://schema.org','@type':'Person',name,url:canonical,jobTitle:me.role,sameAs:me.links.filter(x=>x.url.startsWith('https')).map(x=>x.url)})} />}
+  </head>
+  <body data-root={root}>
+    <a class="skip" href="#main">{t('本文へ移動','Skip to content')}</a>
+    <header>
+      <div class="container bar">
+        <a href={root} class="wordmark" aria-label={t('Takato Horii ホーム','Takato Horii home')}>Takato Horii</a>
+        <nav aria-label={t('サイト内','Main')}>
+          {nav.map(([path,label])=><a href={root+path+'/'} aria-current={path===here?'page':undefined}>{label}</a>)}
+        </nav>
+        <div class="utilities">
+          <button id="find" hidden type="button" aria-label={t('サイト内検索','Search site')}>
+            <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.25"/><path d="M16 16l5 5"/></svg>
+          </button>
+          <a class="lang" lang={other} href={languageTarget} hreflang={other}>{t('English','日本語')}</a>
+        </div>
+      </div>
+    </header>
+    <main tabindex="-1" id="main" class="container"><slot/></main>
+    <footer><div class="container foot">
+      <a class="by" href={root+'collaboration/'}>{t('共同研究・連絡先','Collaborations & contact')} →</a>
+      <nav aria-label={t('外部サイト','Elsewhere')}><a href="https://researchmap.jp/t-horii">researchmap</a>
+        {site.bios.ja.links.map((l,i)=><a href={l.url}>{social[i]}</a>)}
+      </nav>
+      <small>© {new Date().getFullYear()} {name}　<a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a> {t('（別記の図版を除く）','(except where noted)')}</small>
+    </div></footer>
+    <dialog id="search" aria-labelledby="findLabel">
+      <form method="dialog"><label id="findLabel" for="query">{t('サイト内検索','Search site')}</label>
+        <button>{t('閉じる','Close')}</button></form>
+      <input id="query" type="search" autofocus placeholder={t('研究テーマ・論文名など','Topic, publication or author')}/>
+      <p id="result" role="status"></p><ul class="plain" id="matches"></ul>
+    </dialog>
+    <script>
+      const dialog=document.querySelector<HTMLDialogElement>('#search')!;
+      const button=document.querySelector<HTMLButtonElement>('#find')!;
+      const input=document.querySelector<HTMLInputElement>('#query')!;
+      const output=document.querySelector('#result')!;
+      const list=document.querySelector('#matches')!;
+      const ja=document.documentElement.lang==='ja';
+      const root=document.body.dataset.root!;
+      const normal=(s:string)=>s.toLowerCase().normalize('NFKC').replace(/[\s–-]+/g,'');
+      let index:{url:string,title:string,text:string}[]=[];
+      function show(){
+        const q=input.value.trim();
+        const terms=q.split(/\s+/).map(normal).filter(Boolean);
+        const hits=terms.length?index.filter(a=>terms.every(t=>normal(a.title+a.text).includes(t))):[];
+        list.replaceChildren();
+        output.textContent=terms.length?(ja?hits.length+'件':hits.length+' results'):'';
+        for(const hit of hits){
+          const li=document.createElement('li'),a=document.createElement('a');
+          a.textContent=hit.title;a.href=hit.url+(hit.url===root+'publications/'?'?q='+encodeURIComponent(q):'');
+          li.append(a);list.append(li);
+        }
+      }
+      button.hidden=false;
+      button.addEventListener('click',async()=>{
+        dialog.showModal();input.focus();
+        try{
+          if(!index.length)index=await (await fetch(root+'index.json')).json();
+          show();
+        }catch{output.textContent=ja?'検索情報を読み込めませんでした。':'Search is unavailable.'}
+      });
+      input.addEventListener('input',show);
+      dialog.addEventListener('close',()=>button.focus());
+    </script>
+  </body>
+</html>

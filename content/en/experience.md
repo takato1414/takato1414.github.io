@@ -122,30 +122,4 @@ sections:
     id: awards
     content:
       title: Awards
-      text: |
-        | Date | Award | Awarding Body |
-        |---|---|---|
-        | 2026.12 | [Best Poster Award](/en/blog/humanoids2026-hrb-workshop/) | Humanoids 2026 Workshop on Designing the Human-Robot Boundary |
-        | 2025.9 | HSR Community Award for Outstanding Achievement (FY2025) | HSR Community |
-        | 2024.7 | JSAI Annual Conference Excellent Paper Award | Japanese Society for Artificial Intelligence |
-        | 2021.7 | JSAI Annual Conference Excellent Paper Award | Japanese Society for Artificial Intelligence |
-        | 2020.10 | 5th HSR User Meeting Award for Outstanding Achievement | HSR User Meeting |
-        | 2018.3 | 3rd HSR User Meeting Award for Outstanding Achievement | HSR User Meeting |
-        | 2017.12 | Outstanding Poster Award | HAI Symposium 2017 |
-        | 2017.10 | Best Student Paper Award | 5th International Conference on Human-Agent Interaction (HAI 2017) |
-        | 2017.9 | Outstanding Presentation Award | 5th Research Camp, Japan Society of Baby Science (Young Researchers' Section) |
-        | 2017.5 | Robotics Society of Japan Award | RoboCup Japan Open 2017 |
-        | 2015.11 | Best Poster Paper Award | 24th MAGDA Conference |
-        | 2014.12 | Honorable Mention Poster Award | 2nd International Conference on Human-Agent Interaction |
-        | 2013.6 | SIG Outstanding Paper Award | Japanese Society for Artificial Intelligence |
-        | 2013.5 | RoboCup Research Award | RoboCup Japan Committee |
-        | 2013.5 | Robotics Society of Japan Award | RoboCup Japan Open 2013 |
-        | 2012.5 | Japanese Society for Artificial Intelligence Award | 35th JSAI AI-Challenge SIG |
-        | 2011.3 | Student Award | National Institute of Technology |
-        | 2010.12 | Outstanding Student Commendation – Academic Excellence (FY2010) | Japan Student Services Organization |
-        | 2010.9 | Encouragement Award | Japan Association for College of Technology |
-        | 2010.5 | Robotics Society of Japan Award | RoboCup Japan Open 2010 |
-        | 2008.2 | Student Award | National Institute of Technology |
-        | 2008.2 | Award of the Minister of MEXT | Ministry of Education, Culture, Sports, Science and Technology |
-        | 2004.11 | Robocon Grand Prize | National College of Technology Robocon |
 ---

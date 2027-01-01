@@ -1,0 +1,10 @@
+---
+const {items,news=false}=Astro.props;
+---
+<ul class:list={['plain','rows',{news}]}>
+{items.map(a=><li><a href={a.href}>
+  {news&&<time datetime={a.date}>{a.date.replaceAll('-','.')}</time>}
+  <div><strong>{a.title}</strong>{!news&&a.summary&&<p>{a.summary}</p>}</div>
+  <span aria-hidden="true">→</span>
+</a></li>)}
+</ul>

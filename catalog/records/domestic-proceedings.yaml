@@ -1,0 +1,1777 @@
+# 国内会議
+
+- id: domestic-2026-001
+  year: 2026
+  authors:
+  - 堀井 隆斗
+  title: 内受容的恒常性と社会的同期の競合：能動的推論による集団の位相同期と空間分化
+  venue: 日本発達神経科学会第15回学術集会
+  details: 早稲田大学, {year}.11.
+  visibility: ja
+
+- id: domestic-2026-002
+  year: 2026
+  authors:
+  - Tin Mišić
+  - 堀井 隆斗
+  title: マルチモーダル能動的推論における精度依存的表象ダイナミクス：ASD・ADHDへの予備的検討
+  venue: 日本発達神経科学会第15回学術集会
+  details: 早稲田大学, {year}.11.
+  visibility: ja
+
+- id: domestic-2026-003
+  year: 2026
+  authors:
+  - 鍔本 侑志
+  - 堀井 隆斗
+  title: 親子間アロスタシス共制御と潜在表象同期の計算モデル
+  venue: 日本発達神経科学会第15回学術集会
+  details: 早稲田大学, {year}.11.
+  visibility: ja
+
+- id: domestic-2026-004
+  year: 2026
+  authors:
+  - 柳田 栞吾
+  - 宮澤 和貴
+  - 堀井 隆斗
+  title: 移動式椅子に着座したヒューマノイドのSeated Locomotion
+  venue: 第44回日本ロボット学会学術講演会
+  details: '{year}.9.'
+  visibility: ja
+
+- id: domestic-2026-005
+  year: 2026
+  authors:
+  - 宮澤 和貴
+  - ウドル アディス
+  - 堀井 隆斗
+  title: ヒューマノイドの意図表出を補完するディスプレイ型頭部と全身動作の統合
+  venue: 第44回日本ロボット学会学術講演会
+  details: 1J4-02, {year}.9.
+  url: https://ac.rsj-web.org/2026/wp-content/uploads/2026/08/RSJ2026_pg_0827_detail.pdf#page=15
+  visibility: ja
+
+- id: domestic-2026-006
+  year: 2026
+  authors:
+  - 今津 快斗
+  - 宮澤 和貴
+  - 堀井 隆斗
+  - 石黒 浩
+  title: テキスト駆動型ヒューマノイド動作生成における体操動作の系統的評価
+  venue: 第44回日本ロボット学会学術講演会
+  details: 2A3-05, {year}.9.
+  url: https://ac.rsj-web.org/2026/wp-content/uploads/2026/08/RSJ2026_pg_0827_detail.pdf#page=25
+  visibility: ja
+
+- id: domestic-2026-007
+  year: 2026
+  authors:
+  - 大久保 壮裕
+  - 宮澤 和貴
+  - 堀井 隆斗
+  - 石黒 浩
+  title: 家庭環境におけるヒューマノイドアバターのインタラクション動作に関する初期検討
+  venue: 第44回日本ロボット学会学術講演会
+  details: 3A2-04, {year}.9.
+  url: https://ac.rsj-web.org/2026/wp-content/uploads/2026/08/RSJ2026_pg_0827_detail.pdf#page=33
+  visibility: ja
+
+- id: domestic-2026-008
+  year: 2026
+  authors:
+  - 大西 祐輝
+  - 宮澤 和貴
+  - 堀井 隆斗
+  - 川節 拓実
+  title: 等身大人型ロボットの実演を伴う小中学校での出前授業の設計
+  venue: 第44回日本ロボット学会学術講演会
+  details: 3K4-05, {year}.9.
+  url: https://ac.rsj-web.org/2026/wp-content/uploads/2026/08/RSJ2026_pg_0827_detail.pdf#page=43
+  visibility: ja
+
+- id: domestic-2026-009
+  year: 2026
+  authors:
+  - 加藤 崇
+  - 青木 達哉
+  - 吉川 雄一郎
+  - 堀井 隆斗
+  title: VLAによるヒューマノイドの会話陣形参加行動の獲得
+  venue: ロボティクス・メカトロニクス講演会2026
+  details: '{year}.6.'
+  visibility: ja
+
+- id: domestic-2026-010
+  year: 2026
+  authors:
+  - 阿部 右京
+  - 宮澤 和貴
+  - 堀井 隆斗
+  title: 静音性を考慮したヒューマノイドの歩行動作獲得
+  venue: ロボティクス・メカトロニクス講演会2026
+  details: '{year}.6.'
+  visibility: ja
+
+- id: domestic-2026-011
+  year: 2026
+  authors:
+  - 黒田 悠太
+  - 宮澤 和貴
+  - 堀井 隆斗
+  title: MAITET：ヒューマノイドのための安価なモジュール式全身多関節外骨格の開発
+  venue: ロボティクス・メカトロニクス講演会2026
+  details: '{year}.6.'
+  visibility: ja
+  en:
+    title: 'MAITET: Development of an Affordable Modular Multi-Joint Whole-Body Exoskeleton for Humanoids'
+    authors:
+    - Yuta Kuroda
+    - Kazuki Miyazawa
+    - Takato Horii
+    venue: Robotics and Mechatronics Conference 2026
+    details: June {year}.
+    translated: true
+  topics:
+    humanoid-teleoperation-data-collection: 3
+
+- id: domestic-2026-012
+  year: 2026
+  authors:
+  - 萩原 基生
+  - 宮澤 和貴
+  - 堀井 隆斗
+  - 石黒 浩
+  title: ヒューマノイドの自然な歩行動作と足音が歩行同期および対人印象に与える影響
+  venue: ロボティクス・メカトロニクス講演会2026
+  details: '{year}.6.'
+  visibility: ja
+
+- id: domestic-2026-013
+  year: 2026
+  authors:
+  - 野村 健太郎
+  - 堀井 隆斗
+  title: 能動的推論に基づく社会規範形成および創造性のモデル化
+  venue: 人工知能学会全国大会
+  details: '{year}.6.'
+  visibility: ja
+  en:
+    title: Modeling Social Norm Formation and Creativity Based on Active Inference
+    authors:
+    - Kentaro Nomura
+    - Takato Horii
+    venue: Annual Conference of the Japanese Society for Artificial Intelligence (JSAI)
+    details: June {year}.
+    translated: true
+  topics:
+    active-inference-norm-creativity: 2
+
+- id: domestic-2026-014
+  year: 2026
+  authors:
+  - 李 思哲
+  - 青木 達哉
+  - 堀井 隆斗
+  title: 衝突リスク予測を用いたFlow Matching方策の推論時補正
+  venue: 人工知能学会全国大会
+  details: '{year}.6.'
+  visibility: ja
+
+- id: domestic-2026-015
+  year: 2026
+  authors:
+  - 手代木 真琴
+  - 日髙 風詩
+  - 吉川 雄一郎
+  - 堀井 隆斗
+  title: In-Context Preference Learningによる感性表現の獲得と多角的な提案を実現する共創的音楽生成モデル
+  venue: 人工知能学会全国大会
+  details: '{year}.6.'
+  visibility: ja
+  en:
+    title: Co-Creative Music Generation Model with In-Context Preference Learning for Acquiring Affective Expressions and Diverse Suggestions
+    authors:
+    - Makoto Teshirogi
+    - Futa Hidaka
+    - Yuichiro Yoshikawa
+    - Takato Horii
+    venue: Annual Conference of the Japanese Society for Artificial Intelligence (JSAI)
+    details: June {year}.
+    translated: true
+  topics:
+    co-creative-music-preference: 2
+
+- id: domestic-2026-016
+  year: 2026
+  authors:
+  - 柳田 栞吾
+  - 青木 達哉
+  - 谷口 忠大
+  - 堀井 隆斗
+  title: 'Mask-guided VLA: 注意誘導マスク画像を用いた視覚言語指示の導入'
+  venue: 人工知能学会全国大会
+  details: '{year}.6.'
+  visibility: ja
+  en:
+    title: 'Mask-guided VLA: Introducing Vision-Language Instructions with Attention-Guided Mask Images'
+    authors:
+    - Kango Yanagida
+    - Tatsuya Aoki
+    - Tadahiro Taniguchi
+    - Takato Horii
+    venue: Annual Conference of the Japanese Society for Artificial Intelligence (JSAI)
+    details: June {year}.
+    translated: true
+  topics:
+    mask-guided-vla-foundation-model: 1
+
+- id: domestic-2026-017
+  year: 2026
+  authors:
+  - 大久保 壮裕
+  - 宮澤 和貴
+  - 堀井 隆斗
+  - 石黒 浩
+  title: 動作模倣によるヒューマノイドの感情表現に対する印象評価
+  venue: 日本感情心理学会第34回大会
+  details: '{year}.4.'
+  visibility: ja
+
+- id: domestic-2026-018
+  year: 2026
+  authors:
+  - 中村 萌
+  - 野村 健太郎
+  - 水越 興治
+  - 大石 貴矢
+  - 池島 俊季
+  - 堀井 隆斗
+  title: 自由記述データに基づく触覚印象と物理的特徴の対照学習 — 触りごこちを伝える『自由なことば』を設計につなぐ —
+  venue: 第21回日本感性工学会春季大会
+  details: '{year}.3.'
+  visibility: ja
+
+- id: domestic-2025-019
+  year: 2025
+  authors:
+  - 萩原 広道
+  - 石原 尚
+  - 森田 佳歩
+  - 服部 響暉
+  - 林 里奈
+  - 堀井 隆斗
+  - 岩本 教慈
+  - 馬塚 れい子
+  - 鹿子木 康弘
+  title: 子ども型ロボットの注意特性が養育者の教示・視線に及ぼす影響
+  venue: 日本心理学会第89回大会
+  details: '{year}.9.'
+  visibility: ja
+
+- id: domestic-2025-020
+  year: 2025
+  authors:
+  - 粕谷 美里
+  - 阿部 香澄
+  - 藤野 恭子
+  - 堀井 隆斗
+  title: 遠隔コミュニケーションにおける初期関係構築支援のための『実況遊び』手法の提案とツール開発
+  venue: 第43回日本ロボット学会学術講演会
+  details: '{year}.9.'
+  visibility: ja
+
+- id: domestic-2025-021
+  year: 2025
+  authors:
+  - 堀井 隆斗
+  title: 自律性の起源としての内受容感覚
+  venue: 第43回日本ロボット学会学術講演会
+  details: '{year}.9.'
+  visibility: ja
+
+- id: domestic-2025-022
+  year: 2025
+  authors:
+  - 赤嶺 恭平
+  - 坂上 友介
+  - 堀井 隆斗
+  - 石塚 裕己
+  title: 機械学習を用いた再構成可能なソフトロボットのための制御手法
+  venue: 第43回日本ロボット学会学術講演会
+  details: '{year}.9.'
+  visibility: ja
+
+- id: domestic-2025-023
+  year: 2025
+  authors:
+  - 柳田 栞吾
+  - 青木 達哉
+  - 谷口 忠大
+  - 堀井 隆斗
+  title: Alphaチャネルによる Attention 制御に着目した言語・視覚指示を理解するロボット基盤モデル
+  venue: 第43回日本ロボット学会学術講演会
+  details: '{year}.9.'
+  visibility: ja
+  en:
+    title: A Robot Foundation Model Understanding Language and Visual Instructions via Alpha-Channel Attention Control
+    authors:
+    - Kango Yanagida
+    - Tatsuya Aoki
+    - Tadahiro Taniguchi
+    - Takato Horii
+    venue: 43rd Annual Conference of the Robotics Society of Japan
+    details: September {year}.
+    translated: true
+  topics:
+    mask-guided-vla-foundation-model: 2
+
+- id: domestic-2025-024
+  year: 2025
+  authors:
+  - 岩本 開渡
+  - 宮澤 和貴
+  - 堀井 隆斗
+  - 石黒 浩
+  title: ロボット基盤モデルのための行動木によるデータ収集支援
+  venue: 第43回日本ロボット学会学術講演会
+  details: '{year}.9.'
+  visibility: ja
+  en:
+    title: Behavior-Tree-Based Data-Collection Support for Robot Foundation Models
+    authors:
+    - Kaito Iwamoto
+    - Kazuki Miyazawa
+    - Takato Horii
+    - Hiroshi Ishiguro
+    venue: 43rd Annual Conference of the Robotics Society of Japan
+    details: September {year}.
+    translated: true
+  topics:
+    humanoid-teleoperation-data-collection: 2
+
+- id: domestic-2025-025
+  year: 2025
+  authors:
+  - 小林 恒方
+  - 阿部 香澄
+  - 堀井 隆斗
+  title: 遠隔保育ロボットの操作者操作とAI自律化モデルの行動解析
+  venue: 第43回日本ロボット学会学術講演会
+  details: '{year}.9.'
+  visibility: ja
+
+- id: domestic-2025-026
+  year: 2025
+  authors:
+  - 山田 優介
+  - 青木 達哉
+  - 宮澤 和貴
+  - 岩田 健輔
+  - 堀井 隆斗
+  title: 4脚ロボットの全身運動物体操作学習を支援する遠隔操作システムの検討
+  venue: 第43回日本ロボット学会学術講演会
+  details: '{year}.9.'
+  visibility: ja
+  en:
+    title: A Teleoperation System Supporting Whole-Body Manipulation Learning for Quadruped Robots
+    authors:
+    - Yusuke Yamada
+    - Tatsuya Aoki
+    - Kazuki Miyazawa
+    - Kensuke Iwata
+    - Takato Horii
+    venue: 43rd Annual Conference of the Robotics Society of Japan
+    details: September {year}.
+    translated: true
+  topics:
+    humanoid-teleoperation-data-collection: 4
+
+- id: domestic-2025-027
+  year: 2025
+  authors:
+  - 鍔本 侑志
+  - 島田 昌一
+  - 堀井 隆斗
+  title: 集合的予測符号化を通じて同期する心 — 構成論的情動理論に基づく母子相互作用モデル
+  venue: 第43回日本ロボット学会学術講演会
+  details: '{year}.9.'
+  visibility: ja
+  en:
+    title: 'Synchronizing Minds through Collective Predictive Coding: A Parent-Infant Interaction Model Based on Constructive Theory of Emotion'
+    authors:
+    - Yushi Tsubamoto
+    - Shoichi Shimada
+    - Takato Horii
+    venue: 43rd Annual Conference of the Robotics Society of Japan
+    details: September {year}.
+    translated: true
+  topics:
+    asymmetric-mind-synchrony: 1
+
+- id: domestic-2025-028
+  year: 2025
+  authors:
+  - 鍔本 侑志
+  - 野村 健太郎
+  - 堀井 隆斗
+  title: 社会的コミュニケーションを介したアロスタシスによる Social Reality の創発と共有
+  venue: 第43回日本ロボット学会学術講演会
+  details: '{year}.9.'
+  visibility: ja
+  en:
+    title: Emergence and Sharing of Social Reality via Allostasis through Social Communication
+    authors:
+    - Yushi Tsubamoto
+    - Kentaro Nomura
+    - Takato Horii
+    venue: 43rd Annual Conference of the Robotics Society of Japan
+    details: September {year}.
+    translated: true
+  topics:
+    social-allostasis-emergence: 1
+
+- id: domestic-2025-029
+  year: 2025
+  authors:
+  - 野村 健太郎
+  - 鍔本 侑志
+  - 堀井 隆斗
+  title: 動的解釈項を有する社会的アロスタシスモデルによる情動の Social Reality 創発
+  venue: 第43回日本ロボット学会学術講演会
+  details: '{year}.9.'
+  visibility: ja
+  en:
+    title: Emergence of Social Reality of Emotion through a Social Allostasis Model with Dynamic Interpretants
+    authors:
+    - Kentaro Nomura
+    - Yushi Tsubamoto
+    - Takato Horii
+    venue: 43rd Annual Conference of the Robotics Society of Japan
+    details: September {year}.
+    translated: true
+  topics:
+    social-allostasis-emergence: 2
+
+- id: domestic-2025-030
+  year: 2025
+  authors:
+  - 宮澤 和貴
+  - 黒田 悠太
+  - 堀井 隆斗
+  title: ヒューマノイド向け全身テレオペ評価ベンチマークの検討
+  venue: 第43回日本ロボット学会学術講演会
+  details: '{year}.9.'
+  visibility: ja
+  en:
+    title: Evaluation Benchmarks for Whole-Body Teleoperation of Humanoids
+    authors:
+    - Kazuki Miyazawa
+    - Yuta Kuroda
+    - Takato Horii
+    venue: 43rd Annual Conference of the Robotics Society of Japan
+    details: September {year}.
+    translated: true
+  topics:
+    humanoid-teleoperation-data-collection: 1
+
+- id: domestic-2025-031
+  year: 2025
+  authors:
+  - 鍔本 侑志
+  - 堀井 隆斗
+  title: 精度制御異常は社会的コミュニケーションを通じた記号創発を障害する 〜 Collective Predictive Coding 仮説に基づく自閉スペクトラム症の計算論的検討 〜
+  venue: NC研究会2025
+  details: '{year}.6.'
+  visibility: ja
+
+- id: domestic-2025-032
+  year: 2025
+  authors:
+  - 日髙 風詩
+  - Imasato Naomi
+  - 宮澤 和貴
+  - 堀井 隆斗
+  title: In-Context Learningによる価値基準学習を通じた創造的音楽生成
+  venue: 人工知能学会全国大会
+  details: '{year}.5.'
+  visibility: ja
+  en:
+    title: Creative Music Generation via Value-Criterion Learning Using In-Context Learning
+    authors:
+    - Futa Hidaka
+    - Naomi Imasato
+    - Kazuki Miyazawa
+    - Takato Horii
+    venue: Annual Conference of the Japanese Society for Artificial Intelligence (JSAI)
+    details: May {year}.
+    translated: true
+  topics:
+    co-creative-music-preference: 1
+
+- id: domestic-2025-033
+  year: 2025
+  authors:
+  - 野村 健太郎
+  - 青木 達哉
+  - 谷口 忠大
+  - 堀井 隆斗
+  title: 集合的予測符号化に基づく分散学習可能なマルチエージェント世界モデル
+  venue: 人工知能学会全国大会
+  details: '{year}.5.'
+  visibility: ja
+  en:
+    title: Decentralized Multi-Agent World Model Trainable via Collective Predictive Coding
+    authors:
+    - Kentaro Nomura
+    - Tatsuya Aoki
+    - Tadahiro Taniguchi
+    - Takato Horii
+    venue: Annual Conference of the Japanese Society for Artificial Intelligence (JSAI)
+    details: May {year}.
+    translated: true
+  topics:
+    decentralized-world-model-emergent-communication: 2
+
+- id: domestic-2025-034
+  year: 2025
+  authors:
+  - 宮澤 和貴
+  - 淺香 智輝
+  - Padmanabhan Siddharth
+  - 堀井 隆斗
+  title: 異種ヒューマノイドにおける歩行学習の実装に関する実践報告
+  venue: ロボティクス・メカトロニクス講演会2025
+  details: '{year}.6.'
+  visibility: ja
+
+- id: domestic-2025-035
+  year: 2025
+  authors:
+  - 岩本 開渡
+  - 宮澤 和貴
+  - 堀井 隆斗
+  title: LLMを用いたActor-Criticによる行動木の対話的生成と改善
+  venue: ロボティクス・メカトロニクス講演会2025
+  details: '{year}.6.'
+  visibility: ja
+
+- id: domestic-2025-036
+  year: 2025
+  authors:
+  - 甲斐野 史歩
+  - 大道 麻由
+  - 宮澤 和貴
+  - 堀井 隆斗
+  title: 仮想世界での日常経験に基づく自己形成型対話エージェント
+  venue: HAIシンポジウム2025
+  details: '{year}.3.'
+  visibility: ja
+
+- id: domestic-2024-037
+  year: 2024
+  authors:
+  - 松嶋 達也
+  - 髙波 亮介
+  - 神原 元就
+  - 野口 裕貴
+  - 有馬 純平
+  - 池田 悠也
+  - 柳田 栞吾
+  - 岩田 健輔
+  - 長谷川 翔一
+  - エル ハフィ ロトフィ
+  - 山尾 晃世
+  - 磯本 航世
+  - 山口 直紀
+  - 小林 遼平
+  - 柴 智也
+  - 矢野 優雅
+  - 水谷 彰伸
+  - 田向 権
+  - 堀井 隆斗
+  - 杉浦 孔明
+  - 谷口 忠大
+  - 松尾 豊
+  - 岩澤 有祐
+  title: 'HSRT-X: コミュニティを活用したロボット基盤モデルの構築'
+  venue: 第42回日本ロボット学会学術講演会
+  details: 1D2-01, {year}.9.
+  url: https://robogaku.jp/content/files/award/2025/1D2-01.pdf
+  visibility: ja
+
+- id: domestic-2024-038
+  year: 2024
+  authors:
+  - 宮澤 和貴
+  - 淺香 智輝
+  - 堀井 隆斗
+  title: 'HumanoidBot: ヒューマノイドロボットを用いた物体操作を含む雑談対話システム'
+  venue: 第42回日本ロボット学会学術講演会
+  details: '{year}.9.'
+  visibility: ja
+
+- id: domestic-2024-039
+  year: 2024
+  authors:
+  - 福田 聡也
+  - 高見 滉平
+  - 淺香 智輝
+  - 宮澤 和貴
+  - 堀井 隆斗
+  title: 性格を付与したChatGPTと発話選択モデルによる対話の誘導
+  venue: 第42回日本ロボット学会学術講演会
+  details: '{year}.9.'
+  visibility: ja
+
+- id: domestic-2024-040
+  year: 2024
+  authors:
+  - Siddharth Padmanabhan
+  - Kazuki Miyazawa
+  - Takato Horii
+  title: Towards Development of a Foundation Model for Humanoid Control with GPT-based Model
+  venue: 第42回日本ロボット学会学術講演会
+  details: 3D2-04, {year}.9.
+  url: https://ac.rsj-web.org/2024/material/RSJ2024_program_detail_0901.pdf#page=28
+  visibility: ja
+
+- id: domestic-2024-041
+  year: 2024
+  authors:
+  - 野村 健太郎
+  - 堀井 隆斗
+  title: 予測符号化に基づいたSchema発達過程の解明
+  venue: 日本赤ちゃん学会第24回学術集会
+  details: '{year}.8.'
+  visibility: ja
+
+- id: domestic-2024-042
+  year: 2024
+  authors:
+  - 服部 響暉
+  - 萩原 広道
+  - 堀井 隆斗
+  title: TextToSpeechと声質変換による幼児発話音声の生成
+  venue: 日本赤ちゃん学会第24回学術集会
+  details: '{year}.8.'
+  visibility: ja
+
+- id: domestic-2024-043
+  year: 2024
+  authors:
+  - 赤嶺 恭平
+  - 石塚 裕己
+  - 堀井 隆斗
+  - 池田 聖
+  - 大城 理
+  title: 自由エネルギー原理に基づくロボットの障害時の行動選択
+  venue: ロボティクス・メカトロニクス講演会2024
+  details: 2P2-J08, {year}.5.
+  doi: 10.1299/jsmermd.2024.2P2-J08
+  visibility: ja
+
+- id: domestic-2024-044
+  year: 2024
+  authors:
+  - 張澤 航
+  - 堀井 隆斗
+  - 谷口 忠大
+  title: マルチモーダル深層生成モデルとメトロポリス・ヘイスティング名付けゲームによる感情の記号創発
+  venue: 人工知能学会全国大会
+  details: '{year}.5.'
+  visibility: ja
+  en:
+    title: Symbol Emergence of Emotion via Multimodal Deep Generative Models and Metropolis–Hastings Naming Games
+    authors:
+    - Zehang Zhang
+    - Takato Horii
+    - Tadahiro Taniguchi
+    venue: Annual Conference of the Japanese Society for Artificial Intelligence (JSAI)
+    details: May {year}.
+    translated: true
+  topics:
+    co-constructed-emotion: 1
+
+- id: domestic-2024-045
+  year: 2024
+  authors:
+  - 日紫喜 裕也
+  - 堀井 隆斗
+  title: XARを基盤とした質問生成による他者信念推定
+  venue: 人工知能学会全国大会
+  details: '{year}.5.'
+  visibility: ja
+
+- id: domestic-2023-046
+  year: 2023
+  authors:
+  - 柳田 栞吾
+  - 堀井 隆斗
+  title: 行動獲得と概念形成の相補学習モデルにおける把持反射の影響
+  venue: 第41回日本ロボット学会学術講演会
+  details: '{year}.9.'
+  visibility: ja
+
+- id: domestic-2023-047
+  year: 2023
+  authors:
+  - 野村 健太郎
+  - 堀井 隆斗
+  title: 低次元情報に注目した教師あり対照学習による感情構造の獲得
+  venue: 第41回日本ロボット学会学術講演会
+  details: '{year}.9.'
+  visibility: ja
+
+- id: domestic-2023-048
+  year: 2023
+  authors:
+  - 野村 健太郎
+  - 堀井 隆斗
+  title: 低次元情報に基づいた対照学習による感情表現空間の獲得
+  venue: 日本赤ちゃん学会第23回学術集会
+  details: '{year}.8.'
+  visibility: ja
+
+- id: domestic-2023-049
+  year: 2023
+  authors:
+  - 柳田 栞吾
+  - 堀井 隆斗
+  title: 乳幼児の好奇心を模倣した行動と概念の相補学習
+  venue: 日本赤ちゃん学会第23回学術集会
+  details: '{year}.8.'
+  visibility: ja
+  en:
+    title: Complementary Learning of Actions and Concepts Mimicking Infant Curiosity
+    authors:
+    - Kango Yanagida
+    - Takato Horii
+    venue: 23rd Annual Meeting of the Japanese Society of Baby Science
+    details: August {year}.
+    translated: true
+  topics:
+    complementary-action-concept-curiosity: 2
+
+- id: domestic-2023-050
+  year: 2023
+  authors:
+  - 堀部 和也
+  - 堀井 隆斗
+  title: 多粒子系シミュレーションにおける内と外 — 原始細胞の物理膜と情報膜の対応
+  venue: 人工知能学会全国大会
+  details: '{year}.5.'
+  visibility: ja
+
+- id: domestic-2023-051
+  year: 2023
+  authors:
+  - 柳田 栞吾
+  - 堀井 隆斗
+  title: ロボットの行動獲得と概念形成の相補的学習
+  venue: 人工知能学会全国大会
+  details: '{year}.5.'
+  visibility: ja
+
+- id: domestic-2022-052
+  year: 2022
+  authors:
+  - 大黒 達也
+  - 堀井 隆斗
+  - 大関 洋平
+  - 長井 志江
+  title: 脳の統計学習にともなう聴覚認知システムの発達基盤の計算論的理解
+  venue: 日本音響学会 聴覚研究会資料
+  details: 52(8), 619-623, {year}.12.
+  url: https://asj-hcom.acoustics.jp/schedule/schedule_22_12.html
+  visibility: ja
+
+- id: domestic-2022-053
+  year: 2022
+  authors:
+  - 佐藤 駿介
+  - 阿部 香澄
+  - 堀井 隆斗
+  - 長井 隆行
+  title: 遠隔保育ロボットのための自律的距離調整の学習
+  venue: 日本ロボット学会学術講演会
+  details: '{year}.'
+  visibility: ja
+
+- id: domestic-2022-054
+  year: 2022
+  authors:
+  - 日紫喜 祐也
+  - 境 辰也
+  - 堀井 隆斗
+  - 長井 隆行
+  title: 能動的説明提示の実現に向けた行動観測による他者内部状態の推定
+  venue: 人工知能学会全国大会
+  details: '{year}.6.'
+  visibility: ja
+
+- id: domestic-2021-055
+  year: 2021
+  authors:
+  - 淺香 智輝
+  - 堀井 隆斗
+  - 長井 隆行
+  title: 主観及び客観視点でロボットを操作できるVR模倣学習支援システムの提案
+  venue: 日本ロボット学会学術講演会
+  details: '{year}.9.'
+  visibility: ja
+
+- id: domestic-2021-056
+  year: 2021
+  authors:
+  - 原田 悠斗
+  - 青木 達哉
+  - 堀井 隆斗
+  - 長井 隆行
+  title: ホームロボットによる物体姿勢推定のための仮想空間での推論に基づく視点計画
+  venue: 日本ロボット学会学術講演会
+  details: '{year}.9.'
+  visibility: ja
+
+- id: domestic-2021-057
+  year: 2021
+  authors:
+  - 境 辰也
+  - 堀井 隆斗
+  - 長井 隆行
+  title: Graph2vecによる世界モデルの分散表現獲得と他者世界モデルの推定
+  venue: 日本ロボット学会学術講演会
+  details: '{year}.9.'
+  visibility: ja
+
+- id: domestic-2021-058
+  year: 2021
+  authors:
+  - 小嶋 勝
+  - 増田 侑馬
+  - 妹尾 雄司
+  - 河上 昌弘
+  - 前 泰志
+  - 堀井 隆斗
+  - 長井 隆行
+  - 小椋 利彦
+  - 境 慎司
+  - 新井 健生
+  title: 細胞内構造の特性計測を目的としたマイクロハンドシステムの自動化
+  venue: ロボティクス・メカトロニクス講演会2021
+  details: 2A1-N07, {year}.6.
+  doi: 10.1299/jsmermd.2021.2A1-N07
+  visibility: ja
+
+- id: domestic-2021-059
+  year: 2021
+  authors:
+  - 平井 優芽
+  - 堀井 隆斗
+  - 長井 隆行
+  title: 予測的符号化を用いた内受容感覚・外受容感覚・固有感覚の統合モデル
+  venue: 人工知能学会全国大会
+  details: '{year}.6.'
+  visibility: ja
+
+- id: domestic-2021-060
+  year: 2021
+  authors:
+  - 大森 一祥
+  - 宮澤 和貴
+  - 青木 達哉
+  - 堀井 隆斗
+  - 長井 隆行
+  title: 生体信号を用いたマルチモーダル概念形成
+  venue: 人工知能学会全国大会
+  details: '{year}.6.'
+  visibility: ja
+
+- id: domestic-2021-061
+  year: 2021
+  authors:
+  - 境 辰也
+  - 波田 侑大
+  - 宮澤 和貴
+  - 堀井 隆斗
+  - 長井 隆行
+  title: 重要状態抽出による自律エージェントの説明性：連続状態空間への拡張
+  venue: 人工知能学会全国大会
+  details: '{year}.6.'
+  visibility: ja
+
+- id: domestic-2021-062
+  year: 2021
+  authors:
+  - 本間 大貴
+  - 青木 達哉
+  - 堀井 隆斗
+  - 長井 隆行
+  title: 確率モデルによる曖昧な言語命令の理解
+  venue: 人工知能学会全国大会
+  details: '{year}.6.'
+  visibility: ja
+
+- id: domestic-2021-063
+  year: 2021
+  authors:
+  - 川崎 光一朗
+  - 宮澤 和貴
+  - 堀井 隆斗
+  - 長井 隆行
+  title: VQ-VAEとGPT-2による予測制御を用いたロボットのリアルタイム動作模倣
+  venue: 人工知能学会全国大会
+  details: '{year}.6.'
+  visibility: ja
+
+- id: domestic-2021-064
+  year: 2021
+  authors:
+  - 原田 悠斗
+  - 長井 隆行
+  - 堀井 隆斗
+  - 青木 達哉
+  title: 仮想空間内での多視点観測による物体の6次元姿勢推定
+  venue: 人工知能学会全国大会
+  details: '{year}.6.'
+  visibility: ja
+
+- id: domestic-2020-065
+  year: 2020
+  authors:
+  - 増田 侑馬
+  - 小嶋 勝
+  - 前 泰志
+  - 堀井 隆斗
+  - 長井 隆行
+  - 新井 健生
+  title: 細胞内構造の特性計測のためのマイクロハンドシステムの拡張
+  venue: 第21回計測自動制御学会システムインテグレーション部門講演会（SI2020）
+  details: 1D2-07, {year}.12.
+  visibility: ja
+
+- id: domestic-2020-066
+  year: 2020
+  authors:
+  - 吉留 理訓
+  - 前 泰志
+  - 小嶋 勝
+  - 堀井 隆斗
+  - 長井 隆行
+  title: 階層的物体検出を用いた低解像目領域からの視線推定
+  venue: 第63回自動制御連合講演会
+  details: 1E3-4, {year}.11.
+  url: https://www.jstage.jst.go.jp/article/jacc/63/0/63_462/_pdf#page=1
+  visibility: ja
+
+- id: domestic-2020-067
+  year: 2020
+  authors:
+  - 境 辰也
+  - 宮澤 和貴
+  - 青木 達哉
+  - 堀井 隆斗
+  - 長井 隆行
+  title: 家庭用サービスロボットの説明性 — 人間のパートナーとなるロボットの実現に向けて —
+  venue: 第38回日本ロボット学会学術講演会
+  details: '{year}.10.'
+  visibility: ja
+
+- id: domestic-2020-068
+  year: 2020
+  authors:
+  - 三木 晴子
+  - 阿部 香澄
+  - 堀井 隆斗
+  - 長井 隆行
+  title: 遠隔保育ロボットを用いたToddler層乳幼児の言語発達支援システムの提案
+  venue: 第38回日本ロボット学会学術講演会
+  details: '{year}.10.'
+  visibility: ja
+
+- id: domestic-2020-069
+  year: 2020
+  authors:
+  - 宮澤 和貴
+  - 青木 達哉
+  - 堀井 隆斗
+  - 長井 隆行
+  title: マルチモーダル世界モデルを用いた実ロボットによる言語的思考の実現
+  venue: 第38回日本ロボット学会学術講演会
+  details: '{year}.10.'
+  visibility: ja
+
+- id: domestic-2020-070
+  year: 2020
+  authors:
+  - 大森 一祥
+  - 宮澤 和貴
+  - 堀井 隆斗
+  - 長井 隆行
+  title: 人の身体を基盤とした認知モデル構築の試み
+  venue: 第38回日本ロボット学会学術講演会
+  details: '{year}.10.'
+  visibility: ja
+
+- id: domestic-2020-071
+  year: 2020
+  authors:
+  - 宮澤 和貴
+  - 青木 達哉
+  - 堀井 隆斗
+  - 長井 隆行
+  title: Self-Attentionによる物体概念の形成
+  venue: 第38回日本ロボット学会学術講演会
+  details: '{year}.10.'
+  visibility: ja
+
+- id: domestic-2020-072
+  year: 2020
+  authors:
+  - 三木 晴子
+  - 阿部 香澄
+  - 堀井 隆斗
+  - 長井 隆行
+  title: 遠隔保育ロボットを用いた乳幼児の言語発達評価システム 〜言語聴覚士による巡回支援の補助を目的として〜
+  venue: 日本赤ちゃん学会第20回学術集会
+  details: '{year}.9.'
+  visibility: ja
+
+- id: domestic-2020-073
+  year: 2020
+  authors:
+  - 弓場 亮介
+  - 堀井 隆斗
+  - 長井 隆行
+  title: タスク補助報酬を付加した敵対的逆強化学習による集団行動下エージェントの役割分担
+  venue: 人工知能学会全国大会
+  details: '{year}.6.'
+  visibility: ja
+
+- id: domestic-2020-074
+  year: 2020
+  authors:
+  - 于 楊
+  - 日永田 智絵
+  - 堀井 隆斗
+  - 長井 隆行
+  title: マルチモーダル感情喚起推定とASMR動画解析への応用
+  venue: 人工知能学会全国大会
+  details: '{year}.6.'
+  visibility: ja
+
+- id: domestic-2020-075
+  year: 2020
+  authors:
+  - 増井 哲史
+  - 宮澤 和貴
+  - 堀井 隆斗
+  - 長井 隆行
+  title: 因果効果を用いた不確実環境下における能動的行動選択の効率化
+  venue: 人工知能学会全国大会
+  details: '{year}.6.'
+  visibility: ja
+
+- id: domestic-2020-076
+  year: 2020
+  authors:
+  - 境 辰也
+  - 宮澤 和貴
+  - 青木 達哉
+  - 堀井 隆斗
+  - 長井 隆行
+  title: 人間の受容を考慮した自律エージェントへの説明性付与
+  venue: 人工知能学会全国大会
+  details: '{year}.6.'
+  visibility: ja
+
+- id: domestic-2020-077
+  year: 2020
+  authors:
+  - 久良木 優太
+  - 宮澤 和貴
+  - 青木 達哉
+  - 堀井 隆斗
+  - 長井 隆行
+  title: 'Cross-modal BERT: Self-Attentionによるマルチモーダル情報表現の獲得と相互予測'
+  venue: 人工知能学会全国大会
+  details: '{year}.6.'
+  visibility: ja
+
+- id: domestic-2020-078
+  year: 2020
+  authors:
+  - 水野 海渡
+  - 川節 拓実
+  - 堀井 隆斗
+  - 矢野 順彦
+  - 石原 尚
+  title: 触覚を備える子供アンドロイド用小型ハンドの骨格の改良と表面張力層の実装
+  venue: ロボティクス・メカトロニクス講演会2020
+  details: '{year}.5.'
+  visibility: ja
+
+- id: domestic-2020-079
+  year: 2020
+  authors:
+  - 小嶋 勝
+  - 吉川 遼
+  - 前 泰志
+  - 堀井 隆斗
+  - 長井 隆行
+  - 境 慎司
+  - 新井 健生
+  title: 複数センサ情報を用いたマイクロハンドシステムによる微小物体の自動剛性計測
+  venue: ロボティクス・メカトロニクス講演会2020
+  details: 1P2-O03, {year}.5.
+  doi: 10.1299/jsmermd.2020.1P2-O03
+  visibility: ja
+
+- id: domestic-2020-080
+  year: 2020
+  authors:
+  - 十代 淳貴
+  - 前 泰志
+  - 小嶋 勝
+  - 堀井 隆斗
+  - 長井 隆行
+  title: RGB-Dカメラを用いた人の実時間3次元姿勢推定法と評価
+  venue: ロボティクス・メカトロニクス講演会2020
+  details: 2A1-H06, {year}.5.
+  doi: 10.1299/jsmermd.2020.2A1-H06
+  visibility: ja
+
+- id: domestic-2020-081
+  year: 2020
+  authors:
+  - 吉留 理訓
+  - 前 泰志
+  - 小嶋 勝
+  - 堀井 隆斗
+  - 長井 隆行
+  title: CNNによる階層的物体検出を用いた視線推定
+  venue: 第25回ロボティクスシンポジア
+  details: '{year}.3.'
+  visibility: ja
+
+- id: domestic-2020-082
+  year: 2020
+  authors:
+  - 弓場 亮介
+  - 堀井 隆斗
+  - 長井 隆行
+  title: 教示者と身体性が異なる学習者集団の模倣学習を通じた役割分担
+  venue: HAIシンポジウム2020
+  details: '{year}.3.'
+  visibility: ja
+
+- id: domestic-2019-083
+  year: 2019
+  authors:
+  - 越出 和磨
+  - 小嶋 勝
+  - 前 泰志
+  - 堀井 隆斗
+  - 長井 隆行
+  - 新井 健生
+  title: デュアルピペットを用いた局所化学環境制御システムの定量的評価
+  venue: 第20回SIシンポジウム
+  details: '{year}.12.'
+  visibility: ja
+
+- id: domestic-2019-084
+  year: 2019
+  authors:
+  - 越出 和磨
+  - 小嶋 勝
+  - 前 泰志
+  - 長井 隆行
+  - 堀井 隆斗
+  - 新井 健生
+  title: 局所化学環境制御を目的としたデュアルピペットシステムの機能性向上
+  venue: 日本ロボット学会第37回学術講演会
+  details: '{year}.9.'
+  visibility: ja
+
+- id: domestic-2019-085
+  year: 2019
+  authors:
+  - 堀井 隆斗
+  - 長井 隆行
+  title: 制限ボルツマンマシンによる自由エネルギー最小化に基づく能動的知覚
+  venue: 第33回人工知能学会全国大会
+  details: 新潟, {year}.6.
+  visibility: ja
+
+- id: domestic-2019-086
+  year: 2019
+  authors:
+  - 小林 京一郎
+  - 堀井 隆斗
+  - 岩城 諒
+  - 長井 志江
+  - 浅田 稔
+  title: 複数の報酬関数を推定可能なタスク条件付き敵対的模倣学習
+  venue: 第33回人工知能学会全国大会
+  details: 新潟, {year}.6.
+  visibility: ja
+
+- id: domestic-2019-087
+  year: 2019
+  authors:
+  - 日永田 智絵
+  - 堀井 隆斗
+  - 長井 隆行
+  title: ソマティック・マーカー仮説に基づく行動選択
+  venue: 第33回人工知能学会全国大会
+  details: 新潟, {year}.6.
+  visibility: ja
+
+- id: domestic-2019-088
+  year: 2019
+  authors:
+  - 藤元 陸
+  - 堀井 隆斗
+  - 青木 達哉
+  - 長井 隆行
+  title: 敵対的生成ネットワークを利用した創造的データ生成の枠組み
+  venue: 第33回人工知能学会全国大会
+  details: 新潟, {year}.6.
+  visibility: ja
+  en:
+    title: A Framework for Creative Data Generation Using Generative Adversarial Networks
+    authors:
+    - Riku Fujimoto
+    - Takato Horii
+    - Tatsuya Aoki
+    - Takayuki Nagai
+    venue: 33rd Annual Conference of the Japanese Society for Artificial Intelligence (JSAI)
+    details: Niigata, June {year}.
+    translated: true
+  topics:
+    creative-data-generation-gan: 1
+
+- id: domestic-2019-089
+  year: 2019
+  authors:
+  - 宮澤 和貴
+  - 青木 達哉
+  - 堀井 隆斗
+  - 長井 隆行
+  title: 統合認知モデルによるロボットの概念・行動・言語の同時学習
+  venue: 第33回人工知能学会全国大会
+  details: 新潟, {year}.6.
+  visibility: ja
+
+- id: domestic-2019-090
+  year: 2019
+  authors:
+  - 久米 弘祐
+  - 川節 拓実
+  - 堀井 隆斗
+  - 石原 尚
+  - 浅田 稔
+  title: 三角格子状に配置したコイルと磁性マーカを用いた柔軟触覚センサの基礎特性評価
+  venue: ロボティクス・メカトロニクス講演会2019
+  details: 広島, {year}.6.
+  visibility: ja
+
+- id: domestic-2019-091
+  year: 2019
+  authors:
+  - 水野 海渡
+  - 川節 拓実
+  - 石原 尚
+  - 堀井 隆斗
+  - 浅田 稔
+  title: 子供アンドロイドの接触反応実験に向けた骨格と触覚を備える小型手部の開発
+  venue: ロボティクス・メカトロニクス講演会2019
+  details: 広島, {year}.6.
+  visibility: ja
+
+- id: domestic-2018-092
+  year: 2018
+  authors:
+  - 山下 舜人
+  - 堀井 隆斗
+  - 北園 淳
+  - 大泉 匡史
+  - 長井 隆行
+  title: 統合情報理論を用いた子供の行動解析 — 年齢の変化に伴う集団形成の変化と一体感の定量化に向けて —
+  venue: 日本赤ちゃん学会第18回学術集会
+  details: 東京, {year}.7.
+  visibility: ja
+
+- id: domestic-2018-093
+  year: 2018
+  authors:
+  - 宮澤 和貴
+  - 青木 達哉
+  - 堀井 隆斗
+  - 日永田 智絵
+  - 中村 友昭
+  - 長井 隆行
+  title: 統合モデルを用いた行動・言語・プランニングの学習
+  venue: 第32回人工知能学会全国大会
+  details: 鹿児島, {year}.6.
+  visibility: ja
+
+- id: domestic-2018-094
+  year: 2018
+  authors:
+  - 日永田 智絵
+  - 堀井 隆斗
+  - 長井 隆行
+  title: 行動決定に基づく感情分化
+  venue: 第32回人工知能学会全国大会
+  details: 鹿児島, {year}.6.
+  visibility: ja
+
+- id: domestic-2018-095
+  year: 2018
+  authors:
+  - 岩田 健輔
+  - 青木 達哉
+  - 堀井 隆斗
+  - 中村 友昭
+  - 長井 隆行
+  title: 家庭用ロボットの遠隔操作に基づく動作の学習と生成
+  venue: 第32回人工知能学会全国大会
+  details: 鹿児島, {year}.6.
+  visibility: ja
+
+- id: domestic-2018-096
+  year: 2018
+  authors:
+  - 宮澤 和貴
+  - 堀井 隆斗
+  - 日永田 智絵
+  - 青木 達哉
+  - 中村 友昭
+  - 長井 隆行
+  title: 統合認知モデルによるロボットの概念・行動・言語の学習
+  venue: 情報処理学会第80回全国大会
+  details: 東京, {year}.3.
+  visibility: ja
+
+- id: domestic-2018-097
+  year: 2018
+  authors:
+  - 藤元 陸
+  - 日永田 智絵
+  - 堀井 隆斗
+  - 宮澤 和貴
+  - 長井 隆行
+  title: GANを用いたマルチモーダル情報の生成
+  venue: 情報処理学会第80回全国大会
+  details: 東京, {year}.3.
+  visibility: ja
+
+- id: domestic-2018-098
+  year: 2018
+  authors:
+  - 川節 拓実
+  - 堀井 隆斗
+  - 石原 尚
+  - 浅田 稔
+  title: 磁性エラストマとスパイラルコイルを用いた柔軟触覚センサのアレイ化
+  venue: ロボティクス・メカトロニクス講演会2018
+  details: 福岡, {year}.6.
+  visibility: ja
+
+- id: domestic-2018-099
+  year: 2018
+  authors:
+  - 福田 康平
+  - 川節 拓実
+  - 石原 尚
+  - 堀井 隆斗
+  - 中村 亮一
+  - 川平 洋
+  - 浅田 稔
+  title: 腹腔鏡手術手技評価のための縫合結紮トレーニングパッドの三軸力覚センサ化
+  venue: ロボティクス・メカトロニクス講演会2018
+  details: 福岡, {year}.6.
+  visibility: ja
+
+- id: domestic-2017-100
+  year: 2017
+  authors:
+  - 宮澤 和貴
+  - 日永田 智絵
+  - 堀井 隆斗
+  - 長井 隆行
+  title: 'Sensoroid: 人の身体性を利用した知能'
+  venue: HAIシンポジウム2017
+  details: 金沢, {year}.12.
+  visibility: ja
+
+- id: domestic-2017-101
+  year: 2017
+  authors:
+  - 川節 拓実
+  - 堀井 隆斗
+  - 石原 尚
+  - 浅田 稔
+  title: 磁性エラストマと平面コイルを用いたインダクタンス測定に基づく柔軟触覚センサの開発
+  venue: 第26回MAGDAコンファレンス
+  details: 金沢, {year}.11.
+  visibility: ja
+
+- id: domestic-2017-102
+  year: 2017
+  authors:
+  - 川節 拓実
+  - 堀井 隆斗
+  - 石原 尚
+  - 浅田 稔
+  title: 磁性エラストマを用いた柔軟な3軸力覚センサ
+  venue: 第35回日本ロボット学会学術講演会
+  details: 埼玉, {year}.9.
+  visibility: ja
+
+- id: domestic-2017-103
+  year: 2017
+  authors:
+  - 堀井 隆斗
+  title: 人-ロボット感情コミュニケーションにおける能動的知覚(注意)モデル
+  venue: 日本赤ちゃん学会若手部会第5回研究合宿
+  details: 静岡, {year}.9.
+  visibility: ja
+
+- id: domestic-2017-104
+  year: 2017
+  authors:
+  - 高橋 英之
+  - 堀井 隆斗
+  title: 刹那から共有信念へのプロジェクションダイナミクスと創発現象
+  venue: 第31回人工知能学会全国大会
+  details: 愛知, {year}.5.
+  visibility: ja
+
+- id: domestic-2016-105
+  year: 2016
+  authors:
+  - 川節 拓実
+  - 堀井 隆斗
+  - 石原 尚
+  - 浅田 稔
+  title: Difference of Gaussian様空間応答を示す磁気式柔軟触覚センサ
+  venue: 第34回日本ロボット学会学術講演会
+  details: 山形, {year}.9.
+  visibility: ja
+
+- id: domestic-2016-106
+  year: 2016
+  authors:
+  - 堀井 隆斗
+  - 長井 志江
+  - 浅田 稔
+  title: Restricted Boltzmann Machineを用いた多感覚情動コミュニケーション
+  venue: 第30回人工知能学会全国大会
+  details: 福岡, {year}.6.
+  visibility: ja
+
+- id: domestic-2016-107
+  year: 2016
+  authors:
+  - 川節 拓実
+  - 堀井 隆斗
+  - 石原 尚
+  - 浅田 稔
+  title: 磁性・非磁性エラストマを用いた磁気式触覚センサの磁場解析
+  venue: ロボティクス・メカトロニクス講演会2016
+  details: 横浜, {year}.6.
+  visibility: ja
+
+- id: domestic-2015-108
+  year: 2015
+  authors:
+  - 川節 拓実
+  - 堀井 隆斗
+  - 石原 尚
+  - 浅田 稔
+  title: 磁性エラストマを用いた磁気式触覚センサの特性評価
+  venue: 第16回SIシンポジウム
+  details: 愛知, {year}.12.
+  visibility: ja
+
+- id: domestic-2015-109
+  year: 2015
+  authors:
+  - 川節 拓実
+  - 堀井 隆斗
+  - 石原 尚
+  - 浅田 稔
+  title: 磁性・非磁性エラストマを積層した磁気式触覚センサの基礎特性解析
+  venue: 第24回MAGDAコンファレンス
+  details: 宮城, {year}.11.
+  visibility: ja
+
+- id: domestic-2015-110
+  year: 2015
+  authors:
+  - 堀井 隆斗
+  - 長井 志江
+  - 浅田 稔
+  title: ノンパラメトリックベイズモデルを用いた情動変容解析
+  venue: 発達神経科学学会第4回学術集会
+  details: 大阪, {year}.9.
+  visibility: ja
+
+- id: domestic-2015-111
+  year: 2015
+  authors:
+  - 堀井 隆斗
+  title: ノンパラメトリックベイズモデルを用いた情動変容解析
+  venue: 身体性認知科学と実世界応用に関する若手研究専門委員会第13回研究会
+  details: 東京, {year}.8.
+  visibility: ja
+
+- id: domestic-2015-112
+  year: 2015
+  authors:
+  - 堀井 隆斗
+  - 長井 志江
+  - 浅田 稔
+  title: ノンパラメトリックベイズモデルを用いた生理指標の時系列解析に基づく情動変化のダイナミクス推定
+  venue: 2015年度人工知能学会全国大会
+  details: 北海道, {year}.5.
+  visibility: ja
+
+- id: domestic-2015-113
+  year: 2015
+  authors:
+  - 黒木 隆大
+  - 長井 志江
+  - 堀井 隆斗
+  - 池田 尊司
+  - 熊谷 晋一郎
+  - 浅田 稔
+  title: 色 — 情動間の対応関係を用いた自閉症スペクトラム障害者の他者情動認識支援
+  venue: 2015年度人工知能学会全国大会
+  details: 北海道, {year}.5.
+  visibility: ja
+
+- id: domestic-2014-114
+  year: 2014
+  authors:
+  - 堀井 隆斗
+  - 長井 志江
+  - Francesco Giovannini
+  - Lorenzo Natale
+  - Giorgio Metta
+  - 浅田 稔
+  title: 柔軟触覚センサ情報のマルコフ性を考慮したガウス過程回帰による接触力推定
+  venue: 第32回日本ロボット学会学術講演会
+  details: 福岡, {year}.9.
+  visibility: ja
+
+- id: domestic-2014-115
+  year: 2014
+  authors:
+  - 堀井 隆斗
+  title: ガウス過程回帰による柔軟触覚センサのヒステリシス補償
+  venue: 身体性認知科学と実世界応用に関する若手研究専門委員会第12回研究会
+  details: 宮城, {year}.8.
+  visibility: ja
+
+- id: domestic-2014-116
+  year: 2014
+  authors:
+  - 堀井 隆斗
+  - 長井 志江
+  - 浅田 稔
+  title: ノンパラメトリックベイズモデルを用いた時系列生理指標解析に基づく情動推定の試み
+  venue: 日本赤ちゃん学会第14回学術集会
+  details: 神奈川, {year}.6.
+  visibility: ja
+
+- id: domestic-2014-117
+  year: 2014
+  authors:
+  - 堀井 隆斗
+  - 長井 志江
+  - 浅田 稔
+  title: 磁性エラストマーを用いた磁気式触覚センサ
+  venue: ロボティクス・メカトロニクス講演会
+  details: 富山, {year}.5.
+  visibility: ja
+
+- id: domestic-2014-118
+  year: 2014
+  authors:
+  - 小島 友裕
+  - 遠藤 信綱
+  - 笹本 勇輝
+  - 石原 尚
+  - 堀井 隆斗
+  - 浅田 稔
+  title: 音声発達過程の構成的理解のための乳児様発声プラットフォームの開発
+  venue: ロボティクス・メカトロニクス講演会
+  details: 富山, {year}.5.
+  visibility: ja
+
+- id: domestic-2014-119
+  year: 2014
+  authors:
+  - Nobutsuna Endo
+  - Tomohiro Kojima
+  - Yuki Sasamoto
+  - Hisashi Ishihara
+  - Takato Horii
+  - Minoru Asada
+  title: Design and Preliminary Experiments of an Articulation Mechanism for an Infant-like Vocal Robot 'Lingua' towards natural conversation with people@home
+  venue: 第40回人工知能学会AIチャレンジ研究会
+  details: 福岡, {year}.5.
+  visibility: ja
+
+- id: domestic-2013-120
+  year: 2013
+  authors:
+  - 堀井 隆斗
+  - 長井 志江
+  - 浅田 稔
+  title: 乳児期の触覚優位性を利用した複数感覚情報の統合による情動分化モデル
+  venue: 第31回日本ロボット学会学術講演会
+  details: 東京, {year}.9.
+  visibility: ja
+
+- id: domestic-2013-121
+  year: 2013
+  authors:
+  - 堀井 隆斗
+  title: 磁性エラストマーを用いた磁気式触覚センサの提案
+  venue: 身体性認知科学と実世界応用に関する若手研究専門委員会第11回研究会
+  details: 大阪, {year}.7.
+  visibility: ja
+
+- id: domestic-2013-122
+  year: 2013
+  authors:
+  - 堀井 隆斗
+  - 長井 志江
+  - 浅田 稔
+  title: 乳児期の触覚優位性に基づく情動分化モデル
+  venue: 日本赤ちゃん学会第13回学術集会
+  details: 福岡, {year}.5.
+  visibility: ja
+
+- id: domestic-2012-123
+  year: 2012
+  authors:
+  - 堀井 隆斗
+  title: 乳児期の触覚インタラクションに基づく情動分化モデルの構築
+  venue: 身体性認知科学と実世界応用に関する若手研究専門委員会第10回研究会
+  details: 東京, {year}.8.
+  visibility: ja
+
+- id: domestic-2012-124
+  year: 2012
+  authors:
+  - Jihoon Park
+  - Yuji Kawai
+  - Takato Horii
+  - Yuji Oshima
+  - Kazuaki Tanaka
+  - Hiroki Mori
+  - Yukie Nagai
+  - Takashi Takuma
+  - Minoru Asada
+  title: Differentiation within Coordination in Acquisition of Skilled Throwing
+  venue: 第35回人工知能学会AIチャレンジ研究会
+  details: 大阪, {year}.5.
+  visibility: ja
+
+- id: domestic-2011-125
+  year: 2011
+  authors:
+  - 堀井 隆斗
+  - 杉浦 藤虎
+  title: RoboCup SSL Humanoidにおけるポテンシャル法を用いた経路生成手法に関する研究
+  venue: 電子情報学会東海支部 平成22年度卒業研究発表会
+  details: 愛知, {year}.3.
+  visibility: ja
+
+- id: domestic-2010-126
+  year: 2010
+  authors:
+  - 佐藤 竜平
+  - 堀井 隆斗
+  - 渡辺 正人
+  - 杉浦 藤虎
+  title: 自律型校内案内ロボットの開発に関する研究
+  venue: 第28回日本ロボット学会学術講演会
+  details: 愛知, {year}.9.
+  visibility: ja
+
+- id: domestic-2010-127
+  year: 2010
+  authors:
+  - 堀井 隆斗
+  - 佐藤 竜平
+  - 服部 久義
+  - 渡辺 正人
+  - 杉浦 藤虎
+  title: RoboCup SSL Humanoid用AIシステムに関する研究
+  venue: 第28回日本ロボット学会学術講演会
+  details: 愛知, {year}.9.
+  visibility: ja
+
+- id: domestic-2010-128
+  year: 2010
+  authors:
+  - 堀井 隆斗
+  - 佐藤 竜平
+  - 服部 久善
+  - 赤井 俊夫
+  - 犬飼 健二
+  - 岩打 康幸
+  - 前地 翔太
+  - 水谷 将馬
+  - 馬場 恒星
+  - 松浦 由馬
+  - 稲垣 慶太郎
+  - 渡辺 正人
+  - 杉浦 藤虎
+  title: RoboCup小型リーグ用システムの開発とその成果
+  venue: 第16回日本高専学会年会
+  details: 長岡, {year}.8.
+  visibility: ja
+
+- id: domestic-2009-129
+  year: 2009
+  authors:
+  - 堀井 隆斗
+  - 佐藤 竜平
+  - 渡辺 正人
+  - 杉浦 藤虎
+  title: RoboCup小型リーグ用AIシステムに関する研究
+  venue: 第27回日本ロボット学会学術講演会
+  details: '{year}.9.'
+  visibility: ja
+
+- id: domestic-2009-130
+  year: 2009
+  authors:
+  - 佐藤 竜平
+  - 堀井 隆斗
+  - 杉浦 藤虎
+  - 渡辺 正人
+  title: RoboCup小型機リーグ用画像認識システムの高性能化に関する研究
+  venue: 平成21年度電気関係学会東海支部連合大会
+  details: 愛知, {year}.9.
+  visibility: ja
+
+- id: domestic-2009-131
+  year: 2009
+  authors:
+  - 堀井 隆斗
+  - 佐藤 竜平
+  - 杉浦 藤虎
+  - 渡辺 正人
+  title: RoboCup SSL Humanoidにおける戦略システムの開発
+  venue: 平成21年度電気関係学会東海支部連合大会
+  details: 愛知, {year}.9.
+  visibility: ja

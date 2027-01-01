@@ -1,0 +1,167 @@
+# 招待講演
+
+- id: talk-2026-001
+  year: 2026
+  authors:
+  - Takato Horii
+  title: 'Sliding the Human–Robot Boundary: From Cybernetic Avatars to Physical AI'
+  venue: Humanoids 2026 Workshop on Designing the Human-Robot Boundary
+  details: Santa Clara, CA, USA, December 7, {year}.
+  url: /blog/humanoids2026-hrb-workshop/
+  visibility: both
+
+- id: talk-2026-002
+  year: 2026
+  authors:
+  - 堀井 隆斗
+  title: つなぐ身体、つながる予測 ― 認知発達ロボティクスで結ぶPhysical AIと発達モデル
+  venue: 日本発達神経科学会第15回学術集会 シンポジウム①
+  details: 早稲田大学, {year}.11.
+  visibility: ja
+
+- id: talk-2026-003
+  year: 2026
+  authors:
+  - Takato Horii
+  title: 'From Language to Coordination: Multi-Robot Task Planning with LLMs and Optimization'
+  venue: NYU CREO Seminar Series
+  details: NYU Tandon School of Engineering, New York, {year}.10.
+  visibility: both
+  en:
+    details: NYU Tandon School of Engineering, New York, {year}.
+
+- id: talk-2026-004
+  year: 2026
+  authors:
+  - 堀井 隆斗
+  title: 予測的処理に基づく感情発達と親子間相互作用
+  venue: 日本赤ちゃん学会若手部会 若手研究セミナー
+  details: 大阪大学豊中キャンパス, {year}.7.
+  visibility: ja
+
+- id: talk-2026-005
+  year: 2026
+  authors:
+  - 堀井 隆斗
+  title: Cybernetic AvatarからPhysical AIへ：身体拡張と技能継承を核とした自律化戦略
+  venue: 電子情報通信学会 第21回DPF研究会
+  details: '{year}.6.'
+  visibility: ja
+
+- id: talk-2026-006
+  year: 2026
+  authors:
+  - 堀井 隆斗
+  title: 大規模言語モデルを用いた複数ロボット協調とVLAへのマルチモーダル指示提示
+  venue: 第2回OCEANSワークショップ
+  details: 大阪大学吹田キャンパス, {year}.3.
+  visibility: ja
+
+- id: talk-2026-007
+  year: 2026
+  authors:
+  - 堀井 隆斗
+  title: 共生ロボット創出と人間理解のための記号創発ロボティクス
+  venue: 電子情報通信学会2026年総合大会 依頼シンポジウムセッション「AIロボットとシステム数理」
+  details: '{year}.3.'
+  visibility: ja
+
+- id: talk-2025-008
+  year: 2025
+  authors:
+  - 堀井 隆斗
+  title: 構成論的アプローチによる感情理解 〜計算モデルでつなぐ内受容感覚から社会的相互作用まで〜
+  venue: 日本感情心理学会第33回大会 大会企画シンポジウム「感情研究における諸領域とのクロスポイント」
+  details: ライトキューブ宇都宮, {year}.10.
+  visibility: ja
+
+- id: talk-2024-009
+  year: 2024
+  authors:
+  - 堀井 隆斗
+  title: 身体的相互作用と社会的相互作用から創発するシンボルとしての感情
+  venue: 令和6年度第三回ブレインウェア工学研究会
+  details: '{year}.'
+  visibility: ja
+
+- id: talk-2024-010
+  year: 2024
+  authors:
+  - Takato Horii
+  title: Emotion as emergent symbols from physical and social interactions
+  venue: Eighth International Workshop on Symbolic-Neural Learning (SNL2024)
+  details: '{year}.'
+  visibility: both
+
+- id: talk-2023-011
+  year: 2023
+  authors:
+  - 堀井 隆斗
+  title: 身体情報から創発した記号としての感情
+  venue: Language and Robotics研究会
+  details: '{year}.'
+  visibility: ja
+
+- id: talk-2022-012
+  year: 2022
+  authors:
+  - Takato Horii
+  title: How emotional structures are formed? — Computational approach towards the understanding of emotional qualia
+  venue: クオリア構造と脳活動から得られる情報構造の関係性理解 領域会議
+  details: '{year}.'
+  visibility: both
+  en:
+    title: How Are Emotional Structures Formed? — A Computational Approach Toward the Understanding of Emotional Qualia
+    venue: Area Meeting on Correspondence between Qualia Structures and Information Structures from Brain Activity
+
+- id: talk-2022-013
+  year: 2022
+  authors:
+  - Takato Horii
+  title: 'Towards retroduction agent: prediction and represent learning in embodied intelligence'
+  venue: Workshop on Trends and advances in integrating machine learning and automated reasoning for intelligent robots and systems
+  details: IROS{year}, {year}.
+  visibility: both
+  en:
+    title: 'Towards Retroduction Agent: Prediction and Representation Learning in Embodied Intelligence'
+    venue: Workshop on Trends and Advances in Integrating Machine Learning and Automated Reasoning for Intelligent Robots and Systems, IROS 2022
+    details: '{year}.'
+
+- id: talk-2020-014
+  year: 2020
+  authors:
+  - Takato Horii
+  title: Towards co-creation of game in HRI — an example of creative model through physical interaction
+  venue: Workshop on Socialware in Human-Robot Collaboration and Physical Interaction
+  details: RO-MAN{year}, {year}.
+  visibility: both
+  en:
+    venue: Workshop on Socialware in Human-Robot Collaboration and Physical Interaction, RO-MAN 2020
+    details: '{year}.'
+
+- id: talk-2020-015
+  year: 2020
+  authors:
+  - 堀井 隆斗
+  title: やわらかなココロは柔らかな身体に宿る、か？
+  venue: 感情とAI 冬のワークショップ 〜身体
+  details: 社会そして創造へ〜, {year}.
+  visibility: ja
+
+- id: talk-2020-016
+  year: 2020
+  authors:
+  - 堀井 隆斗
+  title: 認知発達ロボティクス概論：身体と言語にかかわる研究紹介
+  venue: 「身体と言語」研究会
+  details: 京都, {year}.1.
+  visibility: ja
+
+- id: talk-2018-017
+  year: 2018
+  authors:
+  - 堀井 隆斗
+  title: 予測符号化モデルによる情動の獲得とコミュニケーション
+  venue: 身体性認知科学と実世界応用に関する若手研究専門委員会 第16回研究会
+  details: 東京, {year}.10.
+  visibility: ja

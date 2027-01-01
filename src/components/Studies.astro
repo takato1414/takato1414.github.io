@@ -1,0 +1,47 @@
+---
+const {cases,pictures,root,ja}=Astro.props;
+---
+<div class="studies" id="studies">
+  <div class="switch" hidden role="tablist" aria-label={ja?'研究事例':'Research highlights'}>
+    {cases.map((r,i)=><button role="tab" id={'tab-'+i} aria-controls={'work-'+r.image} aria-selected={i===0?'true':'false'} tabindex={i===0?0:-1}>{r.tab}</button>)}
+  </div>
+  {cases.map((r,i)=><article class={'study '+r.image} id={'work-'+r.image}>
+    <figure><img {...{src:pictures[r.image].url,alt:r.alt,width:pictures[r.image].width,height:pictures[r.image].height}} loading={i===0?'eager':'lazy'}/></figure>
+    <div>
+      <h2>{r.title}</h2><p>{r.text}</p>
+      <div class="source">{r.citation}<br/>{r.venue}</div>
+      <div class="inline">{r.path&&<a href={root+r.path+'/'}>{r.image==='lip-llm'?(ja?'論文概要':'Abstract'):(ja?'関連記事':'News')}</a>}
+      <a href={r.paper}>{ja?'論文を読む':'Read paper'} <span aria-hidden="true">↗</span></a></div>
+    </div>
+  </article>)}
+  <details class="credit"><summary>{ja?'図版の出典':'Image credits'}</summary>
+    <p>{ja?'論文図からの抜粋。':'Excerpts from the original figures. '} <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+    <ul>{cases.map((r,i)=><li>{r.citation}, <a href={i===2?'https://arxiv.org/abs/2410.21040':r.paper}>{r.paper_title}</a>, Fig. {['6','2b','2a'][i]}</li>)}</ul>
+  </details>
+</div>
+<script>
+const tabs=Array.from(document.querySelectorAll<HTMLButtonElement>('.switch button'));
+const panels=Array.from(document.querySelectorAll<HTMLElement>('.study'));
+function choose(i:number,focus=false){
+  tabs.forEach((b,j)=>{
+    b.setAttribute('aria-selected',String(i===j));
+    b.tabIndex=i===j?0:-1;
+    panels[j].setAttribute('role','tabpanel');
+    panels[j].setAttribute('aria-labelledby',b.id);
+    panels[j].hidden=i!==j;
+  });
+  if(focus)tabs[i].focus();
+}
+tabs.forEach((b,i)=>{
+  b.addEventListener('click',()=>choose(i));
+  b.addEventListener('keydown',e=>{
+    const dest={ArrowLeft:(i+tabs.length-1)%tabs.length,ArrowRight:(i+1)%tabs.length,Home:0,End:tabs.length-1}[e.key];
+    if(dest!==undefined){e.preventDefault();choose(dest,true)}
+  });
+});
+const pickHash=()=>choose(Math.max(0,panels.findIndex(e=>'#'+e.id===location.hash)));
+if (tabs.length) {
+ document.querySelector<HTMLElement>('.switch')!.hidden=false;
+ pickHash();window.addEventListener('hashchange',pickHash);
+}
+</script>

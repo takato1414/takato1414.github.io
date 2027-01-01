@@ -1,0 +1,48 @@
+---
+const {db,lang,root} = Astro.props;
+const ja = lang==='ja';
+const t=(j,e)=>ja?j:e;
+---
+<aside class="library-tools" aria-label={t('資料','Downloads')}>
+  <a href={'/exports/counts-'+lang+'.html'}>{t('年別集計','Statistics')}</a>
+  <a href={'/exports/cv-'+lang+'.html'}>{t('印刷用CV','Printable CV')}</a>
+  <a href={'/exports/works-'+lang+'.csv'} download data-export="csv">CSV ↓</a>
+  <a href={'/exports/works-'+lang+'.bib'} download data-export="bib">BibTeX ↓</a>
+  <a href={'/exports/awards-'+lang+'.csv'} download>{t('受賞歴','Awards')} CSV ↓</a>
+</aside>
+<form class="pubfilter" role="search" hidden>
+  <label for="filter">{t('キーワード','Search')}<input id="filter" type="search" placeholder={t('題名・著者・掲載誌・DOI','Title, author, venue or DOI')}/></label>
+  <label for="kind">{t('種別','Type')}<select id="kind"><option value="">{t('すべて','All')}</option>{db.groups.map(g=><option value={g.id}>{g.name} ({g.rows.length})</option>)}</select></label>
+  <label for="year">{t('年','Year')}<select id="year"><option value="">{t('すべて','All')}</option>{db.years.map(y=><option value={y.year}>{y.year}</option>)}</select></label>
+  <button type="reset" id="reset">{t('解除','Reset')}</button>
+</form>
+<div class="pub-status">
+  <p role="status" id="count">{db.total}{t('件',' entries')}</p>
+  <button type="button" id="selected" aria-pressed="false" hidden>{t('主要論文のみ','Selected only')}</button>
+</div>
+<div class="publication-list">
+  {db.groups.map(g=><section class="bibliography" id={g.id}>
+    <h2>{g.name} <span>{g.rows.length}</span></h2>
+    <ol class="plain">
+    {g.rows.map(r=><li class="work" id={'work-'+r.id} data-id={r.id} data-year={r.year} data-selected={r.featured||undefined}>
+      <time>{r.year}</time>
+      <div>
+        <h3>{r.url?<a href={r.url}>{r.title}</a>:r.title}</h3>
+        <p class="people">{r.authors.map((a,i)=><>{i?', ':''}{['Takato Horii','堀井 隆斗','堀井隆斗'].includes(a)?<strong>{a}</strong>:a}</>)}</p>
+        <p class="where">{r.venue}, {r.display} {r.award&&<strong>{r.award}</strong>}</p>
+        <div class="work-links">
+          {r.slug&&<a href={root+'publications/'+r.slug+'/'}>{t('論文概要','Abstract')}</a>}
+          {r.topics.map(t=><a href={root+'research/'+t.slug+'/'}>{t.title}</a>)}
+          {r.extra.map(l=><a href={l.url}>{l.label}</a>)}
+        </div>
+        <details class="bib"><summary>BibTeX</summary>
+          <button type="button" class="copy-bib" hidden>{t('コピー','Copy')}</button>
+          <pre>{r.bib}</pre>
+        </details>
+      </div>
+    </li>)}
+    </ol>
+  </section>)}
+</div>
+<span role="status" id="export-status"></span>
+<script is:inline defer src="/catalog.js"></script>

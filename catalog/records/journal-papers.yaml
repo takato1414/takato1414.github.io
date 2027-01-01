@@ -1,0 +1,799 @@
+# 原著論文
+
+- id: emotion-dynamics
+  byline_ja: 長井志江・寺澤悠理・堀井隆斗
+  year: 2027
+  authors:
+  - Yukie Nagai
+  - Yuri Terasawa
+  - Takato Horii
+  title: Emotion as dynamics in embodied predictive processing
+  venue: Current Opinion in Behavioral Sciences
+  details: Vol. 73, 101703, {year}.
+  doi: 10.1016/j.cobeha.2026.101703
+  visibility: both
+
+- id: journal-2026-002
+  year: 2026
+  authors:
+  - Tetsunari Inamura
+  - Takato Horii
+  - Shingo Shimoda
+  - Makoto Kureha
+  - Minoru Asada
+  title: 'Self-mirroring twins: reframing persuasive technology through adjustable self–other boundaries for metacognitive behavior change'
+  venue: Frontiers in Artificial Intelligence
+  details: Vol. 9, 1982916, {year}.
+  doi: 10.3389/frai.2026.1982916
+  visibility: both
+
+- id: journal-2026-003
+  year: 2026
+  authors:
+  - Gabriel Peixoto De Carvalho
+  - Fernanda Miyuki Yamada
+  - Hiroki Takahashi
+  - Tetsuya Sawanobori
+  - Takato Horii
+  title: Integrating Collision Feedback Into Vision-Language-Action Models for Safe Shared Space Operations
+  venue: IEEE Access
+  details: Vol. 14, pp. 186116-186130, {year}.
+  doi: 10.1109/ACCESS.2026.3756214
+  visibility: both
+
+- id: journal-2026-004
+  year: 2026
+  authors:
+  - Xiaoxu Feng
+  - Takato Horii
+  title: Offline World Model-Based Reinforcement Learning for Mobile Manipulation Behaviors
+  venue: IEEE Access
+  details: Vol. 14, pp. 173163-173179, {year}.
+  doi: 10.1109/ACCESS.2026.3748031
+  visibility: both
+
+- id: journal-2026-005
+  year: 2026
+  authors:
+  - Site Hu
+  - Takato Horii
+  title: 'SADP: Subgoal-Aware Diffusion Policy for Long-Horizon Manipulation Learned From Foundation Model Generated Demonstrations'
+  venue: IEEE Robotics and Automation Letters
+  details: Vol. 11, No. 11, pp. 13549-13556, {year}. [arXiv](https://arxiv.org/abs/2605.16871)
+  doi: 10.1109/LRA.2026.3742285
+  visibility: both
+
+- id: journal-2026-006
+  year: 2026
+  authors:
+  - Kento Kawaharazuka
+  - Shunki Itadera
+  - Kohei Honda
+  - Takato Horii
+  - Asako Kanezaki
+  - Taisuke Kobayashi
+  - Kenji Koide
+  - Shuhei Kurita
+  - Koshi Makihara
+  - Kazuki Miyazawa
+  - Masaki Murooka
+  - Yuki Onishi
+  - Satoshi Yagi
+  - Satoshi Yamamori
+  title: 'From Instruction to Inheritance: Scaling Robot Learning Through Knowledge Circulation'
+  venue: Advanced Intelligent Systems
+  details: Vol. 8, No. 12, e70564, {year}.
+  doi: 10.1002/aisy.70564
+  visibility: both
+
+- id: journal-2026-007
+  year: 2026
+  authors:
+  - Xiaoxu Feng
+  - Takato Horii
+  title: Distance-Aware World Model-based Reinforcement Learning for Mobile Manipulation Behaviors
+  venue: IEEE Access
+  details: Vol. 14, pp. 78614-78629, {year}.
+  doi: 10.1109/ACCESS.2026.3695694
+  visibility: both
+  topics:
+    mobile-manipulation-embodiment: 1
+
+- id: journal-2026-008
+  year: 2026
+  authors:
+  - Seiichi Yamamoto
+  - Hiroki Ishizuka
+  - Takumi Kawasetsu
+  - Koh Hosoda
+  - Takayuki Kameoka
+  - Kango Yanagida
+  - Takato Horii
+  - Yusuke Sakaue
+  - Sei Ikeda
+  - Osamu Oshiro
+  title: External Photoreflective Tactile Sensing Based on Surface Deformation Measurement
+  venue: IEEE Sensors Journal
+  details: Vol. 26, No. 11, pp. 17634-17646, {year}.
+  doi: 10.1109/JSEN.2026.3686632
+  visibility: both
+  topics:
+    soft-tactile-sensor: 1
+
+- id: locogpt2026
+  year: 2026
+  authors:
+  - Siddharth Padmanabhan
+  - Kazuki Miyazawa
+  - Takato Horii
+  title: 'LocoGPT: GPT-Based Multi-Humanoid-Task Policy for Humanoid Locomotion'
+  venue: IEEE Access
+  details: Vol. 14, pp. 20905-20915, {year}.
+  doi: 10.1109/ACCESS.2026.3661568
+  page:
+    date: '2026-01-01'
+    ja:
+      abstract: GPTベースのマルチヒューマノイドタスクポリシーを用いたヒューマノイドロコモーション手法。大規模言語モデルの汎用的な推論能力を活用し、多様な歩行タスクに対応する統一的なポリシーを実現した。
+      tags:
+      - ヒューマノイド
+      - GPT
+      - ロコモーション
+    en:
+      abstract: A humanoid locomotion approach based on a GPT-style multi-humanoid-task policy. Leveraging the general-purpose reasoning capabilities of large language models, the method realizes a unified policy that handles a wide range of locomotion tasks.
+      tags:
+      - Humanoid
+      - GPT
+      - Locomotion
+  visibility: both
+  topics:
+    humanoid-motion-foundation-model: 1
+
+- id: journal-2026-010
+  year: 2026
+  authors:
+  - 粕谷 美里
+  - 阿部 香澄
+  - 藤野 恭子
+  - 堀井 隆斗
+  title: 遠隔コミュニケーションにおける初期関係構築支援のための『実況遊び』手法の提案とツール開発
+  venue: 日本ロボット学会誌
+  details: オンライン, {year}.
+  url: https://www.rsj.or.jp/pub/jrsj/advpub/260219-05.html
+  visibility: ja
+  en:
+    title: Proposal and Tool Development of a 'Live-Commentary Play' Method to Support Initial Relationship-Building in Remote Communication
+    authors:
+    - Misato Kasuya
+    - Kasumi Abe
+    - Kyoko Fujino
+    - Takato Horii
+    venue: Journal of the Robotics Society of Japan
+    details: online advance publication, {year}.
+    translated: true
+  topics:
+    tele-communication-support-robot: 1
+
+- id: tarad2025
+  year: 2025
+  authors:
+  - Site Hu
+  - Takayuki Nagai
+  - Takato Horii
+  title: 'TARAD: Task-Aware Robot Affordance-Centric Diffusion Policy Learned From LLM-Generated Demonstrations'
+  venue: IEEE Robotics and Automation Letters
+  details: Vol. 10, No. 10, pp. 10122-10129, {year}.
+  doi: 10.1109/LRA.2025.3598998
+  page:
+    date: '2025-10-01'
+    ja:
+      abstract: タスクを意識したロボットアフォーダンス中心の拡散ポリシーを提案。ロボットのマニピュレーションタスクにおいて、アフォーダンスの概念を拡散モデルに統合することで、より適応的な行動生成を実現した。
+      tags:
+      - アフォーダンス
+      - 拡散ポリシー
+      - ロボット学習
+    en:
+      abstract: We propose a task-aware, robot-affordance-centric diffusion policy. By integrating the notion of affordances into a diffusion model, the proposed method enables more adaptive behavior generation for robot manipulation tasks.
+      tags:
+      - Affordance
+      - Diffusion Policy
+      - Robot Learning
+  featured: true
+  visibility: both
+  topics:
+    llm-autonomous-motion-learning: 1
+
+- id: journal-2025-012
+  year: 2025
+  authors:
+  - Tatsuya Daikoku
+  - Takato Horii
+  - Shigeto Yamawaki
+  title: Body Maps of Sound Pitch and relevant individual differences in Alexithymic trait and Depressive state
+  venue: BMC Psychology
+  details: '13(1): 547, {year}.'
+  doi: 10.1186/s40359-025-02900-z
+  visibility: both
+
+- id: journal-2025-013
+  year: 2025
+  authors:
+  - Haruka Asanuma
+  - Naoko Koide-Majima
+  - Ken Nakamura
+  - Takato Horii
+  - Shinji Nishimoto
+  - Masafumi Oizumi
+  title: Correspondence of high dimensional emotion structures elicited from video clips between humans and multimodal LLMs
+  venue: Scientific Reports
+  details: '15(1): 32175, {year}.'
+  doi: 10.1038/s41598-025-14961-6
+  visibility: both
+  topics:
+    emotion-structure-human-llm: 1
+
+- id: journal-2025-014
+  year: 2025
+  authors:
+  - Tadahiro Taniguchi
+  - Masafumi Oizumi
+  - Noburo Saji
+  - Takato Horii
+  - Naotsugu Tsuchiya
+  title: Constructive approach to bidirectional influence between qualia structure and language emergence
+  venue: Philosophy and the Mind Sciences
+  details: Vol. 6, {year}.
+  doi: 10.33735/phimisci.2025.11765
+  visibility: both
+  topics:
+    qualia-language-emergence: 1
+
+- id: journal-2025-015
+  year: 2025
+  authors:
+  - Tadahiro Taniguchi
+  - Yasushi Hirai
+  - Masahiro Suzuki
+  - Shingo Murata
+  - Takato Horii
+  - Kazutoshi Tanaka
+  title: 'System 0/1/2/3: Quad-Process Theory for Multi-timescale Embodied Collective Cognitive Systems'
+  venue: Artificial Life
+  details: 31(4), 465-496, {year}.
+  doi: 10.1162/artl.a.12
+  visibility: both
+  topics:
+    co-constructed-emotion: 3
+
+- id: creative-agents2025
+  year: 2025
+  authors:
+  - Naomi Imasato
+  - Kazuki Miyazawa
+  - Takayuki Nagai
+  - Takato Horii
+  title: 'Creative Agents: Simulating the Systems Model of Creativity With Generative Agents'
+  venue: IEEE Access
+  details: Vol. 13, pp. 157712-157729, {year}.
+  doi: 10.1109/ACCESS.2025.3606498
+  page:
+    date: '2025-03-01'
+    ja:
+      abstract: 生成エージェントを用いて創造性のシステムモデルをシミュレーションする研究。人間の創造的プロセスを計算論的に再現し、創造性がどのように発現するかを探究した。
+      tags:
+      - 創造性
+      - 生成エージェント
+    en:
+      abstract: This work simulates the systems model of creativity using generative agents. By computationally reproducing human creative processes, we explore how creativity emerges.
+      tags:
+      - Creativity
+      - Generative Agents
+  featured: true
+  visibility: both
+  topics:
+    creativity-systems-model-multiagent: 1
+
+- id: journal-2025-017
+  year: 2025
+  authors:
+  - Siddharth Padmanabhan
+  - Kazuki Miyazawa
+  - Takato Horii
+  - Takayuki Nagai
+  title: Data-Efficient Approach to Humanoid Control by Fine-Tuning a Pre-Trained GPT on Action Data
+  venue: IEEE Access
+  details: Vol. 13, pp. 83857-83866, {year}.
+  doi: 10.1109/ACCESS.2025.3568784
+  visibility: both
+  topics:
+    humanoid-motion-foundation-model: 2
+
+- id: data-driven-motion2025
+  year: 2025
+  authors:
+  - Gabriel Peixoto de Carvalho
+  - Tetsuya Sawanobori
+  - Takato Horii
+  title: 'Data-Driven Motion Planning: A Survey on Deep Neural Networks, Reinforcement Learning, and Large Language Model Approaches'
+  venue: IEEE Access
+  details: Vol. 13, pp. 52195-52245, {year}.
+  doi: 10.1109/ACCESS.2025.3552225
+  page:
+    date: '2025-01-01'
+    ja:
+      abstract: 深層ニューラルネットワーク、強化学習、大規模言語モデルを用いたデータ駆動型動作計画に関する包括的サーベイ論文。ロボットの動作計画における最新手法を体系的に整理し、今後の研究方向性を示した。
+      tags:
+      - サーベイ
+      - 動作計画
+      - 深層学習
+    en:
+      abstract: A comprehensive survey of data-driven motion planning using deep neural networks, reinforcement learning, and large language models. We systematically organize state-of-the-art methods for robot motion planning and outline future research directions.
+      tags:
+      - Survey
+      - Motion Planning
+      - Deep Learning
+  visibility: both
+  topics:
+    data-driven-motion-planning: 1
+
+- id: journal-2025-019
+  year: 2025
+  authors:
+  - Xiaoxu Feng
+  - Takato Horii
+  - Takayuki Nagai
+  title: Predictive Reachability for Embodiment Selection in Mobile Manipulation Behaviors
+  venue: IEEE Robotics and Automation Letters
+  details: Vol. 10, No. 3, pp. 2966-2973, {year}.
+  doi: 10.1109/LRA.2025.3539097
+  visibility: both
+  topics:
+    mobile-manipulation-embodiment: 2
+
+- id: journal-2025-020
+  year: 2025
+  authors:
+  - 堀井 隆斗
+  title: 身体的・社会的相互作用を通じた感情の構成的理解に向けて
+  venue: ベビーサイエンス
+  details: '24: 46-57, {year}.'
+  visibility: ja
+  en:
+    title: Toward Constructive Understanding of Emotion through Bodily and Social Interactions
+    authors:
+    - Takato Horii
+    venue: Baby Science
+    details: '24: 46-57, {year}.'
+    translated: true
+  topics:
+    active-inference-emotion-communication: 4
+    co-constructed-emotion: 4
+    tactile-emotion-development: 3
+
+- id: lip-llm2025
+  year: 2025
+  authors:
+  - Kazuma Obata
+  - Tatsuya Aoki
+  - Takato Horii
+  - Tadahiro Taniguchi
+  - Takayuki Nagai
+  title: 'LiP-LLM: Integrating Linear Programming and Dependency Graph With Large Language Models for Multi-Robot Task Planning'
+  venue: IEEE Robotics and Automation Letters
+  details: Vol. 10, No. 2, pp. 1122-1129, {year}.
+  doi: 10.1109/LRA.2024.3518105
+  page:
+    date: '2025-02-01'
+    ja:
+      abstract: 大規模言語モデル（LLM）と線形計画法・依存グラフを統合した、マルチロボットタスクプランニング手法を提案。LLMの自然言語理解能力と最適化手法を組み合わせることで、複雑なマルチロボット協調タスクの効率的な計画生成を実現した。
+      tags:
+      - LLM
+      - マルチロボット
+      - タスクプランニング
+    en:
+      abstract: We propose a multi-robot task planning method that integrates Large Language Models (LLMs) with linear programming and dependency graphs. By combining the natural-language understanding capabilities of LLMs with optimization techniques, the method efficiently generates plans for complex multi-robot cooperative tasks.
+      tags:
+      - LLM
+      - Multi-Robot
+      - Task Planning
+  featured: true
+  visibility: both
+  topics:
+    llm-multi-robot-coordination: 1
+
+- id: journal-2024-022
+  year: 2024
+  authors:
+  - Site Hu
+  - Takato Horii
+  - Takayuki Nagai
+  title: Adaptive and transparent decision-making in autonomous robots through graph-structured world models
+  venue: Advanced Robotics
+  details: 38(22), 1579-1599, {year}.
+  doi: 10.1080/01691864.2024.2415995
+  visibility: both
+  topics:
+    robot-explanation-generation: 1
+
+- id: journal-2024-023
+  year: 2024
+  authors:
+  - 柳田 栞吾
+  - 堀井 隆斗
+  title: 行動獲得と概念形成の相補学習モデルにおける把持反射の影響
+  venue: 日本ロボット学会誌
+  details: 42(5), 485-488, {year}.
+  doi: 10.7210/jrsj.42.485
+  visibility: ja
+  en:
+    title: Effect of Grasping Reflex on Complementary Learning Model of Action Acquisition and Concept Formation
+    authors:
+    - Kango Yanagida
+    - Takato Horii
+    venue: Journal of the Robotics Society of Japan
+    details: 42(5), 485-488, {year}.
+    translated: true
+  topics:
+    complementary-action-concept-curiosity: 1
+
+- id: journal-2023-024
+  year: 2023
+  authors:
+  - Yuki Hashimoto
+  - Hiroki Ishizuka
+  - Takumi Kawasetsu
+  - Takato Horii
+  - Sei Ikeda
+  - Osamu Oshiro
+  title: Selective Voltage Application to Connected Loads Using Soft Matter Computer Based on Conductive Droplet Interval Design
+  venue: IEEE Robotics and Automation Letters
+  details: 8(3), 1747-1754, March {year}.
+  doi: 10.1109/LRA.2023.3242171
+  visibility: both
+  topics:
+    soft-tactile-sensor: 2
+
+- id: journal-2022-025
+  year: 2022
+  authors:
+  - Masahiro Kawakami
+  - Masaru Kojima
+  - Yuma Masuda
+  - Yasushi Mae
+  - Takato Horii
+  - Takayuki Nagai
+  - Masaki Nakahata
+  - Shinji Sakai
+  - Tatsuo Arai
+  title: Automated Microhand System for Measuring Cell Stiffness By Using Two Plate End-Effectors
+  venue: IEEE Robotics and Automation Letters
+  details: Vol. 7, No. 2, pp. 2385-2390, {year}.
+  doi: 10.1109/LRA.2022.3143296
+  visibility: both
+
+- id: journal-2022-026
+  year: 2022
+  authors:
+  - 淺香 智輝
+  - 堀井 隆斗
+  - 長井 隆行
+  title: 主観及び客観視点でロボットを操作できるVR模倣学習支援システムの提案
+  venue: 日本ロボット学会誌
+  details: 40(8), 721-724, {year}.
+  doi: 10.7210/jrsj.40.721
+  visibility: ja
+
+- id: journal-2022-027
+  year: 2022
+  authors:
+  - 原田 悠斗
+  - 青木 達哉
+  - 堀井 隆斗
+  - 長井 隆行
+  title: ホームロボットによる物体姿勢推定のための仮想空間での推論に基づく視点計画
+  venue: 日本ロボット学会誌
+  details: 40(4), 335-338, {year}.
+  doi: 10.7210/jrsj.40.335
+  visibility: ja
+
+- id: journal-2022-028
+  year: 2022
+  authors:
+  - 境 辰也
+  - 堀井 隆斗
+  - 長井 隆行
+  title: Graph2vecを用いた世界モデルの分散表現獲得と他者世界モデルの推定
+  venue: 日本ロボット学会誌
+  details: 40(2), 166-169, {year}.
+  doi: 10.7210/jrsj.40.166
+  visibility: ja
+  en:
+    title: Acquisition of Distributed Representations of World Models Using Graph2vec and Estimation of Others' World Models
+    authors:
+    - Tatsuya Sakai
+    - Takato Horii
+    - Takayuki Nagai
+    venue: Journal of the Robotics Society of Japan
+    details: 40(2), 166-169, {year}.
+    translated: true
+  topics:
+    robot-explanation-generation: 3
+
+- id: horii2021frontiers
+  year: 2021
+  authors:
+  - Takato Horii
+  - Yukie Nagai
+  title: Active Inference through Energy Minimization in Multimodal Affective Human-Robot Interaction
+  venue: Frontiers in Robotics and AI
+  details: Vol. 8, 684401, {year}.
+  doi: 10.3389/frobt.2021.684401
+  page:
+    date: '2021-07-01'
+    ja:
+      abstract: 能動的推論のフレームワークに基づき、マルチモーダルな情動的ヒューマンロボットインタラクションにおけるエネルギー最小化アプローチを提案。ロボットが感情的な信号を能動的に推論・応答するメカニズムを実現した。
+      tags:
+      - 能動的推論
+      - HRI
+      - 感情
+    en:
+      abstract: Based on the framework of active inference, we propose an energy-minimization approach to multimodal affective human-robot interaction. The proposed mechanism enables a robot to actively infer and respond to emotional signals.
+      tags:
+      - Active Inference
+      - HRI
+      - Emotion
+  featured: true
+  visibility: both
+  topics:
+    active-inference-emotion-communication: 1
+
+- id: journal-2021-030
+  year: 2021
+  authors:
+  - Taiga Sano
+  - Takato Horii
+  - Kasumi Abe
+  - Takayuki Nagai
+  title: Temperament Estimation of Toddlers from Child-Robot Interaction with Explainable Artificial Intelligence
+  venue: Advanced Robotics
+  details: 35(17), 1068-1077, {year}.
+  doi: 10.1080/01691864.2021.1955001
+  visibility: both
+  topics:
+    toddler-temperament-estimation: 1
+
+- id: horii2021advrob
+  year: 2021
+  authors:
+  - Tatsuya Sakai
+  - Kazuki Miyazawa
+  - Takato Horii
+  - Takayuki Nagai
+  title: A Framework of Explanation Generation toward Reliable Autonomous Robots
+  venue: Advanced Robotics
+  details: 35(17), 1054-1067, {year}.
+  doi: 10.1080/01691864.2021.1946422
+  page:
+    date: '2021-10-01'
+    ja:
+      abstract: 自律ロボットの信頼性向上を目指した説明生成フレームワークの提案。ロボットの意思決定プロセスを人間にわかりやすく説明することで、人間とロボットの信頼関係を構築するアプローチを開発した。
+      tags:
+      - 説明生成
+      - 自律ロボット
+    en:
+      abstract: We propose a framework for explanation generation that aims to improve the reliability of autonomous robots. By presenting the decision-making process in a human-understandable form, the proposed approach helps to build trust between humans and robots.
+      tags:
+      - Explanation Generation
+      - Autonomous Robots
+  visibility: both
+  topics:
+    robot-explanation-generation: 2
+
+- id: journal-2021-032
+  year: 2021
+  authors:
+  - 三木 晴子
+  - 阿部 香澄
+  - 堀井 隆斗
+  - 長井 隆行
+  title: 遠隔保育ロボットを用いたToddler層乳幼児の言語発達支援システムの提案
+  venue: 日本ロボット学会誌
+  details: 39(2), 185-188, {year}.
+  doi: 10.7210/jrsj.39.185
+  visibility: ja
+  en:
+    title: Proposal of a Toddler-Stage Language-Development Support System Using a Remote Childcare Robot
+    authors:
+    - Haruko Miki
+    - Kasumi Abe
+    - Takato Horii
+    - Takayuki Nagai
+    venue: Journal of the Robotics Society of Japan
+    details: 39(2), 185-188, {year}.
+    translated: true
+  topics:
+    tele-communication-support-robot: 2
+
+- id: journal-2020-033
+  year: 2020
+  authors:
+  - Shota Hamaguchi
+  - Takumi Kawasetsu
+  - Takato Horii
+  - Hisashi Ishihara
+  - Ryuma Niiyama
+  - Koh Hosoda
+  - Minoru Asada
+  title: Soft Inductive Tactile Sensor Using Flow-Channel Enclosing Liquid Metal
+  venue: IEEE Robotics and Automation Letters
+  details: 5(3), 4028-4034, April {year}.
+  doi: 10.1109/LRA.2020.2985573
+  visibility: both
+  topics:
+    soft-tactile-sensor: 3
+
+- id: journal-2020-034
+  year: 2020
+  authors:
+  - Akihiro Eguchi
+  - Takato Horii
+  - Takayuki Nagai
+  - Ryota Kanai
+  - Masafumi Oizumi
+  title: An Information Theoretic Approach to Reveal the Formation of Shared Representations
+  venue: Frontiers in Computational Neuroscience
+  details: Vol. 14, 1, {year}.
+  doi: 10.3389/fncom.2020.00001
+  visibility: both
+  topics:
+    information-theoretic-shared-representation: 1
+
+- id: journal-2020-035
+  year: 2020
+  authors:
+  - Tadahiro Taniguchi
+  - Tomoaki Nakamura
+  - Masahiro Suzuki
+  - Ryo Kuniyasu
+  - Kaede Hayashi
+  - Akira Taniguchi
+  - Takato Horii
+  - Takayuki Nagai
+  title: 'Neuro-SERKET: Development of Integrative Cognitive System Through the Composition of Deep Probabilistic Generative Models'
+  venue: New Generation Computing
+  details: Vol. 38, No. 1, pp. 23-48, {year}.
+  doi: 10.1007/s00354-019-00084-w
+  visibility: both
+
+- id: journal-2019-036
+  year: 2019
+  authors:
+  - Kazuki Miyazawa
+  - Takato Horii
+  - Tatsuya Aoki
+  - Takayuki Nagai
+  title: Integrated Cognitive Architecture for Robot Learning of Action and Language
+  venue: Frontiers in Robotics and AI
+  details: November {year}.
+  doi: 10.3389/frobt.2019.00131
+  visibility: both
+  topics:
+    multimodal-language-action-concept: 1
+
+- id: horii2018tcds
+  year: 2018
+  authors:
+  - Takato Horii
+  - Yukie Nagai
+  - Minoru Asada
+  title: Modeling Development of Multimodal Emotion Perception Guided by Tactile Dominance and Perceptual Improvement
+  venue: IEEE Transactions on Cognitive and Developmental Systems
+  details: Vol. 10, No. 3, pp. 762-775, {year}.
+  doi: 10.1109/TCDS.2018.2809434
+  page:
+    date: '2018-09-01'
+    ja:
+      abstract: 本研究では、マルチモーダル知覚（視覚・聴覚・触覚）を通じた感情知覚の発達を、触覚優位性と知覚改善のメカニズムによりモデル化した。乳児の感情発達過程を計算論的に再現し、触覚が感情知覚の発達を導く役割を持つことを示した。
+      tags:
+      - 感情発達
+      - マルチモーダル知覚
+      - 触覚優位性
+    en:
+      abstract: This work computationally models how multimodal emotion perception (vision, audition, and touch) develops by leveraging tactile dominance and perceptual improvement. We reproduce the developmental trajectory of infant emotion perception and show that tactile signals play a leading role in guiding the development of emotion perception.
+      tags:
+      - Emotional Development
+      - Multimodal Perception
+      - Tactile Dominance
+  featured: true
+  visibility: both
+  topics:
+    tactile-emotion-development: 1
+
+- id: journal-2018-038
+  year: 2018
+  authors:
+  - Takumi Kawasetsu
+  - Takato Horii
+  - Hisashi Ishihara
+  - Minoru Asada
+  title: Flexible Tri-Axis Tactile Sensor Using Spiral Inductor and Magnetorheological Elastomer
+  venue: IEEE Sensors Journal
+  details: 18(14), 5834-5841, June {year}.
+  doi: 10.1109/JSEN.2018.2844194
+  visibility: both
+  topics:
+    soft-tactile-sensor: 4
+
+- id: journal-2018-039
+  year: 2018
+  authors:
+  - Takumi Kawasetsu
+  - Takato Horii
+  - Hisashi Ishihara
+  - Minoru Asada
+  title: Mexican-Hat-Like Response in a Flexible Tactile Sensor Using a Magnetorheological Elastomer
+  venue: Sensors
+  details: 18(2), 587, February {year}.
+  doi: 10.3390/s18020587
+  visibility: both
+
+- id: journal-2016-040
+  year: 2016
+  authors:
+  - Takato Horii
+  - Yukie Nagai
+  - Minoru Asada
+  title: Imitation of human expressions based on emotion estimation by mental simulation
+  venue: Paladyn, Journal of Behavioral Robotics
+  details: 7(1), 40-54, December {year}.
+  doi: 10.1515/pjbr-2016-0004
+  visibility: both
+  topics:
+    active-inference-emotion-communication: 2
+
+- id: journal-2016-041
+  year: 2016
+  authors:
+  - 川節 拓実
+  - 堀井 隆斗
+  - 石原 尚
+  - 浅田 稔
+  title: 磁性・非磁性エラストマを積層した磁気式触覚センサの基礎特性解析
+  venue: 日本AEM学会誌
+  details: 24(3), 204-209, {year}.
+  url: https://www.jstage.jst.go.jp/article/jsaem/24/3/24_204/_article/-char/ja
+  visibility: ja
+
+- id: journal-2014-042
+  year: 2014
+  authors:
+  - Nobutsuna Endo
+  - Tomohiro Kojima
+  - Yuki Sasamoto
+  - Hisashi Ishihara
+  - Takato Horii
+  - Minoru Asada
+  title: Design of an Articulation Mechanism for an Infant-like Vocal Robot 'Lingua'
+  venue: Biomimetic and Biohybrid Systems Living Machines 2014
+  details: LNCS vol. 8608, 389-391, July {year}.
+  doi: 10.1007/978-3-319-09435-9_39
+  visibility: both
+  en:
+    venue: Biomimetic and Biohybrid Systems – Living Machines 2014
+
+- id: journal-2013-043
+  year: 2013
+  authors:
+  - Yuji Kawai
+  - Jihoon Park
+  - Takato Horii
+  - Yuji Oshima
+  - Kazuaki Tanaka
+  - Hiroki Mori
+  - Yukie Nagai
+  - Takashi Takuma
+  - Minoru Asada
+  title: Throwing Skill Optimization through Synchronization and Desynchronization of Degree of Freedom
+  venue: 'RoboCup 2012: Robot Soccer World Cup XVI'
+  details: LNCS vol. 7500, 178-189, November {year}.
+  doi: 10.1007/978-3-642-39250-4_17
+  visibility: both

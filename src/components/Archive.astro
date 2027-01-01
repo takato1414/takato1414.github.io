@@ -1,0 +1,28 @@
+---
+const {db,root,ja}=Astro.props;
+const recent=db.years.filter(y=>y.year<=new Date().getFullYear()).slice(0,6).reverse();
+const max=Math.max(...recent.map(r=>r.count));
+---
+<section class="archive" id="papers">
+  <div>
+    <div class="heading"><h2>{ja?'研究業績':'Publications'}</h2>
+      <a href={root+'publications/'}>{ja?'全'+db.total+'件を見る':'View all '+db.total} →</a>
+    </div>
+    <div class="chart" aria-label={ja?'年ごとの掲載件数':'Entries by year'}>
+      {recent.map(({year,count})=><a href={root+'publications/?year='+year}>
+        <span>{count}<span class="visually-hidden">{ja?'件、対象年は':' entries in '}</span></span><svg viewBox="0 0 32 64" width="32" height="64" aria-hidden="true">
+          <rect x="0" y={64-count*64/max} width="32" height={count*64/max} rx="2" fill="currentColor"/>
+        </svg><time>{year}</time></a>)}
+    </div>
+    <p class="source">{ja?'論文・著書・講演・学会発表などの掲載件数。年を選ぶと、その年の一覧が開きます。':'Counts include papers, books and presentations. Select a year to view the entries.'}</p>
+    <a class="cvlink" href={'/exports/cv-'+(ja?'ja':'en')+'.html'}>{ja?'経歴・業績を印刷':'Printable CV'} ↗</a>
+  </div>
+  <div>
+    <div class="heading"><h2>{ja?'主要論文':'Selected papers'}</h2><a href={root+'publications/?featured=1'}>{ja?'一覧':'Browse'} →</a></div>
+    <ol class="plain selections">
+      {db.selected.map(r=><li><a href={r.slug?root+'publications/'+r.slug+'/':r.url||root+'publications/#work-'+r.id}>
+        <strong>{r.title}</strong><small>{r.venue} · {r.year}</small>
+      </a></li>)}
+    </ol>
+  </div>
+</section>

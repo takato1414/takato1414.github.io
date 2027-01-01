@@ -67,3 +67,11 @@ Desktop.ini
 
 *.log
 npm-debug.log*
+
+# Catalog build outputs
+/generated/
+/data/library.json
+/static/exports/
+/.astro/
+/dist/
+/.venv/

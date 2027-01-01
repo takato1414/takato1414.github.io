@@ -1,0 +1,27 @@
+---
+import { marked } from 'marked';
+import Funding from './Funding.astro';
+const {data,me,ja}=Astro.props;
+const t=(j,e)=>ja?j:e;
+const anchors=[['experience',t('職歴','Appointments')],['education',t('学歴','Education')],['funding',t('競争的資金','Funding')],['awards',t('受賞歴','Awards')]];
+const date=d=>String(d).slice(0,7).replace('-','.');
+---
+<div id="section-resume-experience" class="bio">
+  <p>{me.bio}</p>
+  <div class="inline">{me.research_groups.map(g=><a href={g.url}>{g.name} {g.sub} ↗</a>)}</div>
+  <nav class="inline">{anchors.map(([key,title])=><a href={'#'+key}>{title}</a>)}</nav>
+  <a href={'/exports/cv-'+(ja?'ja':'en')+'.html'}>{t('経歴・研究業績の印刷用ページ','Printable CV and publications')}</a>
+</div>
+{anchors.slice(0,2).map(([key,title])=><section id={key}>
+  <h2>{title}</h2>
+  <ol class="plain timeline">
+  {me[key].map(a=><li>
+    <time>{date(a.start)} – {a.end?date(a.end):t('現在','Present')}</time>
+    <div><h3>{a.role||a.degree}</h3><p>{a.org||a.institution}</p>
+    {a.awarded&&<p>{a.award_name} · {date(a.awarded)} <a href={a.thesis}>{t('博士論文','Doctoral thesis')}</a></p>}
+    {a.summary&&<small>{a.summary}</small>}</div>
+  </li>)}
+  </ol>
+</section>)}
+<section id="funding"><h2>{anchors[2][1]}</h2><Funding items={data.funding} ja={ja}/></section>
+<section id="awards" class="prose"><h2>{anchors[3][1]}</h2><Fragment set:html={marked.parse(data.sections.find(x=>x.id==='awards').content.text)}/></section>

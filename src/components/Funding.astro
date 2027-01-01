@@ -1,0 +1,13 @@
+---
+import {marked} from 'marked';
+const {items=[],ja}=Astro.props;
+---
+<ul class="plain funding">
+{items.map(f=><li>
+  <small>{f.period}</small>
+  <h3>{f.url?<a href={f.url}>{f.title}</a>:f.title}</h3>
+  <p>{[f.agency,f.scheme,f.number].filter(Boolean).join(' · ')}</p>
+  <p>{f.role}{f.pi&&' · '+(ja?'研究代表者 ':'PI ')+f.pi} {f.pi_org&&'('+f.pi_org+')'}</p>
+  {f.note&&<small set:html={marked.parseInline(f.note)} />}
+</li>)}
+</ul>
