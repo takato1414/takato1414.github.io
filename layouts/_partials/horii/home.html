@@ -10,7 +10,7 @@
       <a class="cta" href="{{ "research/" | relLangURL }}">{{ cond $ja "研究テーマを見る" "Explore research" }}{{ partial "horii/icon.html" "arrow" }}</a>
       <a class="more profile-link" href="{{ "experience/" | relLangURL }}">{{ cond $ja "プロフィール" "Profile" }}{{ partial "horii/icon.html" "arrow" }}</a>
     </div>
-    <a class="more small-contact" href="{{ "collaboration/" | relLangURL }}">{{ partial "horii/icon.html" "mail" }}{{ cond $ja "共同研究のご相談" "Research collaborations" }}</a>
+    <a class="more small-contact" href="{{ "collaboration/" | relLangURL }}">{{ partial "horii/icon.html" "mail" }}{{ cond $ja "共同研究" "Research collaborations" }}</a>
   </div>
   <figure class="feature">
     {{ partial "horii/img.html" (dict "img" ($talk.Resources.GetMatch "featured.*") "width" 1460 "eager" true "alt" (cond $ja "ニューヨーク大学でロボットの作業分担の仕組みを解説する堀井隆斗" "Takato Horii presenting multi-robot planning at NYU")) }}
@@ -18,7 +18,7 @@
   </figure>
 </div>
 <div class="tint" id="research"><section class="wrap block">
-  {{ partial "horii/heading.html" (dict "label" (cond $ja "Research" "Selected work") "title" (cond $ja "研究のハイライト" "Research highlights") "url" ("research/" | relLangURL) "link" (cond $ja "すべての研究テーマ" "All research")) }}
+  {{ partial "horii/heading.html" (dict "label" (cond $ja "Research" "Selected work") "title" (cond $ja "研究紹介" "Research highlights") "url" ("research/" | relLangURL) "link" (cond $ja "すべての研究テーマ" "All research")) }}
   {{ partial "horii/cases.html" . }}
 </section></div>
 <section class="wrap block" id="news">

@@ -4,7 +4,7 @@ date: 2022-10-24
 description: Takato Horii studies how emotions develop and how robots learn from people at The University of Osaka. Explore his research, publications and collaborative projects.
 position: Associate Professor, The University of Osaka
 field: Cognitive developmental robotics and robot learning
-intro: How does touch shape an infant’s emotions? How can a robot learn a skill by watching a person? I use computational models and experiments with robots to study how we learn through our bodies.
+intro: I use robots and computational models to study how human emotions and communication develop. I also work on robots that learn skills from people and coordinate their actions with humans and other robots.
 lecture: Discussing multi-robot coordination at NYU
 cases:
   - image: seated

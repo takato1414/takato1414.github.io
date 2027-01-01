@@ -1,15 +1,15 @@
 ---
 title: Research collaborations
 description: Contact Takato Horii about collaborating on robot learning, multi-robot coordination or human–robot interaction.
-lead: Tell me about a task that is difficult in practice or a question you would like to test. We can start by defining the research question and discussing what a useful experiment would look like.
+lead: If you are interested in collaborating, please email me. We can discuss possible topics even if you do not yet have a specific project in mind.
 topics:
-  - title: Teaching a robot a skill
-    text: Where should a robot grasp an object, and when should it let go? We study how to learn from demonstrations and how a person can correct the part of a motion that tends to fail.
-    links: [research/llm-autonomous-motion-learning, projects/shipyard-ai-cobot]
-  - title: Coordinating several robots
-    text: Some actions can happen in parallel. Others depend on earlier steps. We study how to turn instructions into a plan that accounts for these dependencies and each robot’s abilities.
+  - title: Learning from human demonstrations
+    text: We study how robots learn a sequence of movements by watching a person perform a task. When one step fails, we look at how a person can demonstrate just that step again.
+    links: [research/humanoid-teleoperation-data-collection, projects/shipyard-ai-cobot]
+  - title: Dividing work among robots
+    text: Given an instruction such as “clear the table,” we plan which robot does what and in what order. The plan accounts for what each robot can do and which steps depend on others.
     links: [research/llm-multi-robot-coordination, publications/lip-llm2025]
-  - title: Understanding how touch and timing feel
-    text: A touch can feel different from one person or situation to the next. We study how changes in a robot’s movements and responses affect what people feel and do.
+  - title: Individual differences in social touch
+    text: Some people enjoy having their hand held or their arm stroked more than others. We study how these experiences vary with the type of touch and who provides it, including whether it comes from a person or a robot.
     links: [projects/social-touch, research/tactile-emotion-development]
 ---

@@ -4,9 +4,9 @@
   <div class="wrap">
     {{ if not (eq .RelPermalink ("collaboration/" | relLangURL)) }}
       <div class="invite">
-        <div><h2>{{ cond $ja "共同研究のご相談" "Research collaborations" }}</h2>
-        <p>{{ cond $ja "現場で難しい作業や、実験で確かめたい問いをお聞かせください。" "Tell me about a practical challenge or a question you would like to test." }}</p></div>
-        <a class="cta" href="{{ "collaboration/" | relLangURL }}">{{ cond $ja "相談の進め方と連絡先" "How to get in touch" }}{{ partial "horii/icon.html" "arrow" }}</a>
+        <div><h2>{{ cond $ja "共同研究について" "Research collaborations" }}</h2>
+        <p>{{ cond $ja "共同研究にご関心のある方は、堀井までご連絡ください。" "Please email me if you are interested in working together." }}</p></div>
+        <a class="cta" href="{{ "collaboration/" | relLangURL }}">{{ cond $ja "研究内容と連絡先" "Research areas and contact" }}{{ partial "horii/icon.html" "arrow" }}</a>
       </div>
     {{ end }}
     <div class="foot-links">

@@ -10,7 +10,7 @@ sections:
   - block: collection
     content:
       title: Research Themes
-      text: How can a robot decide what to do after watching a person perform a task? And what can building robots with human-like bodies and senses tell us about our own emotions?
+      text: I study how people develop emotions and learn to communicate through interactions with others. I use robots to investigate these processes and draw on human development to design learning algorithms for robots.
       filters:
         tag: research-theme
     design:

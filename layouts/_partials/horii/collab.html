@@ -2,7 +2,7 @@
 {{ $address := strings.TrimPrefix "mailto:" (index hugo.Data.authors.me.links 0).url }}
 <div class="grid split">
   <section class="topics">
-    <h2>{{ cond $ja "ご相談の例" "Examples of research questions" }}</h2>
+    <h2>{{ cond $ja "研究テーマの例" "Research areas" }}</h2>
     {{ range .Params.topics }}
       <div class="topic-row">
         <h3>{{ .title }}</h3><p>{{ .text }}</p>
@@ -13,15 +13,11 @@
     {{ end }}
   </section>
   <aside class="contact">
-    <h2>{{ cond $ja "お問い合わせ" "Get in touch" }}</h2>
-    <p>{{ cond $ja "初めのメールでは、次の3点をわかる範囲でお知らせください。" "For a first conversation, it helps to know the following." }}</p>
-    <ul>
-      <li>{{ cond $ja "ご所属とお名前" "Your name and organization" }}</li>
-      <li>{{ cond $ja "対象となる作業や、確かめたいこと" "The task or question you have in mind" }}</li>
-      <li>{{ cond $ja "ご希望の時期や実験環境" "Your timeline and available equipment" }}</li>
-    </ul>
-    <p class="meta">{{ cond $ja "初回は、機密情報を含まない概要だけで結構です。" "Please keep your initial outline free of confidential information." }}</p>
-    <a class="cta" href="mailto:{{ $address }}?subject={{ cond $ja "共同研究のご相談" "Research collaboration" }}">{{ partial "horii/icon.html" "mail" }}{{ cond $ja "堀井にメールを書く" "Email Takato Horii" }}</a>
+    <h2>{{ cond $ja "連絡先" "Contact" }}</h2>
+    <p>{{ cond $ja "堀井 隆斗" "Takato Horii" }}<br>{{ site.Home.Params.position }}</p>
+    <p>{{ cond $ja "ご所属とお名前、ご関心のある研究内容を簡単にお書きください。" "Please include your name, affiliation and a short description of your research interests." }}</p>
+    <p class="meta">{{ cond $ja "機密情報はメールに記載しないようお願いします。" "Please omit confidential details from your initial message." }}</p>
+    <a class="cta" href="mailto:{{ $address }}?subject={{ cond $ja "共同研究のご相談" "Research collaboration" }}">{{ partial "horii/icon.html" "mail" }}{{ cond $ja "メールを作成" "Write an email" }}</a>
     <p class="email">{{ $address }}</p>
     <button type="button" id="copy" class="more" hidden>{{ cond $ja "アドレスをコピー" "Copy address" }}</button>
     <p id="copy-result" role="status" class="meta"></p>

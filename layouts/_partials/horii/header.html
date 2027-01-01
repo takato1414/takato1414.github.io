@@ -21,12 +21,12 @@
         {{ $active := or (eq $.RelPermalink .URL) (and (ne $.Section "") (eq .Page.Section $.Section)) (and (eq $.Section "completed-projects") (eq .Page.Section "projects")) }}
         <a href="{{ .URL }}"{{ if $active }} aria-current="{{ if eq $.RelPermalink .URL }}page{{ else }}true{{ end }}"{{ end }}>{{ .Name }}</a>
       {{ end }}
-      <a class="mobile-contact" href="{{ "collaboration/" | relLangURL }}">{{ cond $ja "共同研究のご相談" "Collaboration" }}</a>
+      <a class="mobile-contact" href="{{ "collaboration/" | relLangURL }}">{{ cond $ja "共同研究" "Collaboration" }}</a>
     </nav>
     <div class="tools">
       <button type="button" id="open-search" class="bare" hidden aria-label="{{ cond $ja "サイト内を検索" "Search site" }}" aria-haspopup="dialog">{{ partial "horii/icon.html" "find" }}</button>
       <a class="language" lang="{{ $lang }}" hreflang="{{ $lang }}" href="{{ $to }}" aria-label="{{ if $ja }}EN · {{ end }}{{ $label }}" title="{{ $label }}">{{ cond $ja "EN" "日本語" }}</a>
-      <a class="cta compact" href="{{ "collaboration/" | relLangURL }}">{{ partial "horii/icon.html" "mail" }}{{ cond $ja "共同研究のご相談" "Collaborate" }}</a>
+      <a class="cta compact" href="{{ "collaboration/" | relLangURL }}">{{ partial "horii/icon.html" "mail" }}{{ cond $ja "共同研究" "Collaborate" }}</a>
       <button class="bare toggle" hidden type="button" aria-controls="nav" aria-expanded="false" aria-label="{{ cond $ja "メニュー" "Menu" }}">{{ partial "horii/icon.html" "menu" }}{{ partial "horii/icon.html" "close" }}</button>
     </div>
   </div>
