@@ -1,35 +1,48 @@
 {{ $ja := eq site.Language.Lang "ja" }}
-{{ $talk := site.GetPage "/blog/nyu-creo-seminar2026-talk" }}
-<div class="wrap hero grid" id="section-resume-biography-3">
-  <div class="intro" id="section-markdown">
-    <p class="field">{{ .Params.field }}</p>
+{{ $me := partial "horii/identity.html" . }}
+<section class="wrap grid folio" id="section-resume-biography-3">
+  <div class="portrait">{{ partial "horii/img.html" (dict "img" (resources.Get "media/authors/me.jpg") "alt" $me.name.display "width" 400 "sizes" "16rem" "eager" true) }}</div>
+  <div class="signature" id="section-markdown">
     <h1>{{ cond $ja "堀井 隆斗" "Takato Horii" }}</h1>
+    <span lang="{{ cond $ja "en" "ja" }}">{{ cond $ja "Takato Horii" "堀井 隆斗" }}</span>
     <p class="position">{{ .Params.position }}</p>
+  </div>
+  <div class="statement">
+    <p class="field">{{ .Params.field }}</p>
     <p class="lead">{{ .Params.intro }}</p>
     <div class="actions">
-      <a class="cta" href="{{ "research/" | relLangURL }}">{{ cond $ja "研究テーマを見る" "Explore research" }}{{ partial "horii/icon.html" "arrow" }}</a>
-      <a class="more profile-link" href="{{ "experience/" | relLangURL }}">{{ cond $ja "プロフィール" "Profile" }}{{ partial "horii/icon.html" "arrow" }}</a>
+      <a class="more" href="{{ "experience/" | relLangURL }}">{{ cond $ja "経歴・受賞歴" "Profile and awards" }}{{ partial "horii/icon.html" "arrow" }}</a>
+      <a class="more" href="{{ "collaboration/" | relLangURL }}">{{ cond $ja "共同研究について" "Collaborations" }}{{ partial "horii/icon.html" "arrow" }}</a>
     </div>
-    <a class="more small-contact" href="{{ "collaboration/" | relLangURL }}">{{ partial "horii/icon.html" "mail" }}{{ cond $ja "共同研究" "Research collaborations" }}</a>
   </div>
-  <figure class="feature">
-    {{ partial "horii/img.html" (dict "img" ($talk.Resources.GetMatch "featured.*") "width" 1460 "eager" true "alt" (cond $ja "ニューヨーク大学でロボットの作業分担の仕組みを解説する堀井隆斗" "Takato Horii presenting multi-robot planning at NYU")) }}
-    <figcaption><a href="{{ $talk.RelPermalink }}"><span>{{ .Params.lecture }}</span><time datetime="2026-10-02">2026.10</time>{{ partial "horii/icon.html" "arrow" }}</a></figcaption>
-  </figure>
-</div>
-<div class="tint" id="research"><section class="wrap block">
-  {{ partial "horii/heading.html" (dict "label" (cond $ja "Research" "Selected work") "title" (cond $ja "研究紹介" "Research highlights") "url" ("research/" | relLangURL) "link" (cond $ja "すべての研究テーマ" "All research")) }}
-  {{ partial "horii/cases.html" . }}
-</section></div>
-<section class="wrap block" id="news">
+  <aside class="connections" aria-label="{{ cond $ja "所属と研究者情報" "Labs and academic profiles" }}">
+    <h2>{{ cond $ja "所属研究室" "Research groups" }}</h2>
+    {{ range $me.research_groups }}
+    <a href="{{ .url }}">{{ .name }}{{ partial "horii/icon.html" "out" }}<span class="meta">{{ .org }} {{ .sub }}</span></a>
+    {{ end }}
+    <div>
+      <a href="https://researchmap.jp/t-horii" lang="en">researchmap{{ partial "horii/icon.html" "out" }}</a>
+      {{ range $me.links }}{{ if eq .icon "academicons/google-scholar" }}
+      <a href="{{ .url }}" lang="en">Google Scholar{{ partial "horii/icon.html" "out" }}</a>
+      {{ end }}{{ end }}
+    </div>
+  </aside>
+</section>
+<div class="wrap grid columns">
+  <section class="digest" id="research">
+    {{ partial "horii/heading.html" (dict "label" "Research" "title" (cond $ja "研究紹介" "Research highlights") "url" ("research/" | relLangURL) "link" (cond $ja "研究テーマ一覧" "All research")) }}
+    {{ partial "horii/cases.html" . }}
+  </section>
+  <section class="digest" id="news">
   {{ partial "horii/heading.html" (dict "label" (cond $ja "News" "Updates") "title" (cond $ja "お知らせ" "Latest news") "url" ("blog/" | relLangURL) "link" (cond $ja "お知らせ一覧" "All news")) }}
   {{ partial "horii/news.html" (first 4 (where site.RegularPages "Section" "blog").ByDate.Reverse) }}
+</section>
+</div>
+<section class="wrap block divide" id="papers">
+  {{ partial "horii/heading.html" (dict "label" (cond $ja "Selected publications" "Research articles") "title" (cond $ja "主要論文" "Selected publications") "url" ("publications/" | relLangURL) "link" (cond $ja "研究業績一覧" "All publications")) }}
+  {{ partial "horii/papers.html" (where (where site.RegularPages "Section" "publications") "Params.featured" true).ByDate.Reverse }}
 </section>
 <section class="wrap block divide" id="projects">
   {{ partial "horii/heading.html" (dict "label" (cond $ja "Projects" "In progress") "title" (cond $ja "研究プロジェクト" "Research projects") "url" ("projects/" | relLangURL) "link" (cond $ja "プロジェクト一覧" "All projects")) }}
   {{ partial "horii/rows.html" (dict "top" false "pages" (slice (site.GetPage "/projects/shipyard-ai-cobot") (site.GetPage "/projects/social-touch") (site.GetPage "/projects/moonshot-cybernetic-avatar"))) }}
-</section>
-<section class="wrap block divide" id="papers">
-  {{ partial "horii/heading.html" (dict "label" (cond $ja "Selected publications" "Research articles") "title" (cond $ja "主要論文" "Selected publications") "url" ("publications/" | relLangURL) "link" (cond $ja "研究業績一覧" "All publications")) }}
-  {{ partial "horii/papers.html" (where (where site.RegularPages "Section" "publications") "Params.featured" true).ByDate.Reverse }}
 </section>
